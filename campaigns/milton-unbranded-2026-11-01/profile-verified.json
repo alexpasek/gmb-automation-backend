@@ -1,0 +1,29 @@
+{
+  "profileId": "profile-116118369255335894193-12961284843313853640",
+  "accountId": "116118369255335894193",
+  "locationId": "12961284843313853640",
+  "businessName": "Popcorn Ceiling Removal PRO",
+  "city": "",
+  "storeCode": "",
+  "landingUrl": "",
+  "phone": "(647) 824-3723",
+  "neighbourhoods": [],
+  "keywords": [],
+  "photoPool": [],
+  "defaults": {
+    "linkOptions": [],
+    "reviewLink": "",
+    "serviceAreaLink": "",
+    "areaMapLink": "",
+    "cta": "CALL_NOW",
+    "linkUrl": "",
+    "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1765173496623-cguq0y7uqv4.jpg",
+    "phone": "(647) 824-3723"
+  },
+  "disabled": false,
+  "mapsUri": "https://maps.google.com/maps?cid=11253601546518730304",
+  "placeReviewUri": "",
+  "serviceTopics": [],
+  "mediaTopics": {},
+  "defaultServiceTopicId": ""
+}

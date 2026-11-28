@@ -1,0 +1,1205 @@
+{
+  "profiles": [
+    {
+      "profileId": "profile-116118369255335894193-15889435317509569547",
+      "accountId": "116118369255335894193",
+      "locationId": "15889435317509569547",
+      "businessName": "Popcorn Ceiling Removal PRO Oakville",
+      "city": "Oakville",
+      "storeCode": "",
+      "landingUrl": "",
+      "phone": "(647) 824-3723",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779228657517-zxr2doi9sus.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T22:10:58.026Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779228902896-h3py46k35a.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T22:15:03.446Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1780974570264-bwqzaqlbxdn.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": {
+            "lat": 43.4675,
+            "lng": -79.6877,
+            "city": "Oakville",
+            "neighbourhood": "",
+            "source": "provided",
+            "exifGpsStamped": true
+          },
+          "addedAt": "2026-06-09T03:09:30.584Z"
+        }
+      ],
+      "defaults": {
+        "cta": "LEARN_MORE",
+        "linkUrl": "",
+        "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1764643041283-2qda3t9vhla.jpg",
+        "linkOptions": [],
+        "reviewLink": "https://maps.google.com/maps?cid=9395745032634249255",
+        "serviceAreaLink": "",
+        "areaMapLink": "https://maps.app.goo.gl/CyewFqU4JUPByhmH6",
+        "photoLat": "43.450523",
+        "photoLng": "-79.681664",
+        "photoCityOverride": "Oakville, ON, Canada",
+        "photoNeighbourhood": "Oakville",
+        "photoNeighbourhoods": [
+          "Oakville"
+        ],
+        "photoRandomizeCoords": true,
+        "photoRandomizeRadius": 200,
+        "photoKeywords": "",
+        "photoCategories": ""
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=9395745032634249255",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-116118369255335894193-12961284843313853640",
+      "accountId": "116118369255335894193",
+      "locationId": "12961284843313853640",
+      "businessName": "Popcorn Ceiling Removal PRO",
+      "city": "",
+      "storeCode": "",
+      "landingUrl": "",
+      "phone": "(647) 824-3723",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [],
+      "defaults": {
+        "linkOptions": [],
+        "reviewLink": "https://maps.app.goo.gl/tuCiypmRVmxmkFqZA",
+        "serviceAreaLink": "https://maps.app.goo.gl/DbjYeZuez87SRGon7",
+        "areaMapLink": "https://maps.app.goo.gl/rNj8ayhzTc1niFx8A",
+        "cta": "CALL_NOW",
+        "linkUrl": "tel:(647) 824-3723",
+        "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1765173496623-cguq0y7uqv4.jpg",
+        "phone": "(647) 824-3723"
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=11253601546518730304",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-116118369255335894193-11273394834063036298",
+      "accountId": "116118369255335894193",
+      "locationId": "11273394834063036298",
+      "businessName": "Basement | Bathroom Renovations Oakville",
+      "city": "Oakville",
+      "storeCode": "",
+      "landingUrl": "https://epfproservices.com/",
+      "phone": "(416) 627-0645",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [],
+      "defaults": {
+        "linkOptions": []
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=15604668706600664397",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-116118369255335894193-17622196511046569883",
+      "accountId": "116118369255335894193",
+      "locationId": "17622196511046569883",
+      "businessName": "Bathroom renovations Basement renovations PRO",
+      "city": "Mississauga",
+      "storeCode": "",
+      "landingUrl": "",
+      "phone": "(437) 221-2668",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [],
+      "defaults": {},
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=5511388602948639031",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-116118369255335894193-16548860165116757481",
+      "accountId": "116118369255335894193",
+      "locationId": "16548860165116757481",
+      "businessName": "Popcorn Ceiling Removal Burlington /Oakville/Hamilton Grimsby",
+      "city": "stoney creek",
+      "storeCode": "",
+      "landingUrl": "https://epfproservices.com/popcorn-ceiling-removal/burlington/",
+      "phone": "",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786848267017-pk9g6fjoq6r.png",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-16T02:44:27.527Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786988820738-xj75l0tv56.png",
+          "serviceType": "Popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-17T17:47:01.100Z"
+        }
+      ],
+      "defaults": {
+        "cta": "LEARN_MORE",
+        "linkUrl": "https://epfproservices.com/popcorn-ceiling-removal/hamilton/waterdown/",
+        "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb/1765171873972-fx4jnolczuq.jpg",
+        "phone": "6479236784",
+        "linkOptions": [
+          "https://epfproservices.com/popcorn-ceiling-removal/hamilton/",
+          "https://epfproservices.com/popcorn-ceiling-removal/hamilton/stoney-creek/",
+          "https://epfproservices.com/popcorn-ceiling-removal/hamilton/ancaster/",
+          "https://epfproservices.com/popcorn-ceiling-removal/hamilton/waterdown/",
+          "https://epfproservices.com/popcorn-ceiling-removal/hamilton/binbrook/",
+          "https://epfproservices.com/popcorn-ceiling-removal/oakville/"
+        ],
+        "reviewLink": "https://share.google/2ti2Lfmj8GsEHbb3y",
+        "serviceAreaLink": "https://maps.app.goo.gl/u4kfXot43P2Hp8vM7",
+        "areaMapLink": "https://maps.app.goo.gl/u4kfXot43P2Hp8vM7",
+        "photoLat": "43.3255",
+        "photoLng": "-79.7990",
+        "photoNeighbourhood": "",
+        "photoKeywords": "",
+        "photoCategories": "",
+        "photoCityOverride": "",
+        "photoNeighbourhoods": [
+          "Stoney Creek",
+          "Hamilton",
+          "Burlington",
+          "Waterdown",
+          "Rockcliffe Survey",
+          "Pleasant View Survey",
+          "Bridgeview Survey",
+          "Clappison's Corners",
+          "North End",
+          "Indian Point",
+          "Aldershot",
+          "La Salle",
+          "Maple",
+          "Waterdown North",
+          "Braeheid Survey",
+          "Palmer",
+          "Highview Survey",
+          "Mountain Gardens",
+          "Clarksdale",
+          "Brant Hills",
+          "Tyandaga",
+          "Freeman",
+          "Glenwood Park",
+          "Alton",
+          "Nelson",
+          "Hamilton Beach",
+          "Burlington Beach",
+          "Confederation Park",
+          "Elizabeth Gardens",
+          "Dynes",
+          "Port Nelson",
+          "Strathcona Gardens",
+          "Longmoor",
+          "Roseland",
+          "Shoreacres",
+          "Orchard",
+          "Tansley",
+          "Appleby",
+          "Millcroft",
+          "Normanhurst",
+          "The Delta",
+          "Beasley",
+          "Bayview",
+          "Hess Village",
+          "Headon Forest",
+          "Dalecroft",
+          "Fairway Glen",
+          "Freeman Interchange",
+          "Strathcona",
+          "Cockpit Island",
+          "Hickory Island"
+        ],
+        "photoRandomizeCoords": true,
+        "photoRandomizeRadius": 200
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=15344480136538896175",
+      "placeReviewUri": "",
+      "serviceTopics": [
+        {
+          "id": "svc-edb4d7c1-8f99-43d3-8ba3-02f90e1c3771",
+          "label": "Popcorn ceiling removal",
+          "serviceType": "Popcorn ceiling removal",
+          "primaryKeyword": "Popcorn Ceiling Removal Hamilton",
+          "cityKeyword": "Popcorn Ceiling Removal Hamilton",
+          "secondaryKeywords": "Popcorn Ceiling Removal Hamilton, Stucco Ceiling Removal Hamilton, Stoney Creek Popcorn Ceiling Removal, Painted Popcorn Ceiling Removal, Smooth Ceiling Finish, Level 5 Ceiling Skim Coat, Ceiling Skim Coating, Ceiling Drywall Repair, Ceiling Painting, Basement Popcorn Ceiling Removal, Condo Popcorn Ceiling Removal, Pot Light Ceiling Patching, Dust-Controlled Ceiling Removal, HEPA Sanding Ceiling Service, Water Damage Ceiling Repair, Textured Ceiling Removal, Stipple Ceiling Removal, Ceiling Primer and Paint, Plaster Ceiling Repair, Smooth Ceiling After Popcorn Removal",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "We scrape, resurface, and repaint popcorn ceilings so Calgary homes feel brighter, cleaner, and ready for resale.",
+          "hashtags": [
+            "#PopcornRemoval",
+            "#CeilingRefresh",
+            "#CalgaryRenovations"
+          ],
+          "notes": "",
+          "isDefault": true
+        },
+        {
+          "id": "svc-153004a5-ee9f-48db-a092-1a58009c1c0a",
+          "label": "Drywall installation",
+          "serviceType": "Drywall installation",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Precision drywall installation for basements, additions, and tenant improvements with clean lines and fast finishing.",
+          "hashtags": [
+            "#DrywallInstallation",
+            "#FramingToFinish",
+            "#YYCContractor"
+          ],
+          "notes": "",
+          "isDefault": false
+        },
+        {
+          "id": "svc-e930104e-660b-4b01-8468-094b0d8a7104",
+          "label": "Drywall repair",
+          "serviceType": "Drywall repair",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Patch holes, re-tape seams, and retexture walls so the repair disappears and paint lays down perfectly.",
+          "hashtags": [
+            "#DrywallRepair",
+            "#WallRescue",
+            "#CalgaryHomes"
+          ],
+          "notes": "",
+          "isDefault": false
+        },
+        {
+          "id": "svc-786774d3-234e-440b-8eb7-6099d16d91f4",
+          "label": "Baseboard installation",
+          "serviceType": "Baseboard installation",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Trim carpenters install new baseboards and casing with tight corners, custom caulking, and pro paint-ready prep.",
+          "hashtags": [
+            "#BaseboardInstall",
+            "#TrimCarpentry",
+            "#FinishingCarpenter"
+          ],
+          "notes": "",
+          "isDefault": false
+        },
+        {
+          "id": "svc-e1e1a1a5-85f7-474e-a990-53805bdbf962",
+          "label": "Wallpaper removal",
+          "serviceType": "Wallpaper removal",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Steaming, stripping, and skim-coating wallpapered rooms so new paint or paper goes on a smooth surface.",
+          "hashtags": [
+            "#WallpaperRemoval",
+            "#PrepAndPaint",
+            "#CalgaryRenovation"
+          ],
+          "notes": "",
+          "isDefault": false
+        }
+      ],
+      "mediaTopics": {},
+      "defaultServiceTopicId": "svc-edb4d7c1-8f99-43d3-8ba3-02f90e1c3771"
+    },
+    {
+      "profileId": "profile-116118369255335894193-14197449762369549422",
+      "accountId": "116118369255335894193",
+      "locationId": "14197449762369549422",
+      "businessName": "Basement Renovations Bathroom Renovations",
+      "city": "Mississauga",
+      "storeCode": "",
+      "landingUrl": "",
+      "phone": "(647) 896-8806",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [],
+      "defaults": {},
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=16832147304083635904",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-116118369255335894193-5522855678034582542",
+      "accountId": "116118369255335894193",
+      "locationId": "5522855678034582542",
+      "businessName": "Popcorn Ceiling Removal inc.",
+      "city": "",
+      "storeCode": "",
+      "landingUrl": "",
+      "phone": "(647) 812-9528",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [],
+      "defaults": {
+        "reviewLink": "",
+        "serviceAreaLink": "https://maps.app.goo.gl/yRpy55XSaxbKFwGn8",
+        "areaMapLink": "https://maps.app.goo.gl/AwiPgCPsYRWQPUYg7",
+        "linkOptions": [],
+        "cta": "CALL_NOW",
+        "linkUrl": "tel:(647) 812-9528",
+        "mediaUrl": "",
+        "phone": "(647) 812-9528"
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=4373904396065029356",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-03316324510019442787",
+      "accountId": "116118369255335894193",
+      "locationId": "7410945963536077351",
+      "businessName": "Ceiling Texturing Calgary",
+      "city": "Calgary",
+      "storeCode": "03316324510019442787",
+      "landingUrl": "",
+      "phone": "(403) 351-6781",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [],
+      "defaults": {
+        "linkOptions": [
+          "https://popcornceilingremovalcalgary.com/"
+        ],
+        "reviewLink": "",
+        "serviceAreaLink": "",
+        "areaMapLink": ""
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=15860632485165042346",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-116118369255335894193-6264458945464823617",
+      "accountId": "116118369255335894193",
+      "locationId": "6264458945464823617",
+      "businessName": "Popcorn Ceiling Removal - Mississauga",
+      "city": "Mississauga",
+      "storeCode": "",
+      "landingUrl": "https://epfproservices.com/locations/popcorn-ceiling-removal-mississauga",
+      "phone": "(647) 923-6784",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [],
+      "defaults": {
+        "cta": "CALL_NOW",
+        "linkUrl": "https://epfproservices.com/locations/popcorn-ceiling-removal-mississauga",
+        "mediaUrl": "",
+        "linkOptions": [],
+        "reviewLink": "",
+        "serviceAreaLink": "",
+        "areaMapLink": ""
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=13375210342973377977",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-12776391010876572728",
+      "accountId": "116118369255335894193",
+      "locationId": "17858941291685902823",
+      "businessName": "Popcorn Ceiling Removal Calgary",
+      "city": "Airdrie",
+      "storeCode": "12776391010876572728",
+      "landingUrl": "https://popcornceilingremovalcalgary.com/",
+      "phone": "(825) 365-3770",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [],
+      "defaults": {
+        "cta": "LEARN_MORE",
+        "linkUrl": "https://popcornceilingremovalcalgary.com/",
+        "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb/1765174425425-8skcp5x2f5r.jpg",
+        "phone": "(825) 365-3770",
+        "linkOptions": [
+          "https://popcornceilingremovalcalgary.com/"
+        ],
+        "reviewLink": "",
+        "serviceAreaLink": "",
+        "areaMapLink": "",
+        "photoLat": "51.2964761",
+        "photoLng": "-114.0233452",
+        "photoCityOverride": "calgary",
+        "photoNeighbourhood": "Willowbrook",
+        "photoNeighbourhoods": [
+          "Entertainment Neighbourhood",
+          "CrossIron",
+          "CrossIron Boulevard",
+          "Airdrie",
+          "Balzac",
+          "The Canals",
+          "Bayside",
+          "Morningside",
+          "Coopers Crossing",
+          "Reunion",
+          "Stonegate",
+          "Silver Creek",
+          "Fairways",
+          "Sagewood",
+          "Windsong",
+          "Kings Heights",
+          "Ravenswood",
+          "Prairie Springs",
+          "Luxstone",
+          "Willowbrook",
+          "Woodside",
+          "Williamstown",
+          "Airdrie Meadows",
+          "Big Springs",
+          "Jensen",
+          "Meadowbrook",
+          "Summerhill",
+          "Thorburn",
+          "Waterstone",
+          "Edgewater",
+          "Ridgegate",
+          "Sunridge",
+          "Hillcrest",
+          "Chinook Gate",
+          "Bayview",
+          "South Point",
+          "Southwinds",
+          "Rocky View",
+          "Gateway",
+          "Highland Park",
+          "Old Town",
+          "The Village",
+          "Baysprings",
+          "Midtown",
+          "Yankee Valley Estates",
+          "Sierra Springs",
+          "Kingsview Industrial Park",
+          "Lanark",
+          "Cobblestone Creek",
+          "Balzac Industrial Park",
+          "Helmsdale",
+          "Fashion Neighbourhood",
+          "Ranch Neighbourhood",
+          "Fossil Neighbourhood",
+          "Resources Neighbourhood",
+          "Sport Neighbourhood",
+          "Bass Pro Neighbourhood",
+          "RONA+ Neighbourhood",
+          "Airdrie Air Park"
+        ],
+        "photoRandomizeCoords": true,
+        "photoRandomizeRadius": 200,
+        "photoKeywords": "",
+        "photoCategories": ""
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=14619276134184069739",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-116118369255335894193-6326073571022011294",
+      "accountId": "116118369255335894193",
+      "locationId": "6326073571022011294",
+      "businessName": "Deck Builder Fence Installer EPF",
+      "city": "Mississauga",
+      "storeCode": "",
+      "landingUrl": "",
+      "phone": "(416) 627-0645",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [],
+      "defaults": {
+        "linkOptions": [],
+        "reviewLink": "",
+        "serviceAreaLink": "",
+        "areaMapLink": ""
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=15351635862352580974",
+      "placeReviewUri": "",
+      "serviceTopics": [],
+      "mediaTopics": {},
+      "defaultServiceTopicId": ""
+    },
+    {
+      "profileId": "profile-116118369255335894193-13216164164076789103",
+      "accountId": "116118369255335894193",
+      "locationId": "13216164164076789103",
+      "businessName": "Popcorn Ceiling removal Burlington",
+      "city": "Burlington",
+      "storeCode": "",
+      "landingUrl": "",
+      "phone": "(647) 794-4469",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779228190744-r2pdgitoa5.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T22:03:11.309Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779229468889-wy0vd1aqeon.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T22:24:29.525Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1781638624484-cp2vqu6h0g6.jpg",
+          "serviceType": "Popcorn Ceiling Removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": {
+            "lat": 43.3255,
+            "lng": -79.799,
+            "city": "Burlington",
+            "neighbourhood": "Burlington",
+            "source": "city_default",
+            "exifGpsStamped": true
+          },
+          "addedAt": "2026-06-16T19:37:04.748Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786848258686-6inh6yaa1wh.png",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-16T02:44:19.223Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786988822000-a7quphblx0g.png",
+          "serviceType": "Popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-17T17:47:02.361Z"
+        }
+      ],
+      "defaults": {
+        "linkOptions": [],
+        "reviewLink": "https://maps.app.goo.gl/BaQjEsr7HuRdJWFu7",
+        "serviceAreaLink": "https://maps.app.goo.gl/1uMgL8HzvnfTER9h8",
+        "areaMapLink": "https://maps.app.goo.gl/U5rzYW1VHmvNec4a6",
+        "photoLat": "43.3255",
+        "photoLng": "-79.7990",
+        "photoCityOverride": "Burlington",
+        "photoNeighbourhood": "Oakville",
+        "photoNeighbourhoods": [
+          "Burlington",
+          "Town of Burlington",
+          "Tyandaga",
+          "Tyandaga Neighbourhood Trail",
+          "Hamilton",
+          "Waterdown",
+          "Rockcliffe Survey",
+          "Pleasant View Survey",
+          "Bridgeview Survey",
+          "Clappison's Corners",
+          "North End",
+          "Indian Point",
+          "Aldershot",
+          "La Salle",
+          "Maple",
+          "Waterdown North",
+          "Braeheid Survey",
+          "Palmer",
+          "Highview Survey",
+          "Mountain Gardens",
+          "Clarksdale",
+          "Brant Hills",
+          "Freeman",
+          "Glenwood Park",
+          "Alton",
+          "Nelson",
+          "Hamilton Beach",
+          "Burlington Beach",
+          "Confederation Park",
+          "Elizabeth Gardens",
+          "Dynes",
+          "Port Nelson",
+          "Strathcona Gardens",
+          "Longmoor",
+          "Roseland",
+          "Shoreacres",
+          "Orchard",
+          "Tansley",
+          "Appleby",
+          "Millcroft",
+          "Normanhurst",
+          "The Delta",
+          "Beasley",
+          "Bayview",
+          "Hess Village",
+          "Headon Forest",
+          "Dalecroft",
+          "Fairway Glen",
+          "Freeman Interchange",
+          "Strathcona",
+          "Cockpit Island",
+          "Hickory Island"
+        ],
+        "photoRandomizeCoords": true,
+        "photoRandomizeRadius": 200,
+        "photoKeywords": "",
+        "photoCategories": "",
+        "cta": "LEARN_MORE",
+        "linkUrl": "https://popcornceilingremovalburlington.ca/",
+        "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb/Popcorn-burlington/1765468481009-d1hjbbymu4d.jpeg",
+        "phone": "(647) 794-4469"
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=9202194652493921445",
+      "placeReviewUri": "",
+      "serviceTopics": [
+        {
+          "id": "svc-f602b6f1-317b-413a-9c42-0ce57658e30c",
+          "label": "Popcorn ceiling removal",
+          "serviceType": "Popcorn ceiling removal",
+          "primaryKeyword": "Popcorn Ceiling Removal Hamilton",
+          "cityKeyword": "Popcorn Ceiling Removal Hamilton",
+          "secondaryKeywords": "Popcorn Ceiling Removal Hamilton, Stucco Ceiling Removal Hamilton, Stoney Creek Popcorn Ceiling Removal, Painted Popcorn Ceiling Removal, Smooth Ceiling Finish, Level 5 Ceiling Skim Coat, Ceiling Skim Coating, Ceiling Drywall Repair, Ceiling Painting, Basement Popcorn Ceiling Removal, Condo Popcorn Ceiling Removal, Pot Light Ceiling Patching, Dust-Controlled Ceiling Removal, HEPA Sanding Ceiling Service, Water Damage Ceiling Repair, Textured Ceiling Removal, Stipple Ceiling Removal, Ceiling Primer and Paint, Plaster Ceiling Repair, Smooth Ceiling After Popcorn Removal",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "We scrape, resurface, and repaint popcorn ceilings so  homes feel brighter, cleaner, and ready for resale.",
+          "hashtags": [
+            "#PopcornRemoval",
+            "#CeilingRefresh",
+            "#CalgaryRenovations"
+          ],
+          "notes": "",
+          "isDefault": true
+        },
+        {
+          "id": "svc-e989fc9e-8be8-4b95-a27c-c51f0a123b94",
+          "label": "Drywall installation",
+          "serviceType": "Drywall installation",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Precision drywall installation for basements, additions, and tenant improvements with clean lines and fast finishing.",
+          "hashtags": [
+            "#DrywallInstallation",
+            "#FramingToFinish",
+            "#YYCContractor"
+          ],
+          "notes": "",
+          "isDefault": false
+        },
+        {
+          "id": "svc-5fdc0b7b-d756-4e60-b9b2-abbe4ebb6904",
+          "label": "Drywall repair",
+          "serviceType": "Drywall repair",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Patch holes, re-tape seams, and retexture walls so the repair disappears and paint lays down perfectly.",
+          "hashtags": [
+            "#DrywallRepair",
+            "#WallRescue",
+            "#CalgaryHomes"
+          ],
+          "notes": "",
+          "isDefault": false
+        },
+        {
+          "id": "svc-d3ae05b4-95ae-4d81-89f5-eddf38d24973",
+          "label": "Baseboard installation",
+          "serviceType": "Baseboard installation",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Trim carpenters install new baseboards and casing with tight corners, custom caulking, and pro paint-ready prep.",
+          "hashtags": [
+            "#BaseboardInstall",
+            "#TrimCarpentry",
+            "#FinishingCarpenter"
+          ],
+          "notes": "",
+          "isDefault": false
+        },
+        {
+          "id": "svc-cb266711-3293-4627-bfc9-4880d832c4c0",
+          "label": "Wallpaper removal",
+          "serviceType": "Wallpaper removal",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Steaming, stripping, and skim-coating wallpapered rooms so new paint or paper goes on a smooth surface.",
+          "hashtags": [
+            "#WallpaperRemoval",
+            "#PrepAndPaint",
+            "#CalgaryRenovation"
+          ],
+          "notes": "",
+          "isDefault": false
+        }
+      ],
+      "mediaTopics": {},
+      "defaultServiceTopicId": "svc-f602b6f1-317b-413a-9c42-0ce57658e30c"
+    },
+    {
+      "profileId": "profile-116118369255335894193-5223601481889907889",
+      "accountId": "116118369255335894193",
+      "locationId": "5223601481889907889",
+      "businessName": "Popcorn Ceiling Removal - EPF Pro Services",
+      "city": "Mississauga",
+      "storeCode": "",
+      "landingUrl": "https://epfproservices.com/popcorn-ceiling-removal/mississauga/",
+      "phone": "(647) 923-6784",
+      "neighbourhoods": [],
+      "keywords": [],
+      "photoPool": [
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1777921721550-hkg8i936owt.jpg",
+          "serviceType": "",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-04T19:09:20.357Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1777921739989-cm4ool5oiu5.jpg",
+          "serviceType": "",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-04T19:09:20.357Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1777921759480-e3ku1nb0b6h.jpg",
+          "serviceType": "",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-04T19:09:20.357Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1777923190264-02qac99rp2wi.jpg",
+          "serviceType": "",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-04T19:33:10.526Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779224675679-hrdi2g21c4.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:04:36.184Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779224953612-z6vfgickro.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:09:14.104Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779225904363-m2os06znmg.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:28:25.759Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779225953713-pegf61cp43.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:28:25.759Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779226004623-1gvupzhc269.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:28:25.759Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779226054191-7jm3ef5lut7.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:28:25.759Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779226104815-wm4ttf894vs.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:28:25.759Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779226206613-o1w06vyyo0e.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:30:07.223Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779226261709-pp75t2iyh7.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:31:02.311Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779226319865-9qnt8i3ismu.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:32:00.356Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779226373976-50qxgsvyf6c.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:32:54.573Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779226428923-lp37elhq6ij.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-19T21:33:49.400Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1779682485777-8t9zvvl711v.jpg",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-05-25T04:14:46.613Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1780947112299-a2fra8ie8tp.jpg",
+          "serviceType": "",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-06-08T19:34:22.902Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1780947160887-ekn4fjflbrf.jpg",
+          "serviceType": "",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-06-08T19:34:22.902Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1780947207142-pxeena0yhu.jpg",
+          "serviceType": "",
+          "serviceTopicId": "",
+          "captions": [],
+          "addedAt": "2026-06-08T19:34:22.902Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1781637202880-i84lcn8r0a.jpg",
+          "serviceType": "Popcorn Ceiling Removal Service",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": {
+            "lat": 43.589,
+            "lng": -79.6441,
+            "city": "Mississauga",
+            "neighbourhood": "Applewood",
+            "source": "city_default",
+            "exifGpsStamped": true
+          },
+          "addedAt": "2026-06-16T19:13:23.253Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786847949411-ukchs45nvke.png",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-16T02:39:10.007Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786848262803-vh6i4qvskas.png",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-16T02:44:23.390Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786851732345-j5kg456iivn.png",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-16T03:42:12.974Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786851737151-bk4cnl1z2at.png",
+          "serviceType": "popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-16T03:42:17.687Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786988808811-9s9og2arp3v.png",
+          "serviceType": "Popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-17T17:46:49.182Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1786988823307-jgzo9nyny6.png",
+          "serviceType": "Popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-17T17:47:03.834Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1787186586660-dk1t7zuv57u.png",
+          "serviceType": "Popcorn ceiling removal, drywall repair and painting",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-20T00:43:07.211Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1787506855183-vkx5cqzt67i.png",
+          "serviceType": "Interior painting",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-23T17:40:55.387Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1787506856321-q81jgjupzys.png",
+          "serviceType": "Baseboard installation",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-23T17:40:56.547Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1787506857281-hrvg9jhiby6.png",
+          "serviceType": "Skylight drywall repair",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-23T17:40:57.674Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1787535378067-2hsthswb0jq.png",
+          "serviceType": "Popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-24T01:36:18.836Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1787710931952-xvxiswzypf.png",
+          "serviceType": "Popcorn ceiling removal",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-26T02:22:12.410Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1787710933179-67e386x6jgw.png",
+          "serviceType": "Interior painting",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-26T02:22:13.713Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1787710934420-okeznbect4.png",
+          "serviceType": "Drywall installation",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-26T02:22:14.670Z"
+        },
+        {
+          "url": "https://gmb-automation-backend.webtoronto22.workers.dev/media/ai%2F1787710935309-y7up75azafm.png",
+          "serviceType": "Garage interior refinishing",
+          "serviceTopicId": "",
+          "captions": [],
+          "geo": null,
+          "addedAt": "2026-08-26T02:22:15.707Z"
+        }
+      ],
+      "defaults": {
+        "cta": "LEARN_MORE",
+        "linkUrl": "https://epfproservices.com/popcorn-ceiling-removal/mississauga/",
+        "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb/1765171878709-fkhom5z5te5.jpg",
+        "phone": "(647) 923-6784",
+        "linkOptions": [
+          "https://epfproservices.com/",
+          "https://epfproservices.com/popcorn-ceiling-removal/mississauga/",
+          "https://epfproservices.com/",
+          "https://epfproservices.com/services/drywall-installation/mississauga/",
+          "https://epfproservices.com/services/drywall-repair/mississauga/"
+        ],
+        "reviewLink": "https://share.google/BdTX7nTvBLCRCIpjz",
+        "serviceAreaLink": "https://maps.app.goo.gl/sGvmu4vrp9vPe4516",
+        "areaMapLink": "https://maps.app.goo.gl/ZtFa5uA7s3HRaBco6"
+      },
+      "disabled": false,
+      "mapsUri": "https://maps.google.com/maps?cid=9211079627137318662",
+      "placeReviewUri": "",
+      "serviceTopics": [
+        {
+          "id": "svc-f82633ea-6531-40ef-bcfe-0e7d9f3c9f80",
+          "label": "Popcorn ceiling removal Mississauga",
+          "serviceType": "Popcorn ceiling removal",
+          "primaryKeyword": "Popcorn Ceiling Removal Hamilton",
+          "cityKeyword": "Popcorn Ceiling Removal Hamilton",
+          "secondaryKeywords": "Popcorn Ceiling Removal Hamilton, Stucco Ceiling Removal Hamilton, Stoney Creek Popcorn Ceiling Removal, Painted Popcorn Ceiling Removal, Smooth Ceiling Finish, Level 5 Ceiling Skim Coat, Ceiling Skim Coating, Ceiling Drywall Repair, Ceiling Painting, Basement Popcorn Ceiling Removal, Condo Popcorn Ceiling Removal, Pot Light Ceiling Patching, Dust-Controlled Ceiling Removal, HEPA Sanding Ceiling Service, Water Damage Ceiling Repair, Textured Ceiling Removal, Stipple Ceiling Removal, Ceiling Primer and Paint, Plaster Ceiling Repair, Smooth Ceiling After Popcorn Removal",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "We scrape, resurface, and repaint popcorn ceilings so homes feel brighter, cleaner, and ready for resale.",
+          "hashtags": [
+            "#PopcornRemoval",
+            "#MississaugaRefresh",
+            "#Renovations"
+          ],
+          "notes": "",
+          "isDefault": true
+        },
+        {
+          "id": "svc-9faba4b4-e780-45f2-93de-8da23aa163fd",
+          "label": "Drywall installation",
+          "serviceType": "Drywall installation",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Precision drywall installation for basements, additions, and tenant improvements with clean lines and fast finishing.",
+          "hashtags": [
+            "#DrywallInstallation",
+            "#FramingToFinish",
+            "#Contractor"
+          ],
+          "notes": "",
+          "isDefault": false
+        },
+        {
+          "id": "svc-5ea96311-ae42-4f44-9adc-e0f51ef873c1",
+          "label": "Drywall repair",
+          "serviceType": "Drywall repair",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Patch holes, re-tape seams, and retexture walls so the repair disappears and paint lays down perfectly.",
+          "hashtags": [
+            "#DrywallRepair"
+          ],
+          "notes": "",
+          "isDefault": false
+        },
+        {
+          "id": "svc-992f3e49-e7e4-4552-aee1-cbebd63fd7b9",
+          "label": "Baseboard installation",
+          "serviceType": "Baseboard installation",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Trim carpenters install new baseboards and casing with tight corners, custom caulking, and pro paint-ready prep.",
+          "hashtags": [
+            "#BaseboardInstall",
+            "#TrimCarpentry",
+            "#FinishingCarpenter"
+          ],
+          "notes": "",
+          "isDefault": false
+        },
+        {
+          "id": "svc-60fb42c4-c366-4741-ad1a-8b5e2ef5a7b3",
+          "label": "Wallpaper removal",
+          "serviceType": "Wallpaper removal",
+          "primaryKeyword": "",
+          "cityKeyword": "",
+          "secondaryKeywords": "",
+          "nearbyAreas": "",
+          "landingUrl": "",
+          "summary": "Steaming, stripping, and skim-coating wallpapered rooms so new paint or paper goes on a smooth surface.",
+          "hashtags": [
+            "#WallpaperRemoval",
+            "#PrepAndPaint"
+          ],
+          "notes": "",
+          "isDefault": false
+        }
+      ],
+      "mediaTopics": {},
+      "defaultServiceTopicId": "svc-f82633ea-6531-40ef-bcfe-0e7d9f3c9f80"
+    }
+  ]
+}

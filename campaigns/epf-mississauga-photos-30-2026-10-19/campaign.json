@@ -1,0 +1,1095 @@
+{
+  "name": "EPF Mississauga residential service-area photo gallery — 30 images",
+  "profileId": "profile-116118369255335894193-5223601481889907889",
+  "profileName": "Popcorn Ceiling Removal - EPF Pro Services",
+  "city": "Mississauga",
+  "uploadMode": "PHOTO_ONLY",
+  "category": "ADDITIONAL",
+  "coordinateMeaning": "Service-area reference points, not capture GPS; stored as explicit PNG text metadata and upload description. No EXIF capture coordinates fabricated.",
+  "generation": "Built-in image_gen; exact prompts in image-sources.json",
+  "neighborhoodCount": 15,
+  "status": "Google accepted 30 photo uploads; 30/30 listed in gallery API.",
+  "items": [
+    {
+      "id": "01",
+      "neighborhood": "Mineola",
+      "prompt": "Create one landscape photorealistic promotional architectural illustration for popcorn ceiling removal by EPF Pro Services. Scene: a realistic Ontario residential bungalow living room with warm oak floor and cream sofa. Broad flat smooth white ceiling is the main subject, at least upper half of image, plausible ordinary home proportions, natural daylight, careful room geometry. Not a before-after or a real client project. No people, addresses, identifiable houses, prices, ratings, false job claims or badges. Small tasteful legible text in bottom safe margin only: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Mineola • Mississauga\", \"AI-generated illustration\". Keep the rest photographic and uncluttered.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-789fda41-9d2c-454c-990e-30358829e9f2.png",
+      "imagePath": "images/01-mineola.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Mineola, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G. Reference coordinates: 43.56676, -79.585188. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.56676,
+      "referenceLongitude": -79.585188,
+      "referenceIntersection": "Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330435-20tkv7snazx.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhB6RAxKP65yCGIB4PsR6LVL",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330435-20tkv7snazx.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaaRJvnuNdDAnmXy_ue1GzN8LYzwgbtTOTz4S_1zwItfbfOyZ19OpNRbLrEQ9EDq2lwqOQGGgUh267Q-WZeM-hJVg-h8YwOcqF4HlVwlQoWF39cNRLskN3bNMoLcd_tZW0cPgLuA20eb0Q",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaaRJvnuNdDAnmXy_ue1GzN8LYzwgbtTOTz4S_1zwItfbfOyZ19OpNRbLrEQ9EDq2lwqOQGGgUh267Q-WZeM-hJVg-h8YwOcqF4HlVwlQoWF39cNRLskN3bNMoLcd_tZW0cPgLuA20eb0Q=s300",
+          "createTime": "2026-10-19T18:26:03Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Mineola, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G. Reference coordinates: 43.56676, -79.585188. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhB6RAxKP65yCGIB4PsR6LVL",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5zg79eAxec-dxjQFwfZk_O23rIHY7lkIL0AWtw0mYh5GH0r-9X9sbGKIswbk14n0cGKtyV20libbcLHya4JOMjJFRS_CKNktbJcA9MZX0xxsRmEDVgzz2JIueji6dYnk-rgBMGvUSroA=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOrR7QsNfPbxl4aAxJxlxfg1IeDRn3DoqrNsK7O"
+    },
+    {
+      "id": "02",
+      "neighborhood": "Lorne Park",
+      "prompt": "Create one landscape photorealistic promotional architectural illustration for popcorn ceiling removal by EPF Pro Services. Scene: a realistic Ontario residential family dining room with walnut table and quiet garden view. Broad flat smooth white ceiling is the main subject, at least upper half of image, plausible ordinary home proportions, natural daylight, careful room geometry. Not a before-after or a real client project. No people, addresses, identifiable houses, prices, ratings, false job claims or badges. Small tasteful legible text in bottom safe margin only: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Lorne Park • Mississauga\", \"AI-generated illustration\". Keep the rest photographic and uncluttered.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-08dfcf04-fed0-4b05-8248-decdd20ffac5.png",
+      "imagePath": "images/02-lorne-park.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Lorne Park, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H. Reference coordinates: 43.536251, -79.628478. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.536251,
+      "referenceLongitude": -79.628478,
+      "referenceIntersection": "Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330407-kfax48bsw4o.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDMcIbYkLgLu7AUGDap6Lm0",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330407-kfax48bsw4o.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZqlugkAjD6H5VxvRqN5ZVUGdIhBb4SMls8C4Uo-H8aspMct0izaAXDNN6u8mZfHnw8bOx4UA0m99c76egnNqyoaVwlA5yENIJrkh8Gtfz7Yx4cMnx6v-4vrk8mB72dKyQJGCu-vbTs2PQK",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZqlugkAjD6H5VxvRqN5ZVUGdIhBb4SMls8C4Uo-H8aspMct0izaAXDNN6u8mZfHnw8bOx4UA0m99c76egnNqyoaVwlA5yENIJrkh8Gtfz7Yx4cMnx6v-4vrk8mB72dKyQJGCu-vbTs2PQK=s300",
+          "createTime": "2026-10-19T18:26:16Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Lorne Park, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H. Reference coordinates: 43.536251, -79.628478. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDMcIbYkLgLu7AUGDap6Lm0",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLczAmevjgCtqTqSJsPZfpIhmUb8JJXvYt-Diuo2_vN44i7QYK8t_eVdl4Oo1Rf4CCPj7y_zctpRoePNjNrIu0ZSiOeA_wbFu_7ltg0uJ9-oVp7HTDChf-piHqxTeJPwC2XBJaG2szzxtv4r=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMyxRhqFdvVRvkod8C3drn3r2wqLEQrRsco2hPZ"
+    },
+    {
+      "id": "03",
+      "neighborhood": "Clarkson",
+      "prompt": "Create one landscape photorealistic promotional architectural illustration for popcorn ceiling removal by EPF Pro Services. Scene: a realistic Ontario residential modest semi-detached home lounge with blue armchair. Broad flat smooth white ceiling is the main subject, at least upper half of image, plausible ordinary home proportions, natural daylight, careful room geometry. Not a before-after or a real client project. No people, addresses, identifiable houses, prices, ratings, false job claims or badges. Small tasteful legible text in bottom safe margin only: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Clarkson • Mississauga\", \"AI-generated illustration\". Keep the rest photographic and uncluttered.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-1b97e6fe-142f-4001-b62d-f448edaf0b26.png",
+      "imagePath": "images/03-clarkson.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Clarkson, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J. Reference coordinates: 43.515176, -79.643889. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.515176,
+      "referenceLongitude": -79.643889,
+      "referenceIntersection": "Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330325-bxlmd1u7wnv.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCrtR5EYDiOfxg1cG7Uq27D",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330325-bxlmd1u7wnv.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Oau8E9DcMsuorTZxzLLnqUE-TYKGTzw50m7mFF4Xjkfd-pqL-mFKU7HqcEssejxFcHAjXbAsxDkhhfRjAHurgDAV_Xzyz7Xfyr0KEDOiYkKYV4JZjOMLcqJXzS-HO-4P7ecTr8M_fTDhN-O",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Oau8E9DcMsuorTZxzLLnqUE-TYKGTzw50m7mFF4Xjkfd-pqL-mFKU7HqcEssejxFcHAjXbAsxDkhhfRjAHurgDAV_Xzyz7Xfyr0KEDOiYkKYV4JZjOMLcqJXzS-HO-4P7ecTr8M_fTDhN-O=s300",
+          "createTime": "2026-10-19T18:26:20Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Clarkson, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J. Reference coordinates: 43.515176, -79.643889. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCrtR5EYDiOfxg1cG7Uq27D",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFztLVxdJ_91NVBjn4IIUyj_OoRMeK3V1J-Bvct-4ezpzmmTPVmBdZKT7Q42s3llHJZNPQK4wUH4Bl42itYVy0PU_SJlimO4jioxhp_NCF_n0MPS7quNxtqRv8aGwG58T4i-NJl5vLIem9=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPlzq0ZPyKDXwPYPa1aaoxhLteIEzde2QzGsXrx"
+    },
+    {
+      "id": "04",
+      "neighborhood": "Lakeview",
+      "prompt": "Create one landscape photorealistic promotional architectural illustration for popcorn ceiling removal by EPF Pro Services. Scene: a realistic Ontario residential bright bedroom with linen bedding and oak dresser. Broad flat smooth white ceiling is the main subject, at least upper half of image, plausible ordinary home proportions, natural daylight, careful room geometry. Not a before-after or a real client project. No people, addresses, identifiable houses, prices, ratings, false job claims or badges. Small tasteful legible text in bottom safe margin only: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Lakeview • Mississauga\", \"AI-generated illustration\". Keep the rest photographic and uncluttered.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-0d083f14-baf4-48d4-b311-02fe9b3eace9.png",
+      "imagePath": "images/04-lakeview.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Lakeview, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E. Reference coordinates: 43.585826, -79.571066. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.585826,
+      "referenceLongitude": -79.571066,
+      "referenceIntersection": "Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330475-cp0znfpcg4.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhC-C-ZxhTlHJyDtNzd1_1Xu",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330475-cp0znfpcg4.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Oa0AJ1XMrUiG5wY8CiyuGD0kllphR1779TKSGXd6BHUo9TDaQs9cPmtykM8JaYjXUfjT-_DpgxCXfpBtLoZ0OXZ5T3zEsgwM7sT66QN_Ic2DqSTAzv3ZxDMtaraS1TxbMcoCmYG2IMTtLE",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Oa0AJ1XMrUiG5wY8CiyuGD0kllphR1779TKSGXd6BHUo9TDaQs9cPmtykM8JaYjXUfjT-_DpgxCXfpBtLoZ0OXZ5T3zEsgwM7sT66QN_Ic2DqSTAzv3ZxDMtaraS1TxbMcoCmYG2IMTtLE=s300",
+          "createTime": "2026-10-19T18:26:24Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Lakeview, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E. Reference coordinates: 43.585826, -79.571066. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhC-C-ZxhTlHJyDtNzd1_1Xu",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxGMX8r0k2WDrpEeOixLC4TpQ3Ay5RWfuCDiU3vBbkzcWXtnbsSaFfLtkzr4GugPlG8q7R0wrKROLaUPjmd89iR1-XbyLgPeGwBThjsZs-3T4O8LNPgZ8zVMgIHSkLiFFxTk2MzwRjPvM=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipM2gzpk_aIFrD6Z3F5LVCaDYAj-RkJOL66vw9Hp"
+    },
+    {
+      "id": "05",
+      "neighborhood": "Port Credit",
+      "prompt": "Create one landscape photorealistic promotional architectural illustration for popcorn ceiling removal by EPF Pro Services. Scene: a realistic Ontario residential townhome living room with bookshelves. Broad flat smooth white ceiling is the main subject, at least upper half of image, plausible ordinary home proportions, natural daylight, careful room geometry. Not a before-after or a real client project. No people, addresses, identifiable houses, prices, ratings, false job claims or badges. Small tasteful legible text in bottom safe margin only: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Port Credit • Mississauga\", \"AI-generated illustration\". Keep the rest photographic and uncluttered.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-f0522265-3e5b-4404-9b52-71464cac7dd2.png",
+      "imagePath": "images/05-port-credit.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Port Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Queen St W & Maple Ave N, Mississauga, Ontario, L5H. Reference coordinates: 43.544108, -79.599223. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.544108,
+      "referenceLongitude": -79.599223,
+      "referenceIntersection": "Queen St W & Maple Ave N, Mississauga, Ontario, L5H",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434342234-dgnq5lofxhb.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhB2VP1fznWbPr9JuzAX-UEO",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434342234-dgnq5lofxhb.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZjtmP0EXJgu9AnEaG0HM0syz06Fa1IX8qRlgeNQ1KO4lmJvcB-Bw-tludN2cYdAN_i1Ac3gsi0YOyQhYbxvDC0583JWd9KHL9mSZ4leWsv6KYCgoban-lVLX_pMm_0UwjNuVwg9bkZE-cQ",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZjtmP0EXJgu9AnEaG0HM0syz06Fa1IX8qRlgeNQ1KO4lmJvcB-Bw-tludN2cYdAN_i1Ac3gsi0YOyQhYbxvDC0583JWd9KHL9mSZ4leWsv6KYCgoban-lVLX_pMm_0UwjNuVwg9bkZE-cQ=s300",
+          "createTime": "2026-10-19T18:26:30Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Port Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Queen St W & Maple Ave N, Mississauga, Ontario, L5H. Reference coordinates: 43.544108, -79.599223. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhB2VP1fznWbPr9JuzAX-UEO",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMg2lM_DUDUfqDAm02Im9DJZK2EyG2VZlYm8h_RRlggGeKz5i6O5MJ4CDrpYKyTZe-UzJTNIxdTnGESwVWxSQqQriQ00kIgZfOX2r5lEEhBPB3pSh-fiy0D1Z65jX_nN2NuV9aoFojBH6g=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMOzn61J4MUCXoVSQ4agzIeie0Ej_cishgLIzNa"
+    },
+    {
+      "id": "06",
+      "neighborhood": "Applewood",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential mid-century living room with teak console and warm neutral seating. A broad flat smooth white ceiling dominates the upper half. Soft natural daylight, authentic ordinary residential scale, accurate geometry. No people, no identifiable property, no actual-project claim, no before-after, no ratings or badges. Small tasteful readable footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Applewood • Mississauga\", \"AI-generated illustration\". Not an oversized ad poster; photographic interior remains the focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-19ce4da3-2c0a-42ca-a650-dbd436b942d2.png",
+      "imagePath": "images/06-applewood.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Applewood, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Bloor St & Rymal Rd, Mississauga, Ontario, L4Y. Reference coordinates: 43.603778, -79.606612. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.603778,
+      "referenceLongitude": -79.606612,
+      "referenceIntersection": "Bloor St & Rymal Rd, Mississauga, Ontario, L4Y",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434331465-ef2ftd2lz0r.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhB5AVr0oFdjuTKlL672Iv0L",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434331465-ef2ftd2lz0r.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZ6nt31m7u3OzHdhgdusaDtl_b89sTgxlbPOlgz8gOGNzICde57UF_dZBW7YzrzuVskEqdmXRrxCJxrqDwWhMnEetYIC4MVWExnW9KO-ml0DmkjjEQNzLntpv8bPtEnsY-db2slF4Zsh4sc",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZ6nt31m7u3OzHdhgdusaDtl_b89sTgxlbPOlgz8gOGNzICde57UF_dZBW7YzrzuVskEqdmXRrxCJxrqDwWhMnEetYIC4MVWExnW9KO-ml0DmkjjEQNzLntpv8bPtEnsY-db2slF4Zsh4sc=s300",
+          "createTime": "2026-10-19T18:26:35Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Applewood, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Bloor St & Rymal Rd, Mississauga, Ontario, L4Y. Reference coordinates: 43.603778, -79.606612. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhB5AVr0oFdjuTKlL672Iv0L",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHxMB_851MP3inI3cc89a1v3ln3ImHGjDrhsScoVq7sV4dWey_lWsckWyym-RfCgSHM42XRQfuvfbG1zImH8i3HRm-o81mDsMiueUH3IVQh72SFW-EoARO5_ij70vV_gGhbn9wFnYDLSMz=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNZlvHWrgQ5zF-3qyhZuonEyUI39wa44MQkD0hT"
+    },
+    {
+      "id": "07",
+      "neighborhood": "Erindale",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential modest townhouse dining room with oak table. A broad flat smooth white ceiling dominates the upper half. Soft natural daylight, authentic ordinary residential scale, accurate geometry. No people, no identifiable property, no actual-project claim, no before-after, no ratings or badges. Small tasteful readable footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Erindale • Mississauga\", \"AI-generated illustration\". Not an oversized ad poster; photographic interior remains the focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-f19b1d72-4f19-4d26-85f4-34da0ba44978.png",
+      "imagePath": "images/07-erindale.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Erindale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C. Reference coordinates: 43.559054, -79.660053. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.559054,
+      "referenceLongitude": -79.660053,
+      "referenceIntersection": "The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434332436-9oecoa6k1vh.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAUaZ7B0LEIPtZcnQsO6fez",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434332436-9oecoa6k1vh.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYVVSMh9ZHpuSnNJU9WWpfcvgXQ4LzBxVS4-_zUVoCTSd4uSEOLssGWw1AWS3gVx8WocPWJz-NzYpKnqayZ-GLk56iiQdawcEvSm0nW2nLhrgQksuqsn9odlAPB7XnoYQu0AYu2lqJYOA",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYVVSMh9ZHpuSnNJU9WWpfcvgXQ4LzBxVS4-_zUVoCTSd4uSEOLssGWw1AWS3gVx8WocPWJz-NzYpKnqayZ-GLk56iiQdawcEvSm0nW2nLhrgQksuqsn9odlAPB7XnoYQu0AYu2lqJYOA=s300",
+          "createTime": "2026-10-19T18:26:40Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Erindale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C. Reference coordinates: 43.559054, -79.660053. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAUaZ7B0LEIPtZcnQsO6fez",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLey8hdQXBcf-a0TfZCxJANs8MfgXJ4DNamJXrxit2TpwIBm8-kEpibcgE2OQctAZTvLWBFopfP6VHXz0P0rav0kou7P01VeKh4cX3zUA7-rv2vdMVA10jppcc10wv1d27k428gH3LKadA=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNUvdrHPdArMlgIuPzbxRDotxFgZiCqKgSzfjV6"
+    },
+    {
+      "id": "08",
+      "neighborhood": "Sheridan",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential bright family room with soft green armchairs. A broad flat smooth white ceiling dominates the upper half. Soft natural daylight, authentic ordinary residential scale, accurate geometry. No people, no identifiable property, no actual-project claim, no before-after, no ratings or badges. Small tasteful readable footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Sheridan • Mississauga\", \"AI-generated illustration\". Not an oversized ad poster; photographic interior remains the focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-4ac9d082-7871-4217-b8af-fa5f715e6b70.png",
+      "imagePath": "images/08-sheridan.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Sheridan, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Homelands Dr & Woking Cres, Mississauga, Ontario, L5K. Reference coordinates: 43.524999, -79.666821. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.524999,
+      "referenceLongitude": -79.666821,
+      "referenceIntersection": "Homelands Dr & Woking Cres, Mississauga, Ontario, L5K",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434331752-0zcb36lr28.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBPsVFfTkmwhAQiWXI3OKbq",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434331752-0zcb36lr28.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYYg_jWuFzHeNQvTVveaml5nUw2UeVIAsjVJm7xsmUd3KpUXvovYAQL_FiWFaVRPGxKJ-T57JaU-TtX80ZTda-d9XDisx8eTYrWbH0f1AgkiSm-jsX4nhEMTvRPshR3yPh1AqoZnQmKmsY",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYYg_jWuFzHeNQvTVveaml5nUw2UeVIAsjVJm7xsmUd3KpUXvovYAQL_FiWFaVRPGxKJ-T57JaU-TtX80ZTda-d9XDisx8eTYrWbH0f1AgkiSm-jsX4nhEMTvRPshR3yPh1AqoZnQmKmsY=s300",
+          "createTime": "2026-10-19T18:26:44Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Sheridan, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Homelands Dr & Woking Cres, Mississauga, Ontario, L5K. Reference coordinates: 43.524999, -79.666821. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBPsVFfTkmwhAQiWXI3OKbq",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxIUQU1eOhpIlkhRqdZP8Z4kkbNAkkBHC5-72-XCnxexfWo_3VTkE8p-ENpzwLeWRHrrTyI18xGVWQxCGOkKkI9dGg9Z9SMHr9o5Pv9abAmeYi2DmTALwhfvHJk2NgXcyNEzg-t4eVWok=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOcoymHQ70gFMgFq1IyFpW26MRmNGTjDZs4eJ2p"
+    },
+    {
+      "id": "09",
+      "neighborhood": "Erin Mills",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential quiet bedroom with white linen and reading chair. A broad flat smooth white ceiling dominates the upper half. Soft natural daylight, authentic ordinary residential scale, accurate geometry. No people, no identifiable property, no actual-project claim, no before-after, no ratings or badges. Small tasteful readable footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Erin Mills • Mississauga\", \"AI-generated illustration\". Not an oversized ad poster; photographic interior remains the focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-e0481f59-99db-4327-aef9-2f4499c2fd15.png",
+      "imagePath": "images/09-erin-mills.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L. Reference coordinates: 43.54714, -79.699537. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.54714,
+      "referenceLongitude": -79.699537,
+      "referenceIntersection": "Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434335156-3botc8w3y3f.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCoVedZdly2JzaDeVy2hcsV",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434335156-3botc8w3y3f.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYxCdZH7Mn9Ebcg32C0RHeDJ2Nmo62Q-VoFKunL2djCelDcrj9Bd2q9YFwcs1izaWVfZ4YuN5NxKI4i7HoeA7vClMKIciMhANk7TXUFWvFuA5_AbJiXtNDKBajKSU7YlIuFezwFi2zxYVvK",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYxCdZH7Mn9Ebcg32C0RHeDJ2Nmo62Q-VoFKunL2djCelDcrj9Bd2q9YFwcs1izaWVfZ4YuN5NxKI4i7HoeA7vClMKIciMhANk7TXUFWvFuA5_AbJiXtNDKBajKSU7YlIuFezwFi2zxYVvK=s300",
+          "createTime": "2026-10-19T18:26:49Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L. Reference coordinates: 43.54714, -79.699537. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCoVedZdly2JzaDeVy2hcsV",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9-5PEvt1X-F0NiqE3yRM7DXh2Mp8kc9_D5kMOgZYCT3Z-dPr0Ua7sfSemz8bL3Y3y5ah1vWw9BUgwUBU1NTFV8UCCT924SG9M6UPErhH6g1PeucwBCHWathAAEqhO5U0BXOKal4MRYUze=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMGfyvUnxwEufW_BAt2r95nvyqD0-cMIMQyKUgg"
+    },
+    {
+      "id": "10",
+      "neighborhood": "Central Erin Mills",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential open dining and lounge room with warm wood flooring. A broad flat smooth white ceiling dominates the upper half. Soft natural daylight, authentic ordinary residential scale, accurate geometry. No people, no identifiable property, no actual-project claim, no before-after, no ratings or badges. Small tasteful readable footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Central Erin Mills • Mississauga\", \"AI-generated illustration\". Not an oversized ad poster; photographic interior remains the focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-69690909-87fd-4eb4-ac6d-98fed81c1b22.png",
+      "imagePath": "images/10-central-erin-mills.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Central Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.560445, -79.720915. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.560445,
+      "referenceLongitude": -79.720915,
+      "referenceIntersection": "Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434333020-x4mykzll5uj.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBIFENztEw9KeuRZhkpxuyx",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434333020-x4mykzll5uj.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZn6EtNWQAFIU_FTpKBlTLOcUPm27CfBwj_WTCSsYTp9Mn5FlAJeeS3e2hCeU7TZy2DwbDxFCB3vnj7OHn_xBoTaqaj8Fu5qS-RdWQ4XJxPKa5z6Sn7SXjmVdxKQ2FEvWsoixWgnWtWB1XX",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZn6EtNWQAFIU_FTpKBlTLOcUPm27CfBwj_WTCSsYTp9Mn5FlAJeeS3e2hCeU7TZy2DwbDxFCB3vnj7OHn_xBoTaqaj8Fu5qS-RdWQ4XJxPKa5z6Sn7SXjmVdxKQ2FEvWsoixWgnWtWB1XX=s300",
+          "createTime": "2026-10-19T18:26:54Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Central Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.560445, -79.720915. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBIFENztEw9KeuRZhkpxuyx",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOGEBlcn0XyxqRRXrSHijyJW3k7k-Woq76I17Gssj0cLRIhmMYEGGnpgeCUkZ7PeQfUslQ6na4tFN0KcugX-LpCSu_k9z0yB6st8Jpp4-uujbFiH-z2NnUNUQZkbTO7nb6QnYwEna9N61d=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMxvumU1OJrCeufiJ7vHvc5jzIx3_TFzEEisa-y"
+    },
+    {
+      "id": "11",
+      "neighborhood": "Churchill Meadows",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential townhouse living room with cream sectional and garden view. Broad flat smooth white ceiling dominates upper half, good ceiling visibility. Natural daylight, ordinary believable house proportions, accurate geometry. No people, identifiable property, before-after, actual customer-project claim, ratings, prices or badges. Small readable tasteful footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Churchill Meadows • Mississauga\", \"AI-generated illustration\". Interior is the main subject, not oversized advertising typography.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-4309e1f7-6982-4628-be9a-7e35901c64a3.png",
+      "imagePath": "images/11-churchill-meadows.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Churchill Meadows, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M. Reference coordinates: 43.559687, -79.737329. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.559687,
+      "referenceLongitude": -79.737329,
+      "referenceIntersection": "Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434333215-73hz19cjuck.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDT7mUGndifJOsl8rW1tP2M",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434333215-73hz19cjuck.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYJm7HVPCuqQ5KCG0e-Sw0naF4u8LkTnxPG7BOf-vZV0rEpbwm1rwc1LljYZMcoeMSbMaHHJDweISwJAhshHzE0_3hUaOQuHLpZ3DCQ_NrSHO-YZU-N0wk_fI0N_gGKTOxK4PEILZykS0b6",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYJm7HVPCuqQ5KCG0e-Sw0naF4u8LkTnxPG7BOf-vZV0rEpbwm1rwc1LljYZMcoeMSbMaHHJDweISwJAhshHzE0_3hUaOQuHLpZ3DCQ_NrSHO-YZU-N0wk_fI0N_gGKTOxK4PEILZykS0b6=s300",
+          "createTime": "2026-10-19T18:26:58Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Churchill Meadows, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M. Reference coordinates: 43.559687, -79.737329. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDT7mUGndifJOsl8rW1tP2M",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUhbO8EGu4Rk5X3UXn5n1lGkZksgG7uREfn5e19fBJDGAOWqRzCefw51CMQe4l7xF_wQNDg5kt0nhTTBSf8WG5RoywJSroP5pFC3nUSaC6o0qrjKzp8bGZOGAh14z4NONIO6yI2KyyXiLh=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPwOsYiFXTeCQ08ERkQflDDF503uDHreaYI4skT"
+    },
+    {
+      "id": "12",
+      "neighborhood": "Streetsville",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential traditional home dining room with white trim and oak table. Broad flat smooth white ceiling dominates upper half, good ceiling visibility. Natural daylight, ordinary believable house proportions, accurate geometry. No people, identifiable property, before-after, actual customer-project claim, ratings, prices or badges. Small readable tasteful footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Streetsville • Mississauga\", \"AI-generated illustration\". Interior is the main subject, not oversized advertising typography.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-13dc119b-50f1-4be6-af71-e2b556d4a80d.png",
+      "imagePath": "images/12-streetsville.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Streetsville, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Vista Blvd & Turney Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.573755, -79.726764. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.573755,
+      "referenceLongitude": -79.726764,
+      "referenceIntersection": "Vista Blvd & Turney Dr, Mississauga, Ontario, L5M",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434334399-g07hzw7l80n.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAXBpIJoEYCB9sTV3HlH_r0",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434334399-g07hzw7l80n.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZnseywm_Yh4y9zgVqTTa7FTmagtygfnelGERAtlLZ6xhIEY55dspfjOgg0EB0lgcPs9nxvVTvicpZNMZ4GC9jF4MeDTX6MXyDapMTVwMKcXhq5mopcHR3nvzAkiSk50nrKp4vtQHEUXo5E",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZnseywm_Yh4y9zgVqTTa7FTmagtygfnelGERAtlLZ6xhIEY55dspfjOgg0EB0lgcPs9nxvVTvicpZNMZ4GC9jF4MeDTX6MXyDapMTVwMKcXhq5mopcHR3nvzAkiSk50nrKp4vtQHEUXo5E=s300",
+          "createTime": "2026-10-19T18:27:03Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Streetsville, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Vista Blvd & Turney Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.573755, -79.726764. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAXBpIJoEYCB9sTV3HlH_r0",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMVbPaS3lduA8Y7iz3gOKT4Ca0qmZzYioROvm17miQupNid93V2AzB3Y5vma9NOEOdUAMPUzlAK9P3_rcMmDxJ6sL4UiA70YDl-V6zni3c_J9rKHShV6L6vQLVOYeCWk63NoW0uHnNAhHj=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMrsv6k1yi8CX1M8uzBvg-GEJh3IOe4zQ3JSaHR"
+    },
+    {
+      "id": "13",
+      "neighborhood": "Meadowvale",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential compact family room with neutral sofa and natural wood shelving. Broad flat smooth white ceiling dominates upper half, good ceiling visibility. Natural daylight, ordinary believable house proportions, accurate geometry. No people, identifiable property, before-after, actual customer-project claim, ratings, prices or badges. Small readable tasteful footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Meadowvale • Mississauga\", \"AI-generated illustration\". Interior is the main subject, not oversized advertising typography.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-c646f643-65bd-40c6-bb5d-5034fa39070d.png",
+      "imagePath": "images/13-meadowvale.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Meadowvale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N. Reference coordinates: 43.579745, -79.753911. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.579745,
+      "referenceLongitude": -79.753911,
+      "referenceIntersection": "Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434334469-2ftvorjkyts.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBIy-48xBxMwaA5ZQBwYO3t",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434334469-2ftvorjkyts.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OahZcMSRXT7YxLAFkTaDAfI0HtvqDu6SNSC0AHSaRcyJtpEcLwxPQhjJob9o0S_ia-JfNGRjjh3dQw7olA5r74XGGZG_H3ImOlQSpyox61wNj77BwK1_kENngZQRr8s5y5bTu6LD2IkYa1-",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OahZcMSRXT7YxLAFkTaDAfI0HtvqDu6SNSC0AHSaRcyJtpEcLwxPQhjJob9o0S_ia-JfNGRjjh3dQw7olA5r74XGGZG_H3ImOlQSpyox61wNj77BwK1_kENngZQRr8s5y5bTu6LD2IkYa1-=s300",
+          "createTime": "2026-10-19T18:27:07Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Meadowvale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N. Reference coordinates: 43.579745, -79.753911. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBIy-48xBxMwaA5ZQBwYO3t",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLepFP8ulXDm3lFpMkQw7Ie-yAYlQOeC_5bhhxDc1Bh35VgrdrRMVkjojAvHD_ietqhqT6ITy58baOzlF0YeRzWlLvUpuqi_eOtFM0_OykIGw9DHeg9n84OMS_GFfSsG6dub-kKiuNpfMW10=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOIPYJC5p7saEo6y_P_TWuMVPtQU4sVeR3OVJr0"
+    },
+    {
+      "id": "14",
+      "neighborhood": "Lisgar",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential bedroom with soft blue linen and simple pendant. Broad flat smooth white ceiling dominates upper half, good ceiling visibility. Natural daylight, ordinary believable house proportions, accurate geometry. No people, identifiable property, before-after, actual customer-project claim, ratings, prices or badges. Small readable tasteful footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Lisgar • Mississauga\", \"AI-generated illustration\". Interior is the main subject, not oversized advertising typography.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-793b53f1-f207-49aa-bfdd-08735dc260f9.png",
+      "imagePath": "images/14-lisgar.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Lisgar, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N. Reference coordinates: 43.576085, -79.782731. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.576085,
+      "referenceLongitude": -79.782731,
+      "referenceIntersection": "Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434339474-7q056r0ck2t.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBMjXRKkqhErSdq6rU3hCPs",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434339474-7q056r0ck2t.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObJgPJEOE8FeroufrJ4NOaxPEQCVbx5ciHx_s7l8R_lHw_OIT8KJXMFyS5_u5h1m9YrHvj6dXrjdwZ11gp2Xxo9dfnmFTfHeKKlxNrQctmzlFpA5at-V2KofNpYeyLWlCZBansciX0oTEsX",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObJgPJEOE8FeroufrJ4NOaxPEQCVbx5ciHx_s7l8R_lHw_OIT8KJXMFyS5_u5h1m9YrHvj6dXrjdwZ11gp2Xxo9dfnmFTfHeKKlxNrQctmzlFpA5at-V2KofNpYeyLWlCZBansciX0oTEsX=s300",
+          "createTime": "2026-10-19T18:27:11Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Lisgar, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N. Reference coordinates: 43.576085, -79.782731. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBMjXRKkqhErSdq6rU3hCPs",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTjRidHOK2-d2zaogJ2_sE8Z9VT2L5AvkMW95hLAHdRVIOvcCMJJUTgSIWy5bYIazJRTpdyhXnjC2objAD2GY9wsYhByow1nGV_6Bze6zZ5Q6n7W27ovVgA21wmz6HMvP31QqoPmCd9q-V=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNws0xbP7sbcy7eSj90ndjzqBwWkuWoDhbwPIbW"
+    },
+    {
+      "id": "15",
+      "neighborhood": "East Credit",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. A realistic Ontario residential warm open plan living room with pale wood floor. Broad flat smooth white ceiling dominates upper half, good ceiling visibility. Natural daylight, ordinary believable house proportions, accurate geometry. No people, identifiable property, before-after, actual customer-project claim, ratings, prices or badges. Small readable tasteful footer inside generous safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving East Credit • Mississauga\", \"AI-generated illustration\". Interior is the main subject, not oversized advertising typography.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-c9fe0b88-dbb6-4e13-813e-64de5dbf81ea.png",
+      "imagePath": "images/15-east-credit.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: East Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Creditview Rd & Willow Way, Mississauga, Ontario, L5M. Reference coordinates: 43.590444, -79.702318. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.590444,
+      "referenceLongitude": -79.702318,
+      "referenceIntersection": "Creditview Rd & Willow Way, Mississauga, Ontario, L5M",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434342459-u0mtscnqu7.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhD-zqnVE_j_dSfposBW_TmQ",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434342459-u0mtscnqu7.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYtjdNSmaOM2YCisQo0bGnp5UnFy5kxP4Jhd_BgZe4IrE9mIEAPI9J7AX5iMVXa-eVLeE-pXlnjvFxtG0B8L7FO3Hut7BXzIe6xCd2AH2KTA9w3BEdt1D4mzVi10J1OnfyGScpWWBGcDXNi",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYtjdNSmaOM2YCisQo0bGnp5UnFy5kxP4Jhd_BgZe4IrE9mIEAPI9J7AX5iMVXa-eVLeE-pXlnjvFxtG0B8L7FO3Hut7BXzIe6xCd2AH2KTA9w3BEdt1D4mzVi10J1OnfyGScpWWBGcDXNi=s300",
+          "createTime": "2026-10-19T18:27:15Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: East Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Creditview Rd & Willow Way, Mississauga, Ontario, L5M. Reference coordinates: 43.590444, -79.702318. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhD-zqnVE_j_dSfposBW_TmQ",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLerewen-Fr7HCTOEc7WGkEJI-ChjkIEbsl-tW6RR4vLfeLF2zBcIvl25jmQG8lf2g-M8702BwCyskBEdR4rRhievVEYO_3q3ulklTzVENufhZQx3vqZP1Gzns8dAGVf-Q1bC99C5EFEFdoy=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNscsZGtTM_eVUIATg-mqbboD6sQxBGU2xZYdKj"
+    },
+    {
+      "id": "16",
+      "neighborhood": "Mineola",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential dining nook with round oak table and soft botanical curtains. Main focus is the expansive smooth white ceiling occupying upper half, natural daylight with gentle shadows, accurate house geometry and ordinary residential scale. No workers or people, no recognizable property, no before-after labels or completed job claims, no ratings, prices or badges. Elegant small legible footer in safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Mineola • Mississauga\", \"AI-generated illustration\". Distinct welcoming interior, no excessive marketing text.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-d97f8223-b0b4-43d2-998b-6b5713cd0c3c.png",
+      "imagePath": "images/16-mineola.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Mineola, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G. Reference coordinates: 43.56676, -79.585188. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.56676,
+      "referenceLongitude": -79.585188,
+      "referenceIntersection": "Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434336962-det8niffqdn.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDuwi6Pfv563nKULk_atWiW",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434336962-det8niffqdn.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYMe_vVUOAyVTUQhTrKBjW4YiMLQkX7Oj6rmmL4OMEVCuAhBAOV7ZGNv-_J974UhS28ak5XVZe1Vb-abgormeSkyRUmpcSdAw4ri9c6Gm93t9kO31XFkSH4X3UrfLk2k1iIDum5PY0oE_0",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYMe_vVUOAyVTUQhTrKBjW4YiMLQkX7Oj6rmmL4OMEVCuAhBAOV7ZGNv-_J974UhS28ak5XVZe1Vb-abgormeSkyRUmpcSdAw4ri9c6Gm93t9kO31XFkSH4X3UrfLk2k1iIDum5PY0oE_0=s300",
+          "createTime": "2026-10-19T18:27:19Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Mineola, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G. Reference coordinates: 43.56676, -79.585188. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDuwi6Pfv563nKULk_atWiW",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzzb8gCw-ToqW1zQaAfxYpSaBN6dMIZmgC4bXr9-a8omUlF5vbXpobYKU0pVhG33LLq5wms6EvFTZBA7PBO8ZdDytY8k-ybT4Bo08HP2hA941AGIcqwKEhj0hB0du-2w0fFTQizUt9h6A=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOVi-nGJNNMGrRftCccKlGg86c4__3t-87GriPi"
+    },
+    {
+      "id": "17",
+      "neighborhood": "Lorne Park",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential calm main bedroom with pale green bedding and oak side tables. Main focus is the expansive smooth white ceiling occupying upper half, natural daylight with gentle shadows, accurate house geometry and ordinary residential scale. No workers or people, no recognizable property, no before-after labels or completed job claims, no ratings, prices or badges. Elegant small legible footer in safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Lorne Park • Mississauga\", \"AI-generated illustration\". Distinct welcoming interior, no excessive marketing text.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-f5b3f24b-3683-4ed3-b42c-47636ee14911.png",
+      "imagePath": "images/17-lorne-park.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Lorne Park, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H. Reference coordinates: 43.536251, -79.628478. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.536251,
+      "referenceLongitude": -79.628478,
+      "referenceIntersection": "Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434338760-9y39ngw84e4.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCVrOO3oc_k-0J5WukK045k",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434338760-9y39ngw84e4.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObFDhjHE_h-wSPmQ_j-v0-3rGPIg1FHYo-RqmnAV_DLDwzny9LDqiVQhUUku1laq0sBSOndcG_44vOF06xEobI7UQSQJM8P52-uSrYPj1E-0tplL0KHkCPELTG0WR_Jdn6bQqGDPSDGpQ-5",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObFDhjHE_h-wSPmQ_j-v0-3rGPIg1FHYo-RqmnAV_DLDwzny9LDqiVQhUUku1laq0sBSOndcG_44vOF06xEobI7UQSQJM8P52-uSrYPj1E-0tplL0KHkCPELTG0WR_Jdn6bQqGDPSDGpQ-5=s300",
+          "createTime": "2026-10-19T18:27:23Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Lorne Park, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H. Reference coordinates: 43.536251, -79.628478. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCVrOO3oc_k-0J5WukK045k",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLex6QAyZmRjrYjwojYbI6QJxIl5RIO4moiaE6TUVHtRhVDJaLCSJKWZnYiawoNs9KXv4Ke1nwcwe1UBCpwyDE7Xnp6QUMrppeubDMmVY7YOMJ35O_1M8zD18F3Ik2YVvsLGwNDFlejJ9vH1=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPoY3JkxYSywdRGUGZg8l8P9-23zOGEHGpNACgS"
+    },
+    {
+      "id": "18",
+      "neighborhood": "Clarkson",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential bungalow dining room with terracotta accents and maple furniture. Main focus is the expansive smooth white ceiling occupying upper half, natural daylight with gentle shadows, accurate house geometry and ordinary residential scale. No workers or people, no recognizable property, no before-after labels or completed job claims, no ratings, prices or badges. Elegant small legible footer in safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Clarkson • Mississauga\", \"AI-generated illustration\". Distinct welcoming interior, no excessive marketing text.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-bd1c3f1a-ed60-453f-a0a7-4e78bb60cf3d.png",
+      "imagePath": "images/18-clarkson.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Clarkson, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J. Reference coordinates: 43.515176, -79.643889. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.515176,
+      "referenceLongitude": -79.643889,
+      "referenceIntersection": "Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434344932-xrv7e80w7t.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBoLxfxjZN0qHyvqO7zTsPs",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434344932-xrv7e80w7t.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OabgjeY2iGsfPiRd5AZcCrenidJtjktd2od6ppstcL5XyyoC7yqnuNooUpJCJjqnLUO6EW6gNvOZ2rk0c5U9lrXXWGXUCaLZU6RbjpttkGAUwX9FXs68MTrS75eFi_-zwcu5UvZIFK4qvg",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OabgjeY2iGsfPiRd5AZcCrenidJtjktd2od6ppstcL5XyyoC7yqnuNooUpJCJjqnLUO6EW6gNvOZ2rk0c5U9lrXXWGXUCaLZU6RbjpttkGAUwX9FXs68MTrS75eFi_-zwcu5UvZIFK4qvg=s300",
+          "createTime": "2026-10-19T18:27:27Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Clarkson, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J. Reference coordinates: 43.515176, -79.643889. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBoLxfxjZN0qHyvqO7zTsPs",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYokWimkkIDlazm6UgccaHPW5w3aDzg1hZDjd7VuxY_rZJG-gxtrTs7QV29LUSg4GM756LFLXvOgYTaop6F7zTydBKytFBifklYCXMj3sZN8iIMFu_dM7WDQ6n-cDTb5algwcDeXfzbKM=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPWR6Pkm6hybZeAyw9cu4cf6CmumFKrFtKko1Pc"
+    },
+    {
+      "id": "19",
+      "neighborhood": "Lakeview",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential family living room with reading corner and woven rug. Main focus is the expansive smooth white ceiling occupying upper half, natural daylight with gentle shadows, accurate house geometry and ordinary residential scale. No workers or people, no recognizable property, no before-after labels or completed job claims, no ratings, prices or badges. Elegant small legible footer in safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Lakeview • Mississauga\", \"AI-generated illustration\". Distinct welcoming interior, no excessive marketing text.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-b34973c8-e1f3-421b-9758-5178a7054045.png",
+      "imagePath": "images/19-lakeview.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Lakeview, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E. Reference coordinates: 43.585826, -79.571066. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.585826,
+      "referenceLongitude": -79.571066,
+      "referenceIntersection": "Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434341284-zzu192pbhhk.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCoX3_UcfgGWcapBErTqTNL",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434341284-zzu192pbhhk.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OY3i4JnRfXlYZbsLZgysjonBryClMB8DnOX355LpcGS4NWWUD7cHtYzIOJpf6jC65cWwKQBIlCkUjj08jtxC01kPzMM1vXLes0JG-K3cpaZHCG69iXlVqRgmcWzwwFLRO51j6ObQopOto8",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OY3i4JnRfXlYZbsLZgysjonBryClMB8DnOX355LpcGS4NWWUD7cHtYzIOJpf6jC65cWwKQBIlCkUjj08jtxC01kPzMM1vXLes0JG-K3cpaZHCG69iXlVqRgmcWzwwFLRO51j6ObQopOto8=s300",
+          "createTime": "2026-10-19T18:27:30Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Lakeview, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E. Reference coordinates: 43.585826, -79.571066. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCoX3_UcfgGWcapBErTqTNL",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6KlfJh8ga35A38VSjDaH5Cj8zcd-Mglivy3Nxpa-MqBZjF_i3hj11DfEMJ_6zste-33LTlpWD9WuXRJ_9pMQ5Y1CJBEMYDYXzKvvKSamOsgOYG2UyLoZImjv2LnF0ZNbXZccodqaXTeo=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPqena4XIgi04EpeB_C1MyAklT6HXiY6ZFOzW6b"
+    },
+    {
+      "id": "20",
+      "neighborhood": "Port Credit",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential home office with compact desk and comfortable lounge chair. Main focus is the expansive smooth white ceiling occupying upper half, natural daylight with gentle shadows, accurate house geometry and ordinary residential scale. No workers or people, no recognizable property, no before-after labels or completed job claims, no ratings, prices or badges. Elegant small legible footer in safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Port Credit • Mississauga\", \"AI-generated illustration\". Distinct welcoming interior, no excessive marketing text.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-3ef3bad6-8c4c-4311-9817-820c12a68cf7.png",
+      "imagePath": "images/20-port-credit.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Port Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Queen St W & Maple Ave N, Mississauga, Ontario, L5H. Reference coordinates: 43.544108, -79.599223. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.544108,
+      "referenceLongitude": -79.599223,
+      "referenceIntersection": "Queen St W & Maple Ave N, Mississauga, Ontario, L5H",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434342009-pf9miw8mrg.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDffiJK8KzcVdbRsHJP93R2",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434342009-pf9miw8mrg.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZV1nlQFbCYkJNKgQu4CZwtsr5BV6VG8Mj3ETDpzqms_dxAw8DHVU131jgtRAujkR02ty2hX-dtc0D6cfjQtvKpMlqfBL-HGw9Hg1CI_7cPThOKW5Z7JPLCCG-0W-wfjFaNxG7ZsY1S0YN0",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZV1nlQFbCYkJNKgQu4CZwtsr5BV6VG8Mj3ETDpzqms_dxAw8DHVU131jgtRAujkR02ty2hX-dtc0D6cfjQtvKpMlqfBL-HGw9Hg1CI_7cPThOKW5Z7JPLCCG-0W-wfjFaNxG7ZsY1S0YN0=s300",
+          "createTime": "2026-10-19T18:27:35Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Port Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Queen St W & Maple Ave N, Mississauga, Ontario, L5H. Reference coordinates: 43.544108, -79.599223. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDffiJK8KzcVdbRsHJP93R2",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMgNtwsfEyREdFEfFpYgzxcXLqvlo5OUXIzKaZSymBE1TRivhVPYeJJgoIuPGU808hxiomAGDmupd4416OLl9mClbPI9gTAmyHuhXr3VbqCG00nZ7EhSOwggtV0AEmdRC9S44w3K28quXB=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOwxWNPaK3Os2FhP7Z8069vqOfBii496k7BgGwL"
+    },
+    {
+      "id": "21",
+      "neighborhood": "Applewood",
+      "prompt": "Create one landscape photorealistic promotional interior illustration for EPF Pro Services popcorn ceiling removal. Realistic Ontario cozy bedroom with cream duvet and walnut dresser. Broad smooth white ceiling is main subject and upper half of frame, natural daylight, ordinary residential scale and accurate geometry. No people, real-property claim, identifiable address, before-after, prices or ratings. Small readable footer only with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Applewood • Mississauga\", \"AI-generated illustration\". Keep text in generous safe margins.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-b2fd5093-83d7-4273-b6aa-8099a2465ed2.png",
+      "imagePath": "images/21-applewood.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Applewood, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Bloor St & Rymal Rd, Mississauga, Ontario, L4Y. Reference coordinates: 43.603778, -79.606612. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.603778,
+      "referenceLongitude": -79.606612,
+      "referenceIntersection": "Bloor St & Rymal Rd, Mississauga, Ontario, L4Y",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434344307-ihxcvplcp4e.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCXMey6QxS-RmQZMu32Qndi",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434344307-ihxcvplcp4e.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObmcpJOa2ybcBdNvZxMfIKj4zPOJfRvzHnEOub6jjQ47kuvqCb2O32Y5kvC-Qgj_whsXa3X93BRFaYnIuWwROciPDm1vM9W4o2CvBqsdafLaHcf8y-azgBSFK6NLQC_6rThU7ZhjQ5soYof",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObmcpJOa2ybcBdNvZxMfIKj4zPOJfRvzHnEOub6jjQ47kuvqCb2O32Y5kvC-Qgj_whsXa3X93BRFaYnIuWwROciPDm1vM9W4o2CvBqsdafLaHcf8y-azgBSFK6NLQC_6rThU7ZhjQ5soYof=s300",
+          "createTime": "2026-10-19T18:27:39Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Applewood, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Bloor St & Rymal Rd, Mississauga, Ontario, L4Y. Reference coordinates: 43.603778, -79.606612. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCXMey6QxS-RmQZMu32Qndi",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdncaPC4068ivK_n4tC3slkCuT39WtOjKZd0t23VaxlA-Ni45-O8BNsHPSzSHkNy_fRac0NsYWl-uZw93liyamHrNObYykRhD3OKrIPiQnJC1qJXJhY3dQ9BAcht_fCSFXaSN-PZ3pTj5zj=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPAI0sOf8xt6sq8VrKE2LLdX5MmOZERpd8Aos56"
+    },
+    {
+      "id": "22",
+      "neighborhood": "Erindale",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential living room with slate blue sofa and oak coffee table. Broad flat smooth white ceiling prominently occupies upper half of frame. Natural window light, plausible modest residential dimensions, accurate construction geometry. No people, identifiable property, before-after labels, ratings, prices, badges or claims of actual completed work. Small legible restrained footer inside safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Erindale • Mississauga\", \"AI-generated illustration\". Keep the room and ceiling as the focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-bfcf5994-23f7-4ae9-abb6-252a24c9fc19.png",
+      "imagePath": "images/22-erindale.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Erindale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C. Reference coordinates: 43.559054, -79.660053. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.559054,
+      "referenceLongitude": -79.660053,
+      "referenceIntersection": "The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434343791-4keertnrcu.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCvbcYlo99SphxzDxrlYk2e",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434343791-4keertnrcu.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaVlzxgGOvGv47YsIn-e7KlF5Pcpnm24AZbdnziG02Cfzz7q47olNFkvnjCfRPoVXx5HMB1CKWPFZxyCurb9qVvVkcDyZ0HgRWTGl6108O901iMqeoGKDttj0H29PQqsn7cd4fTeKWtcMi_",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaVlzxgGOvGv47YsIn-e7KlF5Pcpnm24AZbdnziG02Cfzz7q47olNFkvnjCfRPoVXx5HMB1CKWPFZxyCurb9qVvVkcDyZ0HgRWTGl6108O901iMqeoGKDttj0H29PQqsn7cd4fTeKWtcMi_=s300",
+          "createTime": "2026-10-19T18:27:43Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Erindale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C. Reference coordinates: 43.559054, -79.660053. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCvbcYlo99SphxzDxrlYk2e",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLecs7Wkhlos30sUpKIOL3oqktq-aSD4q73CoGLstyjsmz1w7yq-nrJkunmYiyi2ge6lgEsC-I28Isqovs1K2vbRuD2sxLorxS6AisVkIHdFPb5FEzHdkOkR9MBl1hyh_FEWdd6DqnFp01yo=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPazfyuckD9eFVITinNj82E1RGfwi9urq6wgVyk"
+    },
+    {
+      "id": "23",
+      "neighborhood": "Sheridan",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential simple dining room with warm maple table and linen chairs. Broad flat smooth white ceiling prominently occupies upper half of frame. Natural window light, plausible modest residential dimensions, accurate construction geometry. No people, identifiable property, before-after labels, ratings, prices, badges or claims of actual completed work. Small legible restrained footer inside safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Sheridan • Mississauga\", \"AI-generated illustration\". Keep the room and ceiling as the focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-f2c2721d-9815-406e-b2ee-8ca5745f20f7.png",
+      "imagePath": "images/23-sheridan.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Sheridan, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Homelands Dr & Woking Cres, Mississauga, Ontario, L5K. Reference coordinates: 43.524999, -79.666821. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.524999,
+      "referenceLongitude": -79.666821,
+      "referenceIntersection": "Homelands Dr & Woking Cres, Mississauga, Ontario, L5K",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434349894-bodrwzmbb.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCkKVQNvnDkEQVwhuVqdgaG",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434349894-bodrwzmbb.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYGjzgV7wdOYDB2lhnnBju8JbPkSZomgtdgUxGtJKrkG69byQ4SOxoqofRHH0yqrd_PyQdZtUtI14liTQUSWLssiO0AN2grhjWa-82LsOrudvA2mec9lx6eIOrv03G3_GyANz4Scv52Kupn",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYGjzgV7wdOYDB2lhnnBju8JbPkSZomgtdgUxGtJKrkG69byQ4SOxoqofRHH0yqrd_PyQdZtUtI14liTQUSWLssiO0AN2grhjWa-82LsOrudvA2mec9lx6eIOrv03G3_GyANz4Scv52Kupn=s300",
+          "createTime": "2026-10-19T18:27:48Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Sheridan, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Homelands Dr & Woking Cres, Mississauga, Ontario, L5K. Reference coordinates: 43.524999, -79.666821. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCkKVQNvnDkEQVwhuVqdgaG",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeq3UO3rox8HcLy_avowKcNg48L1Oe_f54u4xhyZ-Qa3YNln-4KB6Ucs7Z9Jk71IKYBiveNiB0Cghf7lm6b0Ex5e4gGXB19sxiMJxqlM12XQnf1AGuVx8AQs3uO5dp--_Joz31Qmlo5dgAU=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN_QZzjd6YcW6qoz5NPtu015uag02-nIbbR1mxi"
+    },
+    {
+      "id": "24",
+      "neighborhood": "Erin Mills",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential townhome home office with soft green walls and wooden desk. Broad flat smooth white ceiling prominently occupies upper half of frame. Natural window light, plausible modest residential dimensions, accurate construction geometry. No people, identifiable property, before-after labels, ratings, prices, badges or claims of actual completed work. Small legible restrained footer inside safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Erin Mills • Mississauga\", \"AI-generated illustration\". Keep the room and ceiling as the focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-32ab1e20-25ca-4c16-b359-9f0d9a0df9ee.png",
+      "imagePath": "images/24-erin-mills.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L. Reference coordinates: 43.54714, -79.699537. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.54714,
+      "referenceLongitude": -79.699537,
+      "referenceIntersection": "Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434345130-8rch6axf1eu.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCMxru6q57o1oQBQG0faYpB",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434345130-8rch6axf1eu.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObhGoF95VjwhkAuzy5yrWN24GQIs_RbcIM0B63_4lqY2NPneW56kxgowL4SWu_iAd3e6N49wBmjzzDKoOms6eesShjXv9AaYY2QhHjhhVRLoJNxujGEEhTfqhTHbBGyqPIe8ntYUfP4oT82",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObhGoF95VjwhkAuzy5yrWN24GQIs_RbcIM0B63_4lqY2NPneW56kxgowL4SWu_iAd3e6N49wBmjzzDKoOms6eesShjXv9AaYY2QhHjhhVRLoJNxujGEEhTfqhTHbBGyqPIe8ntYUfP4oT82=s300",
+          "createTime": "2026-10-19T18:27:53Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L. Reference coordinates: 43.54714, -79.699537. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCMxru6q57o1oQBQG0faYpB",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdG_qNX0VPOkMDg2aZ_3au3xY_tGtEAz808cwRiROTvI5d9t8aaSZJViG9XC58PLHMIBrq293kqj6AJn51Z-RkJr1sdmQOcxQk_F4aNKvoIuNmgHCcLzsfipJ4bo2ndW05Qg5K5ILyo5Mm2=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOBjcYtrWLOyrrpkt8TAKC7qWecr7sMfAZ0EXIb"
+    },
+    {
+      "id": "25",
+      "neighborhood": "Central Erin Mills",
+      "prompt": "Create one landscape photorealistic promotional interior illustration for EPF Pro Services popcorn ceiling removal. Realistic Ontario comfortable family lounge with caramel armchair and bookshelves. Broad smooth white ceiling is main subject and upper half of frame, natural daylight, ordinary residential scale and accurate geometry. No people, real-property claim, identifiable address, before-after, prices or ratings. Small readable footer only with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Central Erin Mills • Mississauga\", \"AI-generated illustration\". Keep text in generous safe margins.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-e7310d0d-f52e-47d7-a861-78b239e15815.png",
+      "imagePath": "images/25-central-erin-mills.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Central Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.560445, -79.720915. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.560445,
+      "referenceLongitude": -79.720915,
+      "referenceIntersection": "Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434348544-s3nqhbdlka.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBdHkGXqqFNmMh3i1kwIqco",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434348544-s3nqhbdlka.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZnqSha4JgO3pSrgOKK9I8seIXFKrA0T7dwwZvHJucJlioUSAmu_60VN7MvHEU8aWxPAn1dxCNfWV7vcqkrf9WGXveY809SQzltHrXBJyFw7IrylFadqgH_TvEfo7S_sHqDdFEPEsoQcvvJ",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZnqSha4JgO3pSrgOKK9I8seIXFKrA0T7dwwZvHJucJlioUSAmu_60VN7MvHEU8aWxPAn1dxCNfWV7vcqkrf9WGXveY809SQzltHrXBJyFw7IrylFadqgH_TvEfo7S_sHqDdFEPEsoQcvvJ=s300",
+          "createTime": "2026-10-19T18:27:59Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Central Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.560445, -79.720915. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBdHkGXqqFNmMh3i1kwIqco",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLds3zB7I0Vwye3J0hUJhawknql7bPHFplJfP-_8Nflrdh9pXBVZ7y_8MWRQfEmXyannYvrSNQ6JojOCYTxuO-8V142vVjmnlgTvEWTFpOnmXjFcqH18Gmtf3gCOavb0PtyjWdD0S5by1Koi=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMmmuQ4rPCigK7C2YL2pqS8RbL4p3osc5XFzGwr"
+    },
+    {
+      "id": "26",
+      "neighborhood": "Churchill Meadows",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential dining room with pale oak table and olive upholstered chairs. Broad flat smooth white ceiling prominently occupies upper half, natural daylight, believable ordinary home proportions, accurate geometry. No people, recognizable property, before-after, ratings, prices, badges or actual project claims. Small restrained clear footer inside safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Churchill Meadows • Mississauga\", \"AI-generated illustration\". Ceiling and interior remain primary visual focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-ab44ff63-e0e5-46f6-a982-0f690f9da44b.png",
+      "imagePath": "images/26-churchill-meadows.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Churchill Meadows, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M. Reference coordinates: 43.559687, -79.737329. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.559687,
+      "referenceLongitude": -79.737329,
+      "referenceIntersection": "Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434346518-b46o2l9s908.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAxD7GU2MxfQ-fN4HlW-ZLH",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434346518-b46o2l9s908.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObmXARbz2TzjK4X61wqaTiv8c1e_MOQr53b5fQnoP1Kcmfg6GsEpeIJKkVxsqE4vc3CVHsji30xWS0tGreZD-tcxx5OCCCpA_sZxbXo4L9FpAMEUzKBfi2o5dXF7ePOfbooQE3RQWzLZS3Z",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObmXARbz2TzjK4X61wqaTiv8c1e_MOQr53b5fQnoP1Kcmfg6GsEpeIJKkVxsqE4vc3CVHsji30xWS0tGreZD-tcxx5OCCCpA_sZxbXo4L9FpAMEUzKBfi2o5dXF7ePOfbooQE3RQWzLZS3Z=s300",
+          "createTime": "2026-10-19T18:28:03Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Churchill Meadows, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M. Reference coordinates: 43.559687, -79.737329. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAxD7GU2MxfQ-fN4HlW-ZLH",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDPBfYbjEfuqDmpgzv3w75yRbAb0PFohyvhiXZ0OO7aDKpM3aMF1UMxQvzuidxvoQrULNDhIWs_itnEjviMuvsR0XClEziRQDw675BFhek5xDLno3Y8G1NKlrWaN9sVOMMPsy3uGQQN7e-=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMxiSHGg95CsCUQQSKqAnF47nkonZS3Ja0bF-2U"
+    },
+    {
+      "id": "27",
+      "neighborhood": "Streetsville",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential home bedroom with white trim and deep blue bedspread. Broad flat smooth white ceiling prominently occupies upper half, natural daylight, believable ordinary home proportions, accurate geometry. No people, recognizable property, before-after, ratings, prices, badges or actual project claims. Small restrained clear footer inside safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Streetsville • Mississauga\", \"AI-generated illustration\". Ceiling and interior remain primary visual focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-94f479cd-af1e-4f0e-aefb-7aefc6c7e551.png",
+      "imagePath": "images/27-streetsville.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Streetsville, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Vista Blvd & Turney Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.573755, -79.726764. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.573755,
+      "referenceLongitude": -79.726764,
+      "referenceIntersection": "Vista Blvd & Turney Dr, Mississauga, Ontario, L5M",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434347983-41jdfhebbvh.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhC3c3KnJgBP_DmmRqL_lX6C",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434347983-41jdfhebbvh.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYJkfUAHaStF0ePyzS61kXr19UIfyCIYxQlYGa9ABlU8BaumkChTHtI-lChOzO1QXVTUkS1zkr_W6U_PxbRUg6wHDdXeNoaJh7-ZsG6BvfIOOkrxMtlHvc59S913FE6kaZCMIwFvxPIk2UB",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYJkfUAHaStF0ePyzS61kXr19UIfyCIYxQlYGa9ABlU8BaumkChTHtI-lChOzO1QXVTUkS1zkr_W6U_PxbRUg6wHDdXeNoaJh7-ZsG6BvfIOOkrxMtlHvc59S913FE6kaZCMIwFvxPIk2UB=s300",
+          "createTime": "2026-10-19T18:28:06Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Streetsville, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Vista Blvd & Turney Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.573755, -79.726764. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhC3c3KnJgBP_DmmRqL_lX6C",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7gM7RhmRg0TPSZOp5bOOY3IPzCL_O66V97RQMgX-VpQ5sFNotcdek4WziJCucTEse8pZO7Pd3kNaiJxaImPKYpomj0p1rVdmph2YLEoDokby7yPLHSDXlztYu96CXgCN7ZAnhFyY-edca=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNoiD9hC1WxyZx-ATbPnZIfSnD3OTbP6Dp2hthJ"
+    },
+    {
+      "id": "28",
+      "neighborhood": "Meadowvale",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential family dining area with walnut furniture and woven rug. Broad flat smooth white ceiling prominently occupies upper half, natural daylight, believable ordinary home proportions, accurate geometry. No people, recognizable property, before-after, ratings, prices, badges or actual project claims. Small restrained clear footer inside safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Meadowvale • Mississauga\", \"AI-generated illustration\". Ceiling and interior remain primary visual focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-3e237e49-d5e9-4f13-960f-f9862cd6f94b.png",
+      "imagePath": "images/28-meadowvale.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Meadowvale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N. Reference coordinates: 43.579745, -79.753911. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.579745,
+      "referenceLongitude": -79.753911,
+      "referenceIntersection": "Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434348081-u2g6xgv05m.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBAN4hbIKavo8Y-3McE7diP",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434348081-u2g6xgv05m.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Ob2EIiiYLgNboZ4pWEFRNjVfuciVG-ywY3MI_LRtFe366vp_PAEzwMd-pAOcq3tzkwpkGg5rFIy2AWnq5wNzRXdx9anTgHeHs5cdHsAlzfKfnJeOVxPByftRh_nIHBldnNv_e37gpo_QOs",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Ob2EIiiYLgNboZ4pWEFRNjVfuciVG-ywY3MI_LRtFe366vp_PAEzwMd-pAOcq3tzkwpkGg5rFIy2AWnq5wNzRXdx9anTgHeHs5cdHsAlzfKfnJeOVxPByftRh_nIHBldnNv_e37gpo_QOs=s300",
+          "createTime": "2026-10-19T18:28:10Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Meadowvale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N. Reference coordinates: 43.579745, -79.753911. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBAN4hbIKavo8Y-3McE7diP",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLelYNIdnza5dAv0JMja-Y0L0BRE8sUQg2YU9w0Nl32PGKl41_d1x469f4RKd-XUuB0wi-nNJq8iskUfdJdl0u4K9_tnr32WZcA2F9K0X5-dvxIO2auqVSnyTtuLnV6xYNuS-6lCm9vee-E=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOmRkzA0vzEOrUW65fCU_8AubLEN-Fv_afTC8yZ"
+    },
+    {
+      "id": "29",
+      "neighborhood": "Lisgar",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential townhome office and reading corner with oak desk. Broad flat smooth white ceiling prominently occupies upper half, natural daylight, believable ordinary home proportions, accurate geometry. No people, recognizable property, before-after, ratings, prices, badges or actual project claims. Small restrained clear footer inside safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving Lisgar • Mississauga\", \"AI-generated illustration\". Ceiling and interior remain primary visual focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-aefd6d60-8a87-494e-a41f-666591cf7f50.png",
+      "imagePath": "images/29-lisgar.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: Lisgar, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N. Reference coordinates: 43.576085, -79.782731. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.576085,
+      "referenceLongitude": -79.782731,
+      "referenceIntersection": "Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434348832-a33770a94u.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCWwMyCAYaWo5IEMPPaxJgz",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434348832-a33770a94u.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OayMl35nwo0oG16I9bosQPiOKd61Vf5kvhoYf8bXQ3QBsCT2EDkKa9KJAvTongsRqt64fmEHRwUm-aTI6tHNDnFYUX2N_DsKkN3u6HblK4IDtpj9t68tNiUYapi8YmfwpnD5fzwLn5zOIlg",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OayMl35nwo0oG16I9bosQPiOKd61Vf5kvhoYf8bXQ3QBsCT2EDkKa9KJAvTongsRqt64fmEHRwUm-aTI6tHNDnFYUX2N_DsKkN3u6HblK4IDtpj9t68tNiUYapi8YmfwpnD5fzwLn5zOIlg=s300",
+          "createTime": "2026-10-19T18:28:13Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: Lisgar, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N. Reference coordinates: 43.576085, -79.782731. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCWwMyCAYaWo5IEMPPaxJgz",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLZnhI8IjqZB_3S3213IP_vNCjaAgtCI-C2uhwtGTF5opu70Ub9MVSBzDtGPTBfleRdUapy9iluXhkV7Ce7wxDwvBVU5SjklloZAPrpfD6YXdy7ur4nnjewao97h2SK8_8g5jRyebwxoBH=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPkN0SJmDCvrtimee3XRFppcCW1l4MYaMn60Teh"
+    },
+    {
+      "id": "30",
+      "neighborhood": "East Credit",
+      "prompt": "Create one landscape photorealistic architectural marketing illustration for EPF Pro Services popcorn ceiling removal. Scene: a realistic Ontario residential comfortable bedroom with cream bedding and sage accents. Broad flat smooth white ceiling prominently occupies upper half, natural daylight, believable ordinary home proportions, accurate geometry. No people, recognizable property, before-after, ratings, prices, badges or actual project claims. Small restrained clear footer inside safe margins with exact text: \"POPCORN CEILING REMOVAL\", \"EPF PRO SERVICES\", \"Serving East Credit • Mississauga\", \"AI-generated illustration\". Ceiling and interior remain primary visual focus.",
+      "sourcePath": "/Users/alex/.codex/generated_images/01a15071-8d86-77b0-a08e-aa3ec3a97fe1/exec-ee3cfd7f-2167-4a8c-80a2-acbc856e7df0.png",
+      "imagePath": "images/30-east-credit.png",
+      "caption": "EPF Pro Services — popcorn ceiling removal service area: East Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Creditview Rd & Willow Way, Mississauga, Ontario, L5M. Reference coordinates: 43.590444, -79.702318. These identify the service area, not a photo capture location or customer address.",
+      "referenceLatitude": 43.590444,
+      "referenceLongitude": -79.702318,
+      "referenceIntersection": "Creditview Rd & Willow Way, Mississauga, Ontario, L5M",
+      "status": "VERIFIED_IN_GOOGLE_GALLERY",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434349675-6f1ts4nbcyb.png",
+      "uploadResponse": {
+        "ok": true,
+        "result": {
+          "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhB2zUnE1maVhtSPRq2UOFX5",
+          "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434349675-6f1ts4nbcyb.png",
+          "mediaFormat": "PHOTO",
+          "locationAssociation": {
+            "category": "ADDITIONAL"
+          },
+          "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObvZGxSaOv4Eg3Ni4gDtWIDaxU5VO4NhWv8qMqXkBw_Ml_z6JUW0lSQpIJ02xA-qtcMn9XXhkWg6oFpGry5oXcNmCkPnMSPtM0mNXmjhC2uhj3WX6v5vD4FOzvYrHR0QYrpQkbDvvD1tC-T",
+          "thumbnailUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObvZGxSaOv4Eg3Ni4gDtWIDaxU5VO4NhWv8qMqXkBw_Ml_z6JUW0lSQpIJ02xA-qtcMn9XXhkWg6oFpGry5oXcNmCkPnMSPtM0mNXmjhC2uhj3WX6v5vD4FOzvYrHR0QYrpQkbDvvD1tC-T=s300",
+          "createTime": "2026-10-19T18:28:18Z",
+          "dimensions": {
+            "widthPixels": 1536,
+            "heightPixels": 1024
+          },
+          "description": "EPF Pro Services — popcorn ceiling removal service area: East Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Creditview Rd & Willow Way, Mississauga, Ontario, L5M. Reference coordinates: 43.590444, -79.702318. These identify the service area, not a photo capture location or customer address."
+        }
+      },
+      "googleMediaName": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhB2zUnE1maVhtSPRq2UOFX5",
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAy6onrbroRXNK4fjVJhnEgta0rblYOfZjERzztyZogpOetkKYIo8jVptAY1xhXl35v6Ky3-2tKd9NQebnF60NjcZ3R11dckNvJKQTKVZUoY8gDMYqaJGlQwxKjjWFW5X6FYiElp1KaeJI=s0",
+      "verifiedInGalleryApi": true,
+      "googleGalleryName": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOiCmI2DwPcoFgo8wZi3io9_oD-22sK32_VCEut"
+    }
+  ],
+  "verifiedCount": 30
+}

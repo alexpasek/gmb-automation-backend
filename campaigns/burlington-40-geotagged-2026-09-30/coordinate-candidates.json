@@ -1,0 +1,500 @@
+[
+  {
+    "slug": "aldershot",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/aldershot/",
+    "candidates": [
+      {
+        "name": "Hidden Valley",
+        "latitude": 43.3041898,
+        "longitude": -79.8625834,
+        "url": "https://www.google.com/maps/place/Hidden+Valley+Park/@43.3041898,-79.8625834,15z/data=!4m2!3m1!1s0x0:0x7352eb66e94e261e?ved=2ahUKEwj2uYrB-ODfAhWTxIMKHbfNDN4Q_BIwCnoECAYQCA"
+      },
+      {
+        "name": "Aldershot",
+        "latitude": 43.3149758,
+        "longitude": -79.8461303,
+        "url": "https://www.google.com/maps/place/Aldershot+Park/@43.3149758,-79.8461303,15z/data=!4m5!3m4!1s0x0:0xb308b43f570ccf76!8m2!3d43.3149758!4d-79.8461303"
+      },
+      {
+        "name": "Bayshore",
+        "latitude": 43.3074859,
+        "longitude": -79.8308998,
+        "url": "https://www.google.com/maps/place/Bayshore+Park,+North+Shore+Blvd+E,+Burlington,+ON+L7T+1W8/@43.3074675,-79.8329187,17z/data=!3m1!4b1!4m5!3m4!1s0x882c9dd7c67fe9c3:0x647d42363dbaed!8m2!3d43.3074859!4d-79.8308998"
+      },
+      {
+        "name": "Earl Court",
+        "latitude": 43.3195387,
+        "longitude": -79.8205445,
+        "url": "https://www.google.com/maps/place/Earl+Court+Park/@43.3195387,-79.8205445,15z/data=!4m2!3m1!1s0x0:0x794c95ead4360d52?ved=2ahUKEwiMh82z-eDfAhVq1oMKHQ8mA1AQ_BIwDnoECAMQCA"
+      }
+    ]
+  },
+  {
+    "slug": "alton-village",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/alton-village/",
+    "candidates": [
+      {
+        "name": "Norton Community",
+        "latitude": 43.3991759,
+        "longitude": -79.8181398,
+        "url": "https://www.google.com/maps/place/Norton+Park/@43.3991759,-79.8181398,15z/data=!4m5!3m4!1s0x0:0xd26fd7ea3cfadf49!8m2!3d43.3991759!4d-79.8181398"
+      }
+    ]
+  },
+  {
+    "slug": "brant-hills",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/brant-hills/",
+    "candidates": [
+      {
+        "name": "Brant Hills",
+        "latitude": 43.363749,
+        "longitude": -79.8450175,
+        "url": "https://www.google.com/maps/place/Brant+Hills+Park/@43.363749,-79.8450175,15z/data=!4m2!3m1!1s0x0:0x756b1daa164ce650?ved=2ahUKEwjexrjQgOHfAhUq4YMKHRwSCUkQ_BIwCnoECAUQCA"
+      },
+      {
+        "name": "Kinsmen",
+        "latitude": 43.3715768,
+        "longitude": -79.8388701,
+        "url": "https://www.google.com/maps/place/Kinsmen+Park/@43.3715768,-79.8388701,15z/data=!4m2!3m1!1s0x0:0x26ab907884b8278e?ved=2ahUKEwjC5_yKgeHfAhWBoYMKHZpbCz4Q_BIwDnoECAQQCA"
+      },
+      {
+        "name": "Cavendish",
+        "latitude": 43.3565119,
+        "longitude": -79.8398788,
+        "url": "https://www.google.com/maps/place/Cavendish+Park/@43.3565119,-79.8398788,15z/data=!4m2!3m1!1s0x0:0x7d6aba8672f44730?ved=2ahUKEwinxdqhgeHfAhUS84MKHce9ADsQ_BIwDnoECAYQCA"
+      },
+      {
+        "name": "Sinclair",
+        "latitude": 43.3632205,
+        "longitude": -79.8389483,
+        "url": "https://www.google.com/maps/search/sinclair+park+burlington/@43.3632205,-79.8389483,17z/data=!3m1!4b1"
+      },
+      {
+        "name": "Amherst",
+        "latitude": 43.3518029,
+        "longitude": -79.833298,
+        "url": "https://www.google.com/maps/place/Amherst+Park/@43.3518029,-79.833298,15z/data=!4m2!3m1!1s0x0:0x457fe1c28e783151?ved=2ahUKEwiZvru5g-HfAhXMzIMKHbGWBCwQ_BIwCnoECAQQCA"
+      }
+    ]
+  },
+  {
+    "slug": "central",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/central/",
+    "candidates": [
+      {
+        "name": "Lions",
+        "latitude": 43.328016,
+        "longitude": -79.7966117,
+        "url": "https://www.google.com/maps/place/Lions+Park/@43.328016,-79.7966117,15z/data=!4m5!3m4!1s0x0:0xa5106c5568b896cd!8m2!3d43.328016!4d-79.7966117"
+      },
+      {
+        "name": "Optimist",
+        "latitude": 43.3370377,
+        "longitude": -79.8054865,
+        "url": "https://www.google.com/maps/place/Optimist+Park/@43.3370377,-79.8054865,15z/data=!4m2!3m1!1s0x0:0x63adabaefb38215c?ved=2ahUKEwj8-JabhOHfAhUs5IMKHfZRApAQ_BIwD3oECAUQCA"
+      },
+      {
+        "name": "Maple Community",
+        "latitude": 43.3237658,
+        "longitude": -79.814085,
+        "url": "https://www.google.com/maps/place/Maple+Park+and+Skateboard+Area/@43.3237658,-79.814085,15z/data=!4m2!3m1!1s0x0:0xabe322af8364b19e?ved=2ahUKEwjYutq_hOHfAhUT3YMKHaczDckQ_BIwDnoECAYQCA"
+      },
+      {
+        "name": "Apeldoorn",
+        "latitude": 43.3232229,
+        "longitude": -79.8011047,
+        "url": "https://www.google.com/maps/place/Apeldoorn+Park/@43.3232229,-79.8011047,15z/data=!4m2!3m1!1s0x0:0x25ea0a397d86d3fa?ved=2ahUKEwjRm8frhOHfAhVE94MKHf3QAOsQ_BIwDnoECAUQCA"
+      },
+      {
+        "name": "Spencer Smith",
+        "latitude": 43.32142,
+        "longitude": -79.798897,
+        "url": "https://www.google.com/maps/place/Spencer+Smith+Park/@43.32142,-79.798897,15z/data=!4m5!3m4!1s0x0:0x2c35af2005ebe3b9!8m2!3d43.32142!4d-79.798897"
+      },
+      {
+        "name": "Beachway",
+        "latitude": 43.3094264,
+        "longitude": -79.8001982,
+        "url": "https://www.google.com/maps/place/Beachway+Park/@43.3094264,-79.8001982,15z/data=!4m5!3m4!1s0x0:0xec38495091e7ecc9!8m2!3d43.3094264!4d-79.8001982"
+      }
+    ]
+  },
+  {
+    "slug": "corporate",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/corporate/",
+    "candidates": [
+      {
+        "name": "Lampman",
+        "latitude": 43.391064,
+        "longitude": -79.7788313,
+        "url": "https://www.google.com/maps/place/Lampman+Park/@43.391064,-79.7788313,15z/data=!4m2!3m1!1s0x0:0x285feabd54dcc06d?ved=2ahUKEwj_7O2zhuHfAhVOtIMKHcObBQwQ_BIwDnoECAUQCA"
+      },
+      {
+        "name": "DesJardines",
+        "latitude": 43.3929039,
+        "longitude": -79.7844001,
+        "url": "https://www.google.com/maps/place/DesJardines+Park/@43.3929039,-79.7844001,15z/data=!4m5!3m4!1s0x0:0x2d7f7e87132d6140!8m2!3d43.3929039!4d-79.7844001"
+      },
+      {
+        "name": "Sheldon Creek Woodlot",
+        "latitude": 43.3976781,
+        "longitude": -79.7760833,
+        "url": "https://www.google.com/maps/place/Sheldon+Creek+Woodlot,+Burlington,+ON/@43.3971479,-79.7806479,16z/data=!3m1!4b1!4m5!3m4!1s0x882b60db00d91c69:0x90acc3ad591d8f42!8m2!3d43.3976781!4d-79.7760833"
+      }
+    ]
+  },
+  {
+    "slug": "dynes",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/dynes/",
+    "candidates": [
+      {
+        "name": "Cumberland",
+        "latitude": 43.348816,
+        "longitude": -79.7820743,
+        "url": "https://www.google.com/maps/place/Cumberland+Park/@43.348816,-79.7820743,15z/data=!4m2!3m1!1s0x0:0xacece76d1a36c8f5?ved=2ahUKEwip9Lm9h-HfAhUG4YMKHQA-Am4Q_BIwDnoECAYQCA"
+      },
+      {
+        "name": "Ryerson",
+        "latitude": 43.3517818,
+        "longitude": -79.7761675,
+        "url": "https://www.google.com/maps/place/Ryerson+Park/@43.3517818,-79.7761675,15z/data=!4m2!3m1!1s0x0:0xa3600dba2a4528a3?ved=2ahUKEwjGpcXQh-HfAhVJ6IMKHeWsA3UQ_BIwD3oECAEQCA"
+      }
+    ]
+  },
+  {
+    "slug": "elizabeth-gardens",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/elizabeth-gardens/",
+    "candidates": [
+      {
+        "name": "Pineland",
+        "latitude": 43.3671615,
+        "longitude": -79.74875,
+        "url": "https://www.google.com/maps/place/Pineland+Park,+Burlington,+ON/@43.3671736,-79.7508812,17z/data=!3m1!4b1!4m5!3m4!1s0x882b607d0be385f7:0x8c3c77361d940695!8m2!3d43.3671615!4d-79.74875"
+      },
+      {
+        "name": "Bromley",
+        "latitude": 43.3628249,
+        "longitude": -79.7436912,
+        "url": "https://www.google.com/maps/place/Bromley+Park/@43.3628249,-79.7436912,15z/data=!4m2!3m1!1s0x0:0x84516da90e00ba3b?ved=2ahUKEwiW6dDniOHfAhWi6IMKHfnBCJwQ_BIwDnoECAYQCA"
+      },
+      {
+        "name": "Skyway",
+        "latitude": 43.3688799,
+        "longitude": -79.7347296,
+        "url": "https://www.google.com/maps/place/Skyway+Park,+Burlington,+ON/@43.3690102,-79.736426,17z/data=!3m1!4b1!4m5!3m4!1s0x882b5e2c9d05b27d:0xbee91cd1c5a3ecbb!8m2!3d43.3688799!4d-79.7347296"
+      },
+      {
+        "name": "Burloak Waterfront",
+        "latitude": 43.3682534,
+        "longitude": -79.7281149,
+        "url": "https://www.google.com/maps/place/Burloak+Waterfront+Park/@43.3682534,-79.7281149,15z/data=!4m2!3m1!1s0x0:0x216fc183cf0dd3d5?ved=2ahUKEwjviMD_iOHfAhXSo4MKHUGkA2AQ_BIwCnoECAYQCA"
+      }
+    ]
+  },
+  {
+    "slug": "headon-forest",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/headon-forest/",
+    "candidates": [
+      {
+        "name": "Driftwood",
+        "latitude": 43.3796132,
+        "longitude": -79.8358019,
+        "url": "https://www.google.com/maps/place/Driftwood+Park/@43.3796132,-79.8358019,15z/data=!4m5!3m4!1s0x0:0x2e7145eed914f0ca!8m2!3d43.3796132!4d-79.8358019"
+      },
+      {
+        "name": "Ireland",
+        "latitude": 43.3760209,
+        "longitude": -79.8298893,
+        "url": "https://www.google.com/maps/place/Ireland+Park/@43.3760209,-79.8298893,15z/data=!4m5!3m4!1s0x0:0xfa68fd23e81d6525!8m2!3d43.3760209!4d-79.8298893"
+      },
+      {
+        "name": "Pinemeadow",
+        "latitude": 43.3709412,
+        "longitude": -79.8240234,
+        "url": "https://www.google.com/maps/place/Pinemeadow+Park/@43.3709412,-79.8240234,15z/data=!4m5!3m4!1s0x0:0x556c7f4dd32d5fd9!8m2!3d43.3709412!4d-79.8240234"
+      },
+      {
+        "name": "Newport",
+        "latitude": 43.3860884,
+        "longitude": -79.8198284,
+        "url": "https://www.google.com/maps/place/Newport+Park/@43.3860884,-79.8198284,15z/data=!4m2!3m1!1s0x0:0x2ce8646a03fb948c?ved=2ahUKEwiD5OKTiuHfAhVPqoMKHYGvBHgQ_BIwD3oECAUQCA"
+      },
+      {
+        "name": "Cleaver",
+        "latitude": 43.3784378,
+        "longitude": -79.8126898,
+        "url": "https://www.google.com/maps/place/Cleaver+Park,+Burlington,+ON+L7M+4G3/@43.3779844,-79.8151971,17z/data=!3m1!4b1!4m5!3m4!1s0x882b61769f84d961:0xe113e7ecd5156d65!8m2!3d43.3784378!4d-79.8126898"
+      }
+    ]
+  },
+  {
+    "slug": "longmoor",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/longmoor/",
+    "candidates": [
+      {
+        "name": "Iroquois",
+        "latitude": 43.3585241,
+        "longitude": -79.7716132,
+        "url": "https://www.google.com/maps/place/Iroquois+Park/@43.3585241,-79.7716132,15z/data=!4m2!3m1!1s0x0:0xde7417cef2882965?ved=2ahUKEwim34mXi-HfAhUk3YMKHQmSDwwQ_BIwDnoECAUQCA"
+      },
+      {
+        "name": "Nelson",
+        "latitude": 43.3611351,
+        "longitude": -79.7655115,
+        "url": "https://www.google.com/maps/place/Nelson+Park/@43.3611351,-79.7655115,15z/data=!4m2!3m1!1s0x0:0xc60153d51f88bd4?ved=2ahUKEwjeiLOli-HfAhWryoMKHfbgB5MQ_BIwEHoECAYQCA"
+      }
+    ]
+  },
+  {
+    "slug": "millcroft",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/millcroft/",
+    "candidates": [
+      {
+        "name": "Berton",
+        "latitude": 43.3926751,
+        "longitude": -79.818087,
+        "url": "https://www.google.com/maps/place/Berton+Park/@43.3926751,-79.818087,15z/data=!4m2!3m1!1s0x0:0xf450958fb38656f?ved=2ahUKEwi9-9qgjOHfAhWqz4MKHSKcDU0Q_BIwDnoECAYQCA"
+      },
+      {
+        "name": "Taywood",
+        "latitude": 43.3981885,
+        "longitude": -79.8083118,
+        "url": "https://www.google.com/maps/place/Taywood+Park,+Burlington,+ON/@43.3981909,-79.810894,17z/data=!3m1!4b1!4m5!3m4!1s0x882b614735b6821f:0x2eff39d98327a073!8m2!3d43.3981885!4d-79.8083118"
+      }
+    ]
+  },
+  {
+    "slug": "mountainside",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/mountainside/",
+    "candidates": [
+      {
+        "name": "Mountainside",
+        "latitude": 43.3532558,
+        "longitude": -79.820883,
+        "url": "https://www.google.com/maps/place/Mountainside+Park/@43.3532558,-79.820883,15z/data=!4m5!3m4!1s0x0:0xbb5b8ecf29b43dc8!8m2!3d43.3532558!4d-79.820883"
+      },
+      {
+        "name": "Roly Bird",
+        "latitude": 43.3452323,
+        "longitude": -79.819786,
+        "url": "https://www.google.com/maps/place/Roly+Bird+Park/@43.3452323,-79.819786,15z/data=!4m2!3m1!1s0x0:0x4d4555c58bc69c87?ved=2ahUKEwjBodLSjeHfAhUizoMKHRAxB1EQ_BIwDnoECAYQCA"
+      },
+      {
+        "name": "Clarksdale",
+        "latitude": 43.3539307,
+        "longitude": -79.8128211,
+        "url": "https://www.google.com/maps/place/Clarksdale+Park/@43.3539307,-79.8128211,15z/data=!4m2!3m1!1s0x0:0x3acaf0ac7b761fe?ved=2ahUKEwjY4KrkjeHfAhXuoIMKHeBUAl0Q_BIwDnoECAUQCA"
+      }
+    ]
+  },
+  {
+    "slug": "palmer",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/palmer/",
+    "candidates": [
+      {
+        "name": "Palmer",
+        "latitude": 43.3743294,
+        "longitude": -79.8051595,
+        "url": "https://www.google.com/maps/place/Palmer+Park,+Burlington,+ON/@43.3737089,-79.8090059,16z/data=!3m1!4b1!4m5!3m4!1s0x882b610a802cea11:0xd561e260f55da5b8!8m2!3d43.3743294!4d-79.8051595"
+      },
+      {
+        "name": "Lansdown",
+        "latitude": 43.3738693,
+        "longitude": -79.8017197,
+        "url": "https://www.google.com/maps/place/Lansdown+Park/@43.3738693,-79.8017197,15z/data=!4m2!3m1!1s0x0:0x986b083df7ccedc0?ved=2ahUKEwj9no7Tk-HfAhUK74MKHT3dCKIQ_BIwDnoECAUQCA"
+      }
+    ]
+  },
+  {
+    "slug": "pinedale",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/pinedale/",
+    "candidates": [
+      {
+        "name": "Sherwood Forest",
+        "latitude": 43.3815667,
+        "longitude": -79.756227,
+        "url": "https://www.google.com/maps/place/Sherwood+Forest+Park/@43.3815667,-79.756227,15z/data=!4m5!3m4!1s0x0:0xaa55d76e239b0141!8m2!3d43.3815667!4d-79.756227"
+      },
+      {
+        "name": "Frontenac",
+        "latitude": 43.3737112,
+        "longitude": -79.7536278,
+        "url": "https://www.google.com/maps/place/Frontenac+Park/@43.3737112,-79.7536278,15z/data=!4m2!3m1!1s0x0:0x65a73c244fd17f36?ved=2ahUKEwjikbTzlOHfAhWK24MKHaUcC5kQ_BIwDnoECAQQCA"
+      },
+      {
+        "name": "Sheraton",
+        "latitude": 43.3733953,
+        "longitude": -79.7566354,
+        "url": "https://www.google.com/maps/place/Sheraton+Park,+Burlington,+ON+L7L+4B4/@43.3733664,-79.7587451,17z/data=!3m1!4b1!4m5!3m4!1s0x882b6089590c8e4f:0x5188eb6549d61ee3!8m2!3d43.3733953!4d-79.7566354"
+      },
+      {
+        "name": "Fothergill Woods",
+        "latitude": 43.3800454,
+        "longitude": -79.7414384,
+        "url": "https://www.google.com/maps/place/Fothergill+Woods+Park/@43.3800454,-79.7414384,15z/data=!4m2!3m1!1s0x0:0x50ea47828bbe6022?ved=2ahUKEwjO29SKleHfAhVjyoMKHXZVCGoQ_BIwD3oECAMQCA"
+      }
+    ]
+  },
+  {
+    "slug": "plains",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/plains/",
+    "candidates": [
+      {
+        "name": "Leighland",
+        "latitude": 43.3337036,
+        "longitude": -79.8259615,
+        "url": "https://www.google.com/maps/place/Leighland+Park/@43.3337036,-79.8259615,15z/data=!4m5!3m4!1s0x0:0xe5cc48f0ce32b7eb!8m2!3d43.3337036!4d-79.8259615"
+      }
+    ]
+  },
+  {
+    "slug": "roseland",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/roseland/",
+    "candidates": [
+      {
+        "name": "Roseland",
+        "latitude": 43.337282,
+        "longitude": -79.7784262,
+        "url": "https://www.google.com/maps/place/Roseland+Park+Country+Club/@43.337282,-79.7784262,15z/data=!4m2!3m1!1s0x0:0x9dfd778f0858946c?ved=2ahUKEwjViNS2luHfAhUG9IMKHfT6CR4Q_BIwCnoECAEQCA"
+      },
+      {
+        "name": "Port Nelson",
+        "latitude": 43.3328921,
+        "longitude": -79.7776281,
+        "url": "https://www.google.com/maps/place/Port+Nelson+Park/@43.3328921,-79.7776281,15z/data=!4m2!3m1!1s0x0:0x45e4e9a37b71a70a?ved=2ahUKEwiMosTBluHfAhWb94MKHY8tDNsQ_BIwD3oECAYQCA"
+      },
+      {
+        "name": "Sioux Lookout",
+        "latitude": 43.3378692,
+        "longitude": -79.7699515,
+        "url": "https://www.google.com/maps/place/Sioux+Lookout+Park/@43.3378692,-79.7699515,15z/data=!4m2!3m1!1s0x0:0x66d0e5927bc3fb89?ved=2ahUKEwjrlo_PluHfAhVi04MKHXQJClUQ_BIwDnoECAUQCA"
+      }
+    ]
+  },
+  {
+    "slug": "rural-burlington",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/rural-burlington/",
+    "candidates": [
+      {
+        "name": "Mount Meno",
+        "latitude": 43.416489,
+        "longitude": -79.8826325,
+        "url": "https://www.google.com/maps/place/Mount+Nemo+Conservation+Area/@43.416489,-79.8826325,15z/data=!4m5!3m4!1s0x0:0xd4623272fd5af8b3!8m2!3d43.416489!4d-79.8826325"
+      },
+      {
+        "name": "Rattlesnake Point",
+        "latitude": 43.471371,
+        "longitude": -79.912705,
+        "url": "https://www.google.com/maps/place/Rattlesnake+Point+Conservation+Area/@43.471371,-79.912705,15z/data=!4m5!3m4!1s0x0:0x72e3e7c03a7f0398!8m2!3d43.471371!4d-79.912705"
+      }
+    ]
+  },
+  {
+    "slug": "shoreacres",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/shoreacres/",
+    "candidates": [
+      {
+        "name": "Paletta Lakefront",
+        "latitude": 43.354195,
+        "longitude": -79.752783,
+        "url": "https://www.google.com/maps/place/Paletta+Lakefront+Park/@43.354195,-79.752783,15z/data=!4m2!3m1!1s0x0:0x2b9e252156d16e7c?ved=2ahUKEwj3t6WCmeHfAhVk74MKHRziB2MQ_BIwDnoECAYQCA"
+      },
+      {
+        "name": "Breckon",
+        "latitude": 43.3614113,
+        "longitude": -79.7528541,
+        "url": "https://www.google.com/maps/place/Breckon+Park/@43.3614113,-79.7528541,15z/data=!4m5!3m4!1s0x0:0x8050482b1d49bb12!8m2!3d43.3614113!4d-79.7528541"
+      }
+    ]
+  },
+  {
+    "slug": "tansley",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/tansley/",
+    "candidates": [
+      {
+        "name": "Tansley Woods",
+        "latitude": 43.3792929,
+        "longitude": -79.7985325,
+        "url": "https://www.google.com/maps/place/Tansley+Woods+Park/@43.3792929,-79.7985325,15z/data=!4m2!3m1!1s0x0:0x1401aadd49611e30?ved=2ahUKEwj79s_vmeHfAhWjz4MKHXrpDiUQ_BIwDnoECAUQCA"
+      }
+    ]
+  },
+  {
+    "slug": "the-orchard",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/the-orchard/",
+    "candidates": [
+      {
+        "name": "Pathfinder",
+        "latitude": 43.4028304,
+        "longitude": -79.7981621,
+        "url": "https://www.google.com/maps/place/Pathfinder+Park/@43.4028304,-79.7981621,15z/data=!4m2!3m1!1s0x0:0xdbc9600c393cfce4?ved=2ahUKEwiR2uq6juHfAhVK9YMKHejyDpAQ_BIwCnoECAUQCA"
+      },
+      {
+        "name": "Brada Woods",
+        "latitude": 43.4015777,
+        "longitude": -79.7928996,
+        "url": "https://www.google.com/maps/place/Brada+Woods+Park,+Burlington,+ON+L7L+6W4/@43.4011275,-79.7950596,17z/data=!3m1!4b1!4m5!3m4!1s0x882b612586d620af:0x9b43003480c42c6a!8m2!3d43.4015777!4d-79.7928996"
+      },
+      {
+        "name": "Emerson",
+        "latitude": 43.4088026,
+        "longitude": -79.7931538,
+        "url": "https://www.google.com/maps/place/Emerson+Park/@43.4088026,-79.7931538,15z/data=!4m2!3m1!1s0x0:0xdf159f19ee976eb9?ved=2ahUKEwjTpPzVjuHfAhXtooMKHcqsBBEQ_BIwDnoECA4QCA"
+      },
+      {
+        "name": "Orchard",
+        "latitude": 43.4072096,
+        "longitude": -79.7851466,
+        "url": "https://www.google.com/maps/place/Orchard+Park/@43.4072096,-79.7851466,15z/data=!4m5!3m4!1s0x0:0x52aee0951e14ebef!8m2!3d43.4072096!4d-79.7851466"
+      },
+      {
+        "name": "Bronte Creek Provincial",
+        "latitude": 43.4063552,
+        "longitude": -79.771315,
+        "url": "https://www.google.com/maps/place/Bronte+Creek+Provincial+Park+(Day+use+Entrance)/@43.4063552,-79.771315,15z/data=!4m5!3m4!1s0x0:0x301019998a11f40!8m2!3d43.4063552!4d-79.771315"
+      }
+    ]
+  },
+  {
+    "slug": "tyandaga",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/tyandaga/",
+    "candidates": [
+      {
+        "name": "City View",
+        "latitude": 43.3539464,
+        "longitude": -79.8606353,
+        "url": "https://www.google.com/maps/place/City+View+Park/@43.3539464,-79.8606353,15z/data=!4m5!3m4!1s0x0:0x58c623cf58725f03!8m2!3d43.3539464!4d-79.8606353"
+      },
+      {
+        "name": "Kerncliff",
+        "latitude": 43.3484771,
+        "longitude": -79.8590631,
+        "url": "https://www.google.com/maps/place/Kerncliff+Park/@43.3484771,-79.8590631,15z/data=!4m5!3m4!1s0x0:0xfd9d35f3744f78ce!8m2!3d43.3484771!4d-79.8590631"
+      },
+      {
+        "name": "Kerns",
+        "latitude": 43.344695,
+        "longitude": -79.8413882,
+        "url": "https://www.google.com/maps/place/Kerns+Park/@43.344695,-79.8413882,15z/data=!4m2!3m1!1s0x0:0x715277f281474a86?ved=2ahUKEwjEqI-9m-HfAhWl6YMKHfU8ArIQ_BIwCnoECAYQCA"
+      },
+      {
+        "name": "Forestvale",
+        "latitude": 43.3444453,
+        "longitude": -79.8482309,
+        "url": "https://www.google.com/maps/place/Forestvale+Park,+Burlington,+ON+L7P+4W4/@43.3428634,-79.8507954,16z/data=!3m1!4b1!4m5!3m4!1s0x882b62095fecb239:0x212eb73df5a40735!8m2!3d43.3444453!4d-79.8482309"
+      },
+      {
+        "name": "Fairchild",
+        "latitude": 43.3554277,
+        "longitude": -79.8424543,
+        "url": "https://www.google.com/maps/place/Fairchild+Park,+Fairchild+Blvd,+Burlington,+ON+L7P+3P9/@43.3553505,-79.8448427,17z/data=!3m1!4b1!4m5!3m4!1s0x882b6217095bf081:0x84f250823cd5bbf9!8m2!3d43.3554277!4d-79.8424543"
+      },
+      {
+        "name": "Mansfield",
+        "latitude": 43.3563416,
+        "longitude": -79.8515839,
+        "url": "https://www.google.com/maps/place/1300+Havendale+Blvd,+Burlington,+ON+L7P+4A7/@43.3563416,-79.8537726,17z/data=!3m1!4b1!4m5!3m4!1s0x882b6214d631400f:0xc207033a4592f30c!8m2!3d43.3563416!4d-79.8515839"
+      }
+    ]
+  }
+]

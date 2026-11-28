@@ -1,0 +1,347 @@
+[
+  {
+    "neighborhood": "Mineola",
+    "query": "Mineola Road East & Broadmoor Avenue",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Mineola+Road+East+%26+Broadmoor+Avenue%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G",
+      "location": {
+        "x": -79.585188040317,
+        "y": 43.566759998708
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.586188040317,
+        "ymin": 43.565759998708,
+        "xmax": -79.584188040317,
+        "ymax": 43.567759998708
+      }
+    }
+  },
+  {
+    "neighborhood": "Lorne Park",
+    "query": "Lorne Park Road & Indian Road",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Lorne+Park+Road+%26+Indian+Road%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H",
+      "location": {
+        "x": -79.628477971828,
+        "y": 43.536251002707
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.629477971828,
+        "ymin": 43.535251002707,
+        "xmax": -79.627477971828,
+        "ymax": 43.537251002707
+      }
+    }
+  },
+  {
+    "neighborhood": "Clarkson",
+    "query": "Truscott Drive & Lewisham Drive",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Truscott+Drive+%26+Lewisham+Drive%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J",
+      "location": {
+        "x": -79.643889022825,
+        "y": 43.515176006367
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.644889022825,
+        "ymin": 43.514176006367,
+        "xmax": -79.642889022825,
+        "ymax": 43.516176006367
+      }
+    }
+  },
+  {
+    "neighborhood": "Lakeview",
+    "query": "Ogden Avenue & Strathy Avenue",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Ogden+Avenue+%26+Strathy+Avenue%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E",
+      "location": {
+        "x": -79.57106595839,
+        "y": 43.585826020495
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.57206595839,
+        "ymin": 43.584826020495,
+        "xmax": -79.57006595839,
+        "ymax": 43.586826020495
+      }
+    }
+  },
+  {
+    "neighborhood": "Port Credit",
+    "query": "Queen Street West & Maple Avenue North",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Queen+Street+West+%26+Maple+Avenue+North%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Queen St W & Maple Ave N, Mississauga, Ontario, L5H",
+      "location": {
+        "x": -79.59922303427,
+        "y": 43.544107989196
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Queen St W & Maple Ave N, Mississauga, Ontario, L5H",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.60022303427,
+        "ymin": 43.543107989196,
+        "xmax": -79.59822303427,
+        "ymax": 43.545107989196
+      }
+    }
+  },
+  {
+    "neighborhood": "Applewood",
+    "query": "Bloor Street & Rymal Road",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Bloor+Street+%26+Rymal+Road%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Bloor St & Rymal Rd, Mississauga, Ontario, L4Y",
+      "location": {
+        "x": -79.606612017195,
+        "y": 43.60377800353
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Bloor St & Rymal Rd, Mississauga, Ontario, L4Y",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.607612017195,
+        "ymin": 43.60277800353,
+        "xmax": -79.605612017195,
+        "ymax": 43.60477800353
+      }
+    }
+  },
+  {
+    "neighborhood": "Erindale",
+    "query": "The Credit Woodlands & Erinmore Drive",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=The+Credit+Woodlands+%26+Erinmore+Drive%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C",
+      "location": {
+        "x": -79.660053020185,
+        "y": 43.559054012205
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.661053020185,
+        "ymin": 43.558054012205,
+        "xmax": -79.659053020185,
+        "ymax": 43.560054012205
+      }
+    }
+  },
+  {
+    "neighborhood": "Sheridan",
+    "query": "Homelands Drive & Woking Crescent",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Homelands+Drive+%26+Woking+Crescent%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Homelands Dr & Woking Cres, Mississauga, Ontario, L5K",
+      "location": {
+        "x": -79.666820987904,
+        "y": 43.524999010155
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Homelands Dr & Woking Cres, Mississauga, Ontario, L5K",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.667820987904,
+        "ymin": 43.523999010155,
+        "xmax": -79.665820987904,
+        "ymax": 43.525999010155
+      }
+    }
+  },
+  {
+    "neighborhood": "Erin Mills",
+    "query": "Glen Erin Drive & Folkway Drive",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Glen+Erin+Drive+%26+Folkway+Drive%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L",
+      "location": {
+        "x": -79.699536980921,
+        "y": 43.547140016941
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.700536980921,
+        "ymin": 43.546140016941,
+        "xmax": -79.698536980921,
+        "ymax": 43.548140016941
+      }
+    }
+  },
+  {
+    "neighborhood": "Central Erin Mills",
+    "query": "Glen Erin Drive & Middlebury Drive",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Glen+Erin+Drive+%26+Middlebury+Drive%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M",
+      "location": {
+        "x": -79.72091502497,
+        "y": 43.560444989037
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.72191502497,
+        "ymin": 43.559444989037,
+        "xmax": -79.71991502497,
+        "ymax": 43.561444989037
+      }
+    }
+  },
+  {
+    "neighborhood": "Churchill Meadows",
+    "query": "Oscar Peterson Boulevard & Thomas Street",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Oscar+Peterson+Boulevard+%26+Thomas+Street%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M",
+      "location": {
+        "x": -79.737328970682,
+        "y": 43.559687013533
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.738328970683,
+        "ymin": 43.558687013533,
+        "xmax": -79.736328970682,
+        "ymax": 43.560687013533
+      }
+    }
+  },
+  {
+    "neighborhood": "Streetsville",
+    "query": "Vista Boulevard & Turney Drive",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Vista+Boulevard+%26+Turney+Drive%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Vista Blvd & Turney Dr, Mississauga, Ontario, L5M",
+      "location": {
+        "x": -79.726764000825,
+        "y": 43.573754990275
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Vista Blvd & Turney Dr, Mississauga, Ontario, L5M",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.727764000825,
+        "ymin": 43.572754990275,
+        "xmax": -79.725764000825,
+        "ymax": 43.574754990275
+      }
+    }
+  },
+  {
+    "neighborhood": "Meadowvale",
+    "query": "Montevideo Road & Corfu Road",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Montevideo+Road+%26+Corfu+Road%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N",
+      "location": {
+        "x": -79.753910973554,
+        "y": 43.579744991651
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.754910973554,
+        "ymin": 43.578744991651,
+        "xmax": -79.752910973553,
+        "ymax": 43.580744991651
+      }
+    }
+  },
+  {
+    "neighborhood": "Lisgar",
+    "query": "Lisgar Drive & Dillingwood Drive",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Lisgar+Drive+%26+Dillingwood+Drive%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N",
+      "location": {
+        "x": -79.782730974156,
+        "y": 43.57608499172
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.783730974156,
+        "ymin": 43.57508499172,
+        "xmax": -79.781730974156,
+        "ymax": 43.57708499172
+      }
+    }
+  },
+  {
+    "neighborhood": "East Credit",
+    "query": "Creditview Road & Willow Way",
+    "sourceUrl": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&SingleLine=Creditview+Road+%26+Willow+Way%2C+Mississauga%2C+Ontario&outFields=Match_addr%2CAddr_type&maxLocations=1",
+    "result": {
+      "address": "Creditview Rd & Willow Way, Mississauga, Ontario, L5M",
+      "location": {
+        "x": -79.702318012576,
+        "y": 43.59044398814
+      },
+      "score": 100,
+      "attributes": {
+        "Match_addr": "Creditview Rd & Willow Way, Mississauga, Ontario, L5M",
+        "Addr_type": "StreetInt"
+      },
+      "extent": {
+        "xmin": -79.703318012576,
+        "ymin": 43.58944398814,
+        "xmax": -79.701318012576,
+        "ymax": 43.59144398814
+      }
+    }
+  }
+]

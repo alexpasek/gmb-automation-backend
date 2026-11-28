@@ -1,0 +1,392 @@
+[
+  {
+    "id": "erin-mills-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/erin-mills-1.jpg",
+      "GPSLatitude": 43.5365545999944,
+      "GPSLongitude": -79.6856955,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Erin Mills, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "erin-mills-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/erin-mills-2.jpg",
+      "GPSLatitude": 43.5365545999944,
+      "GPSLongitude": -79.6856955,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Erin Mills, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "city-centre-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/city-centre-1.jpg",
+      "GPSLatitude": 43.5884987000083,
+      "GPSLongitude": -79.6441075,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "City Centre, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "city-centre-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/city-centre-2.jpg",
+      "GPSLatitude": 43.5884987000083,
+      "GPSLongitude": -79.6441075,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "City Centre, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "streetsville-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/streetsville-1.jpg",
+      "GPSLatitude": 43.5811360999556,
+      "GPSLongitude": -79.7127963000056,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Streetsville, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "streetsville-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/streetsville-2.jpg",
+      "GPSLatitude": 43.5811360999556,
+      "GPSLongitude": -79.7127963000056,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Streetsville, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "churchill-meadows-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/churchill-meadows-1.jpg",
+      "GPSLatitude": 43.5585201000694,
+      "GPSLongitude": -79.7412753000167,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Churchill Meadows, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "churchill-meadows-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/churchill-meadows-2.jpg",
+      "GPSLatitude": 43.5585201000694,
+      "GPSLongitude": -79.7412753000167,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Churchill Meadows, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Skylight drywall repair - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "applewood-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/applewood-1.jpg",
+      "GPSLatitude": 43.6088604,
+      "GPSLongitude": -79.5967878999972,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Applewood, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "applewood-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/applewood-2.jpg",
+      "GPSLatitude": 43.6088604,
+      "GPSLongitude": -79.5967878999972,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Applewood, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "lorne-park-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/lorne-park-1.jpg",
+      "GPSLatitude": 43.5348538,
+      "GPSLongitude": -79.616687,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Lorne Park, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "lorne-park-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/lorne-park-2.jpg",
+      "GPSLatitude": 43.5348538,
+      "GPSLongitude": -79.616687,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Lorne Park, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "clarkson-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/clarkson-1.jpg",
+      "GPSLatitude": 43.51104389995,
+      "GPSLongitude": -79.6299343001083,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Clarkson, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "clarkson-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/clarkson-2.jpg",
+      "GPSLatitude": 43.51104389995,
+      "GPSLongitude": -79.6299343001083,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Clarkson, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "meadowvale-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/meadowvale-1.jpg",
+      "GPSLatitude": 43.5827131000444,
+      "GPSLongitude": -79.7538170999861,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Meadowvale, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "meadowvale-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/meadowvale-2.jpg",
+      "GPSLatitude": 43.5827131000444,
+      "GPSLongitude": -79.7538170999861,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Meadowvale, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "malton-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/malton-1.jpg",
+      "GPSLatitude": 43.7210703,
+      "GPSLongitude": -79.6418675999833,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Malton, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "malton-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/malton-2.jpg",
+      "GPSLatitude": 43.7210703,
+      "GPSLongitude": -79.6418675999833,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Malton, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Interior painting - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "port-credit-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/port-credit-1.jpg",
+      "GPSLatitude": 43.5538827000028,
+      "GPSLongitude": -79.5842660999992,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Port Credit, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Interior painting - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "port-credit-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/port-credit-2.jpg",
+      "GPSLatitude": 43.5538827000028,
+      "GPSLongitude": -79.5842660999992,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Port Credit, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Skylight drywall repair - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "lakeview-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/lakeview-1.jpg",
+      "GPSLatitude": 43.5826574000167,
+      "GPSLongitude": -79.5706488,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Lakeview, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "lakeview-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/lakeview-2.jpg",
+      "GPSLatitude": 43.5826574000167,
+      "GPSLongitude": -79.5706488,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Lakeview, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "hurontario-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/hurontario-1.jpg",
+      "GPSLatitude": 43.61449,
+      "GPSLongitude": -79.66354,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Hurontario, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "hurontario-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/hurontario-2.jpg",
+      "GPSLatitude": 43.61449,
+      "GPSLongitude": -79.66354,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Hurontario, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Interior painting - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "sheridan-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/sheridan-1.jpg",
+      "GPSLatitude": 43.5299931000722,
+      "GPSLongitude": -79.6673026,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Sheridan, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Drywall installation - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "sheridan-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/sheridan-2.jpg",
+      "GPSLatitude": 43.5299931000722,
+      "GPSLongitude": -79.6673026,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Sheridan, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Interior painting - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "cooksville-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/cooksville-1.jpg",
+      "GPSLatitude": 43.580233399975,
+      "GPSLongitude": -79.6164078001,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Cooksville, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "cooksville-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/cooksville-2.jpg",
+      "GPSLatitude": 43.580233399975,
+      "GPSLongitude": -79.6164078001,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Cooksville, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "mineola-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/mineola-1.jpg",
+      "GPSLatitude": 43.56175,
+      "GPSLongitude": -79.59074,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Mineola, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  },
+  {
+    "id": "mineola-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/epf-mississauga-30-geotagged-2026-09-30/images/mineola-2.jpg",
+      "GPSLatitude": 43.56175,
+      "GPSLongitude": -79.59074,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "GPSAreaInformation": "Mineola, Mississauga service area; AI-generated illustration",
+      "ImageDescription": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086
+    }
+  }
+]

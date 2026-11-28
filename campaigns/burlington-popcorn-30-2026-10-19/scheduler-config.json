@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "defaultTime": "10:00",
+  "tickSeconds": 30,
+  "defaultIntervalDays": 1,
+  "defaultCadence": "DAILY1",
+  "perProfileTimes": {},
+  "perProfileIntervalDays": {},
+  "perProfileCadence": {}
+}

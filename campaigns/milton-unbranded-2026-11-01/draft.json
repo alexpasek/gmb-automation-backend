@@ -1,0 +1,15 @@
+{
+  "status": "DRAFT — awaiting one-post versus 30-day scope",
+  "profileId": "profile-116118369255335894193-12961284843313853640",
+  "profileName": "Popcorn Ceiling Removal PRO",
+  "city": "Milton",
+  "phone": "(647) 824-3723",
+  "profileEvidence": "Live Google serviceArea lists Milton and Oakville; other unbranded inc. profile lists only Oakville.",
+  "cta": "CALL_NOW",
+  "postFile": "post.txt",
+  "imageFile": "images/01-milton.png",
+  "imageMethod": "Built-in imagegen",
+  "websiteLinks": false,
+  "companyBranding": false,
+  "publicationNote": "Before publishing or scheduling, suppress backend automatic review/service-area/map links. Current postToGmb appends profile links unconditionally."
+}

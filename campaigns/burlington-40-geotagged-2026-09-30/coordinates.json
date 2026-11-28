@@ -1,0 +1,182 @@
+[
+  {
+    "neighbourhood": "Aldershot",
+    "latitude": 43.31498,
+    "longitude": -79.84613,
+    "referencePoint": "Aldershot",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/aldershot/",
+    "mapSource": "https://www.google.com/maps/place/Aldershot+Park/@43.3149758,-79.8461303,15z/data=!4m5!3m4!1s0x0:0xb308b43f570ccf76!8m2!3d43.3149758!4d-79.8461303"
+  },
+  {
+    "neighbourhood": "Alton Village",
+    "latitude": 43.39918,
+    "longitude": -79.81814,
+    "referencePoint": "Norton Community",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/alton-village/",
+    "mapSource": "https://www.google.com/maps/place/Norton+Park/@43.3991759,-79.8181398,15z/data=!4m5!3m4!1s0x0:0xd26fd7ea3cfadf49!8m2!3d43.3991759!4d-79.8181398"
+  },
+  {
+    "neighbourhood": "Brant Hills",
+    "latitude": 43.36375,
+    "longitude": -79.84502,
+    "referencePoint": "Brant Hills",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/brant-hills/",
+    "mapSource": "https://www.google.com/maps/place/Brant+Hills+Park/@43.363749,-79.8450175,15z/data=!4m2!3m1!1s0x0:0x756b1daa164ce650?ved=2ahUKEwjexrjQgOHfAhUq4YMKHRwSCUkQ_BIwCnoECAUQCA"
+  },
+  {
+    "neighbourhood": "Downtown Burlington",
+    "latitude": 43.32142,
+    "longitude": -79.7989,
+    "referencePoint": "Spencer Smith",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/central/",
+    "mapSource": "https://www.google.com/maps/place/Spencer+Smith+Park/@43.32142,-79.798897,15z/data=!4m5!3m4!1s0x0:0x2c35af2005ebe3b9!8m2!3d43.32142!4d-79.798897"
+  },
+  {
+    "neighbourhood": "Corporate",
+    "latitude": 43.39106,
+    "longitude": -79.77883,
+    "referencePoint": "Lampman",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/corporate/",
+    "mapSource": "https://www.google.com/maps/place/Lampman+Park/@43.391064,-79.7788313,15z/data=!4m2!3m1!1s0x0:0x285feabd54dcc06d?ved=2ahUKEwj_7O2zhuHfAhVOtIMKHcObBQwQ_BIwDnoECAUQCA"
+  },
+  {
+    "neighbourhood": "Dynes",
+    "latitude": 43.34882,
+    "longitude": -79.78207,
+    "referencePoint": "Cumberland",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/dynes/",
+    "mapSource": "https://www.google.com/maps/place/Cumberland+Park/@43.348816,-79.7820743,15z/data=!4m2!3m1!1s0x0:0xacece76d1a36c8f5?ved=2ahUKEwip9Lm9h-HfAhUG4YMKHQA-Am4Q_BIwDnoECAYQCA"
+  },
+  {
+    "neighbourhood": "Elizabeth Gardens",
+    "latitude": 43.36888,
+    "longitude": -79.73473,
+    "referencePoint": "Skyway",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/elizabeth-gardens/",
+    "mapSource": "https://www.google.com/maps/place/Skyway+Park,+Burlington,+ON/@43.3690102,-79.736426,17z/data=!3m1!4b1!4m5!3m4!1s0x882b5e2c9d05b27d:0xbee91cd1c5a3ecbb!8m2!3d43.3688799!4d-79.7347296"
+  },
+  {
+    "neighbourhood": "Headon Forest",
+    "latitude": 43.37602,
+    "longitude": -79.82989,
+    "referencePoint": "Ireland",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/headon-forest/",
+    "mapSource": "https://www.google.com/maps/place/Ireland+Park/@43.3760209,-79.8298893,15z/data=!4m5!3m4!1s0x0:0xfa68fd23e81d6525!8m2!3d43.3760209!4d-79.8298893"
+  },
+  {
+    "neighbourhood": "Longmoor",
+    "latitude": 43.35852,
+    "longitude": -79.77161,
+    "referencePoint": "Iroquois",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/longmoor/",
+    "mapSource": "https://www.google.com/maps/place/Iroquois+Park/@43.3585241,-79.7716132,15z/data=!4m2!3m1!1s0x0:0xde7417cef2882965?ved=2ahUKEwim34mXi-HfAhUk3YMKHQmSDwwQ_BIwDnoECAUQCA"
+  },
+  {
+    "neighbourhood": "Millcroft",
+    "latitude": 43.39268,
+    "longitude": -79.81809,
+    "referencePoint": "Berton",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/millcroft/",
+    "mapSource": "https://www.google.com/maps/place/Berton+Park/@43.3926751,-79.818087,15z/data=!4m2!3m1!1s0x0:0xf450958fb38656f?ved=2ahUKEwi9-9qgjOHfAhWqz4MKHSKcDU0Q_BIwDnoECAYQCA"
+  },
+  {
+    "neighbourhood": "Mountainside",
+    "latitude": 43.35326,
+    "longitude": -79.82088,
+    "referencePoint": "Mountainside",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/mountainside/",
+    "mapSource": "https://www.google.com/maps/place/Mountainside+Park/@43.3532558,-79.820883,15z/data=!4m5!3m4!1s0x0:0xbb5b8ecf29b43dc8!8m2!3d43.3532558!4d-79.820883"
+  },
+  {
+    "neighbourhood": "Palmer",
+    "latitude": 43.37433,
+    "longitude": -79.80516,
+    "referencePoint": "Palmer",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/palmer/",
+    "mapSource": "https://www.google.com/maps/place/Palmer+Park,+Burlington,+ON/@43.3737089,-79.8090059,16z/data=!3m1!4b1!4m5!3m4!1s0x882b610a802cea11:0xd561e260f55da5b8!8m2!3d43.3743294!4d-79.8051595"
+  },
+  {
+    "neighbourhood": "Pinedale",
+    "latitude": 43.38157,
+    "longitude": -79.75623,
+    "referencePoint": "Sherwood Forest",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/pinedale/",
+    "mapSource": "https://www.google.com/maps/place/Sherwood+Forest+Park/@43.3815667,-79.756227,15z/data=!4m5!3m4!1s0x0:0xaa55d76e239b0141!8m2!3d43.3815667!4d-79.756227"
+  },
+  {
+    "neighbourhood": "Plains",
+    "latitude": 43.3337,
+    "longitude": -79.82596,
+    "referencePoint": "Leighland",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/plains/",
+    "mapSource": "https://www.google.com/maps/place/Leighland+Park/@43.3337036,-79.8259615,15z/data=!4m5!3m4!1s0x0:0xe5cc48f0ce32b7eb!8m2!3d43.3337036!4d-79.8259615"
+  },
+  {
+    "neighbourhood": "Roseland",
+    "latitude": 43.33728,
+    "longitude": -79.77843,
+    "referencePoint": "Roseland",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/roseland/",
+    "mapSource": "https://www.google.com/maps/place/Roseland+Park+Country+Club/@43.337282,-79.7784262,15z/data=!4m2!3m1!1s0x0:0x9dfd778f0858946c?ved=2ahUKEwjViNS2luHfAhUG9IMKHfT6CR4Q_BIwCnoECAEQCA"
+  },
+  {
+    "neighbourhood": "Rural Burlington",
+    "latitude": 43.41649,
+    "longitude": -79.88263,
+    "referencePoint": "Mount Nemo",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/rural-burlington/",
+    "mapSource": "https://www.google.com/maps/place/Mount+Nemo+Conservation+Area/@43.416489,-79.8826325,15z/data=!4m5!3m4!1s0x0:0xd4623272fd5af8b3!8m2!3d43.416489!4d-79.8826325"
+  },
+  {
+    "neighbourhood": "Shoreacres",
+    "latitude": 43.35419,
+    "longitude": -79.75278,
+    "referencePoint": "Paletta Lakefront",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/shoreacres/",
+    "mapSource": "https://www.google.com/maps/place/Paletta+Lakefront+Park/@43.354195,-79.752783,15z/data=!4m2!3m1!1s0x0:0x2b9e252156d16e7c?ved=2ahUKEwj3t6WCmeHfAhVk74MKHRziB2MQ_BIwDnoECAYQCA"
+  },
+  {
+    "neighbourhood": "Tansley",
+    "latitude": 43.37929,
+    "longitude": -79.79853,
+    "referencePoint": "Tansley Woods",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/tansley/",
+    "mapSource": "https://www.google.com/maps/place/Tansley+Woods+Park/@43.3792929,-79.7985325,15z/data=!4m2!3m1!1s0x0:0x1401aadd49611e30?ved=2ahUKEwj79s_vmeHfAhWjz4MKHXrpDiUQ_BIwDnoECAUQCA"
+  },
+  {
+    "neighbourhood": "The Orchard",
+    "latitude": 43.40721,
+    "longitude": -79.78515,
+    "referencePoint": "Orchard",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/the-orchard/",
+    "mapSource": "https://www.google.com/maps/place/Orchard+Park/@43.4072096,-79.7851466,15z/data=!4m5!3m4!1s0x0:0x52aee0951e14ebef!8m2!3d43.4072096!4d-79.7851466"
+  },
+  {
+    "neighbourhood": "Tyandaga",
+    "latitude": 43.35395,
+    "longitude": -79.86064,
+    "referencePoint": "City View",
+    "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+    "source": "https://burlingtonneighbourhoods.com/neighbourhood/tyandaga/",
+    "mapSource": "https://www.google.com/maps/place/City+View+Park/@43.3539464,-79.8606353,15z/data=!4m5!3m4!1s0x0:0x58c623cf58725f03!8m2!3d43.3539464!4d-79.8606353"
+  }
+]

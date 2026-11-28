@@ -1,0 +1,2355 @@
+{
+  "items": [
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOiCmI2DwPcoFgo8wZi3io9_oD-22sK32_VCEut",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434349675-6f1ts4nbcyb.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAy6onrbroRXNK4fjVJhnEgta0rblYOfZjERzztyZogpOetkKYIo8jVptAY1xhXl35v6Ky3-2tKd9NQebnF60NjcZ3R11dckNvJKQTKVZUoY8gDMYqaJGlQwxKjjWFW5X6FYiElp1KaeJI=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeAy6onrbroRXNK4fjVJhnEgta0rblYOfZjERzztyZogpOetkKYIo8jVptAY1xhXl35v6Ky3-2tKd9NQebnF60NjcZ3R11dckNvJKQTKVZUoY8gDMYqaJGlQwxKjjWFW5X6FYiElp1KaeJI=s300",
+      "createTime": "2026-10-19T18:28:18Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: East Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Creditview Rd & Willow Way, Mississauga, Ontario, L5M. Reference coordinates: 43.590444, -79.702318. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPkN0SJmDCvrtimee3XRFppcCW1l4MYaMn60Teh",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434348832-a33770a94u.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLZnhI8IjqZB_3S3213IP_vNCjaAgtCI-C2uhwtGTF5opu70Ub9MVSBzDtGPTBfleRdUapy9iluXhkV7Ce7wxDwvBVU5SjklloZAPrpfD6YXdy7ur4nnjewao97h2SK8_8g5jRyebwxoBH=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdLZnhI8IjqZB_3S3213IP_vNCjaAgtCI-C2uhwtGTF5opu70Ub9MVSBzDtGPTBfleRdUapy9iluXhkV7Ce7wxDwvBVU5SjklloZAPrpfD6YXdy7ur4nnjewao97h2SK8_8g5jRyebwxoBH=s300",
+      "createTime": "2026-10-19T18:28:13Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Lisgar, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N. Reference coordinates: 43.576085, -79.782731. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOmRkzA0vzEOrUW65fCU_8AubLEN-Fv_afTC8yZ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434348081-u2g6xgv05m.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLelYNIdnza5dAv0JMja-Y0L0BRE8sUQg2YU9w0Nl32PGKl41_d1x469f4RKd-XUuB0wi-nNJq8iskUfdJdl0u4K9_tnr32WZcA2F9K0X5-dvxIO2auqVSnyTtuLnV6xYNuS-6lCm9vee-E=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLelYNIdnza5dAv0JMja-Y0L0BRE8sUQg2YU9w0Nl32PGKl41_d1x469f4RKd-XUuB0wi-nNJq8iskUfdJdl0u4K9_tnr32WZcA2F9K0X5-dvxIO2auqVSnyTtuLnV6xYNuS-6lCm9vee-E=s300",
+      "createTime": "2026-10-19T18:28:10Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Meadowvale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N. Reference coordinates: 43.579745, -79.753911. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNoiD9hC1WxyZx-ATbPnZIfSnD3OTbP6Dp2hthJ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434347983-41jdfhebbvh.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7gM7RhmRg0TPSZOp5bOOY3IPzCL_O66V97RQMgX-VpQ5sFNotcdek4WziJCucTEse8pZO7Pd3kNaiJxaImPKYpomj0p1rVdmph2YLEoDokby7yPLHSDXlztYu96CXgCN7ZAnhFyY-edca=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd7gM7RhmRg0TPSZOp5bOOY3IPzCL_O66V97RQMgX-VpQ5sFNotcdek4WziJCucTEse8pZO7Pd3kNaiJxaImPKYpomj0p1rVdmph2YLEoDokby7yPLHSDXlztYu96CXgCN7ZAnhFyY-edca=s300",
+      "createTime": "2026-10-19T18:28:06Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Streetsville, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Vista Blvd & Turney Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.573755, -79.726764. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMxiSHGg95CsCUQQSKqAnF47nkonZS3Ja0bF-2U",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434346518-b46o2l9s908.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDPBfYbjEfuqDmpgzv3w75yRbAb0PFohyvhiXZ0OO7aDKpM3aMF1UMxQvzuidxvoQrULNDhIWs_itnEjviMuvsR0XClEziRQDw675BFhek5xDLno3Y8G1NKlrWaN9sVOMMPsy3uGQQN7e-=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcDPBfYbjEfuqDmpgzv3w75yRbAb0PFohyvhiXZ0OO7aDKpM3aMF1UMxQvzuidxvoQrULNDhIWs_itnEjviMuvsR0XClEziRQDw675BFhek5xDLno3Y8G1NKlrWaN9sVOMMPsy3uGQQN7e-=s300",
+      "createTime": "2026-10-19T18:28:03Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Churchill Meadows, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M. Reference coordinates: 43.559687, -79.737329. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMmmuQ4rPCigK7C2YL2pqS8RbL4p3osc5XFzGwr",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434348544-s3nqhbdlka.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLds3zB7I0Vwye3J0hUJhawknql7bPHFplJfP-_8Nflrdh9pXBVZ7y_8MWRQfEmXyannYvrSNQ6JojOCYTxuO-8V142vVjmnlgTvEWTFpOnmXjFcqH18Gmtf3gCOavb0PtyjWdD0S5by1Koi=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLds3zB7I0Vwye3J0hUJhawknql7bPHFplJfP-_8Nflrdh9pXBVZ7y_8MWRQfEmXyannYvrSNQ6JojOCYTxuO-8V142vVjmnlgTvEWTFpOnmXjFcqH18Gmtf3gCOavb0PtyjWdD0S5by1Koi=s300",
+      "createTime": "2026-10-19T18:27:59Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Central Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.560445, -79.720915. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOBjcYtrWLOyrrpkt8TAKC7qWecr7sMfAZ0EXIb",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434345130-8rch6axf1eu.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdG_qNX0VPOkMDg2aZ_3au3xY_tGtEAz808cwRiROTvI5d9t8aaSZJViG9XC58PLHMIBrq293kqj6AJn51Z-RkJr1sdmQOcxQk_F4aNKvoIuNmgHCcLzsfipJ4bo2ndW05Qg5K5ILyo5Mm2=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdG_qNX0VPOkMDg2aZ_3au3xY_tGtEAz808cwRiROTvI5d9t8aaSZJViG9XC58PLHMIBrq293kqj6AJn51Z-RkJr1sdmQOcxQk_F4aNKvoIuNmgHCcLzsfipJ4bo2ndW05Qg5K5ILyo5Mm2=s300",
+      "createTime": "2026-10-19T18:27:53Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L. Reference coordinates: 43.54714, -79.699537. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN_QZzjd6YcW6qoz5NPtu015uag02-nIbbR1mxi",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434349894-bodrwzmbb.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeq3UO3rox8HcLy_avowKcNg48L1Oe_f54u4xhyZ-Qa3YNln-4KB6Ucs7Z9Jk71IKYBiveNiB0Cghf7lm6b0Ex5e4gGXB19sxiMJxqlM12XQnf1AGuVx8AQs3uO5dp--_Joz31Qmlo5dgAU=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeq3UO3rox8HcLy_avowKcNg48L1Oe_f54u4xhyZ-Qa3YNln-4KB6Ucs7Z9Jk71IKYBiveNiB0Cghf7lm6b0Ex5e4gGXB19sxiMJxqlM12XQnf1AGuVx8AQs3uO5dp--_Joz31Qmlo5dgAU=s300",
+      "createTime": "2026-10-19T18:27:48Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Sheridan, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Homelands Dr & Woking Cres, Mississauga, Ontario, L5K. Reference coordinates: 43.524999, -79.666821. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPazfyuckD9eFVITinNj82E1RGfwi9urq6wgVyk",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434343791-4keertnrcu.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLecs7Wkhlos30sUpKIOL3oqktq-aSD4q73CoGLstyjsmz1w7yq-nrJkunmYiyi2ge6lgEsC-I28Isqovs1K2vbRuD2sxLorxS6AisVkIHdFPb5FEzHdkOkR9MBl1hyh_FEWdd6DqnFp01yo=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLecs7Wkhlos30sUpKIOL3oqktq-aSD4q73CoGLstyjsmz1w7yq-nrJkunmYiyi2ge6lgEsC-I28Isqovs1K2vbRuD2sxLorxS6AisVkIHdFPb5FEzHdkOkR9MBl1hyh_FEWdd6DqnFp01yo=s300",
+      "createTime": "2026-10-19T18:27:43Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Erindale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C. Reference coordinates: 43.559054, -79.660053. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPAI0sOf8xt6sq8VrKE2LLdX5MmOZERpd8Aos56",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434344307-ihxcvplcp4e.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdncaPC4068ivK_n4tC3slkCuT39WtOjKZd0t23VaxlA-Ni45-O8BNsHPSzSHkNy_fRac0NsYWl-uZw93liyamHrNObYykRhD3OKrIPiQnJC1qJXJhY3dQ9BAcht_fCSFXaSN-PZ3pTj5zj=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdncaPC4068ivK_n4tC3slkCuT39WtOjKZd0t23VaxlA-Ni45-O8BNsHPSzSHkNy_fRac0NsYWl-uZw93liyamHrNObYykRhD3OKrIPiQnJC1qJXJhY3dQ9BAcht_fCSFXaSN-PZ3pTj5zj=s300",
+      "createTime": "2026-10-19T18:27:39Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Applewood, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Bloor St & Rymal Rd, Mississauga, Ontario, L4Y. Reference coordinates: 43.603778, -79.606612. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOwxWNPaK3Os2FhP7Z8069vqOfBii496k7BgGwL",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434342009-pf9miw8mrg.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMgNtwsfEyREdFEfFpYgzxcXLqvlo5OUXIzKaZSymBE1TRivhVPYeJJgoIuPGU808hxiomAGDmupd4416OLl9mClbPI9gTAmyHuhXr3VbqCG00nZ7EhSOwggtV0AEmdRC9S44w3K28quXB=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMgNtwsfEyREdFEfFpYgzxcXLqvlo5OUXIzKaZSymBE1TRivhVPYeJJgoIuPGU808hxiomAGDmupd4416OLl9mClbPI9gTAmyHuhXr3VbqCG00nZ7EhSOwggtV0AEmdRC9S44w3K28quXB=s300",
+      "createTime": "2026-10-19T18:27:35Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Port Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Queen St W & Maple Ave N, Mississauga, Ontario, L5H. Reference coordinates: 43.544108, -79.599223. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPqena4XIgi04EpeB_C1MyAklT6HXiY6ZFOzW6b",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434341284-zzu192pbhhk.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6KlfJh8ga35A38VSjDaH5Cj8zcd-Mglivy3Nxpa-MqBZjF_i3hj11DfEMJ_6zste-33LTlpWD9WuXRJ_9pMQ5Y1CJBEMYDYXzKvvKSamOsgOYG2UyLoZImjv2LnF0ZNbXZccodqaXTeo=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd6KlfJh8ga35A38VSjDaH5Cj8zcd-Mglivy3Nxpa-MqBZjF_i3hj11DfEMJ_6zste-33LTlpWD9WuXRJ_9pMQ5Y1CJBEMYDYXzKvvKSamOsgOYG2UyLoZImjv2LnF0ZNbXZccodqaXTeo=s300",
+      "createTime": "2026-10-19T18:27:30Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Lakeview, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E. Reference coordinates: 43.585826, -79.571066. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPWR6Pkm6hybZeAyw9cu4cf6CmumFKrFtKko1Pc",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434344932-xrv7e80w7t.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYokWimkkIDlazm6UgccaHPW5w3aDzg1hZDjd7VuxY_rZJG-gxtrTs7QV29LUSg4GM756LFLXvOgYTaop6F7zTydBKytFBifklYCXMj3sZN8iIMFu_dM7WDQ6n-cDTb5algwcDeXfzbKM=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYokWimkkIDlazm6UgccaHPW5w3aDzg1hZDjd7VuxY_rZJG-gxtrTs7QV29LUSg4GM756LFLXvOgYTaop6F7zTydBKytFBifklYCXMj3sZN8iIMFu_dM7WDQ6n-cDTb5algwcDeXfzbKM=s300",
+      "createTime": "2026-10-19T18:27:27Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Clarkson, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J. Reference coordinates: 43.515176, -79.643889. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPoY3JkxYSywdRGUGZg8l8P9-23zOGEHGpNACgS",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434338760-9y39ngw84e4.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLex6QAyZmRjrYjwojYbI6QJxIl5RIO4moiaE6TUVHtRhVDJaLCSJKWZnYiawoNs9KXv4Ke1nwcwe1UBCpwyDE7Xnp6QUMrppeubDMmVY7YOMJ35O_1M8zD18F3Ik2YVvsLGwNDFlejJ9vH1=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLex6QAyZmRjrYjwojYbI6QJxIl5RIO4moiaE6TUVHtRhVDJaLCSJKWZnYiawoNs9KXv4Ke1nwcwe1UBCpwyDE7Xnp6QUMrppeubDMmVY7YOMJ35O_1M8zD18F3Ik2YVvsLGwNDFlejJ9vH1=s300",
+      "createTime": "2026-10-19T18:27:23Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Lorne Park, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H. Reference coordinates: 43.536251, -79.628478. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOVi-nGJNNMGrRftCccKlGg86c4__3t-87GriPi",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434336962-det8niffqdn.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzzb8gCw-ToqW1zQaAfxYpSaBN6dMIZmgC4bXr9-a8omUlF5vbXpobYKU0pVhG33LLq5wms6EvFTZBA7PBO8ZdDytY8k-ybT4Bo08HP2hA941AGIcqwKEhj0hB0du-2w0fFTQizUt9h6A=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfzzb8gCw-ToqW1zQaAfxYpSaBN6dMIZmgC4bXr9-a8omUlF5vbXpobYKU0pVhG33LLq5wms6EvFTZBA7PBO8ZdDytY8k-ybT4Bo08HP2hA941AGIcqwKEhj0hB0du-2w0fFTQizUt9h6A=s300",
+      "createTime": "2026-10-19T18:27:19Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Mineola, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G. Reference coordinates: 43.56676, -79.585188. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNscsZGtTM_eVUIATg-mqbboD6sQxBGU2xZYdKj",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434342459-u0mtscnqu7.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLerewen-Fr7HCTOEc7WGkEJI-ChjkIEbsl-tW6RR4vLfeLF2zBcIvl25jmQG8lf2g-M8702BwCyskBEdR4rRhievVEYO_3q3ulklTzVENufhZQx3vqZP1Gzns8dAGVf-Q1bC99C5EFEFdoy=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLerewen-Fr7HCTOEc7WGkEJI-ChjkIEbsl-tW6RR4vLfeLF2zBcIvl25jmQG8lf2g-M8702BwCyskBEdR4rRhievVEYO_3q3ulklTzVENufhZQx3vqZP1Gzns8dAGVf-Q1bC99C5EFEFdoy=s300",
+      "createTime": "2026-10-19T18:27:15Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: East Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Creditview Rd & Willow Way, Mississauga, Ontario, L5M. Reference coordinates: 43.590444, -79.702318. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNws0xbP7sbcy7eSj90ndjzqBwWkuWoDhbwPIbW",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434339474-7q056r0ck2t.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTjRidHOK2-d2zaogJ2_sE8Z9VT2L5AvkMW95hLAHdRVIOvcCMJJUTgSIWy5bYIazJRTpdyhXnjC2objAD2GY9wsYhByow1nGV_6Bze6zZ5Q6n7W27ovVgA21wmz6HMvP31QqoPmCd9q-V=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTjRidHOK2-d2zaogJ2_sE8Z9VT2L5AvkMW95hLAHdRVIOvcCMJJUTgSIWy5bYIazJRTpdyhXnjC2objAD2GY9wsYhByow1nGV_6Bze6zZ5Q6n7W27ovVgA21wmz6HMvP31QqoPmCd9q-V=s300",
+      "createTime": "2026-10-19T18:27:11Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Lisgar, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lisgar Dr & Dillingwood Dr, Mississauga, Ontario, L5N. Reference coordinates: 43.576085, -79.782731. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOIPYJC5p7saEo6y_P_TWuMVPtQU4sVeR3OVJr0",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434334469-2ftvorjkyts.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLepFP8ulXDm3lFpMkQw7Ie-yAYlQOeC_5bhhxDc1Bh35VgrdrRMVkjojAvHD_ietqhqT6ITy58baOzlF0YeRzWlLvUpuqi_eOtFM0_OykIGw9DHeg9n84OMS_GFfSsG6dub-kKiuNpfMW10=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLepFP8ulXDm3lFpMkQw7Ie-yAYlQOeC_5bhhxDc1Bh35VgrdrRMVkjojAvHD_ietqhqT6ITy58baOzlF0YeRzWlLvUpuqi_eOtFM0_OykIGw9DHeg9n84OMS_GFfSsG6dub-kKiuNpfMW10=s300",
+      "createTime": "2026-10-19T18:27:07Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Meadowvale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Montevideo Rd & Corfu Rd, Mississauga, Ontario, L5N. Reference coordinates: 43.579745, -79.753911. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMrsv6k1yi8CX1M8uzBvg-GEJh3IOe4zQ3JSaHR",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434334399-g07hzw7l80n.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMVbPaS3lduA8Y7iz3gOKT4Ca0qmZzYioROvm17miQupNid93V2AzB3Y5vma9NOEOdUAMPUzlAK9P3_rcMmDxJ6sL4UiA70YDl-V6zni3c_J9rKHShV6L6vQLVOYeCWk63NoW0uHnNAhHj=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdMVbPaS3lduA8Y7iz3gOKT4Ca0qmZzYioROvm17miQupNid93V2AzB3Y5vma9NOEOdUAMPUzlAK9P3_rcMmDxJ6sL4UiA70YDl-V6zni3c_J9rKHShV6L6vQLVOYeCWk63NoW0uHnNAhHj=s300",
+      "createTime": "2026-10-19T18:27:03Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Streetsville, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Vista Blvd & Turney Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.573755, -79.726764. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPwOsYiFXTeCQ08ERkQflDDF503uDHreaYI4skT",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434333215-73hz19cjuck.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUhbO8EGu4Rk5X3UXn5n1lGkZksgG7uREfn5e19fBJDGAOWqRzCefw51CMQe4l7xF_wQNDg5kt0nhTTBSf8WG5RoywJSroP5pFC3nUSaC6o0qrjKzp8bGZOGAh14z4NONIO6yI2KyyXiLh=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeUhbO8EGu4Rk5X3UXn5n1lGkZksgG7uREfn5e19fBJDGAOWqRzCefw51CMQe4l7xF_wQNDg5kt0nhTTBSf8WG5RoywJSroP5pFC3nUSaC6o0qrjKzp8bGZOGAh14z4NONIO6yI2KyyXiLh=s300",
+      "createTime": "2026-10-19T18:26:58Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Churchill Meadows, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Oscar Peterson Blvd & Thomas St, Mississauga, Ontario, L5M. Reference coordinates: 43.559687, -79.737329. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMxvumU1OJrCeufiJ7vHvc5jzIx3_TFzEEisa-y",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434333020-x4mykzll5uj.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOGEBlcn0XyxqRRXrSHijyJW3k7k-Woq76I17Gssj0cLRIhmMYEGGnpgeCUkZ7PeQfUslQ6na4tFN0KcugX-LpCSu_k9z0yB6st8Jpp4-uujbFiH-z2NnUNUQZkbTO7nb6QnYwEna9N61d=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeOGEBlcn0XyxqRRXrSHijyJW3k7k-Woq76I17Gssj0cLRIhmMYEGGnpgeCUkZ7PeQfUslQ6na4tFN0KcugX-LpCSu_k9z0yB6st8Jpp4-uujbFiH-z2NnUNUQZkbTO7nb6QnYwEna9N61d=s300",
+      "createTime": "2026-10-19T18:26:54Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Central Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Middlebury Dr, Mississauga, Ontario, L5M. Reference coordinates: 43.560445, -79.720915. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMGfyvUnxwEufW_BAt2r95nvyqD0-cMIMQyKUgg",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434335156-3botc8w3y3f.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9-5PEvt1X-F0NiqE3yRM7DXh2Mp8kc9_D5kMOgZYCT3Z-dPr0Ua7sfSemz8bL3Y3y5ah1vWw9BUgwUBU1NTFV8UCCT924SG9M6UPErhH6g1PeucwBCHWathAAEqhO5U0BXOKal4MRYUze=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf9-5PEvt1X-F0NiqE3yRM7DXh2Mp8kc9_D5kMOgZYCT3Z-dPr0Ua7sfSemz8bL3Y3y5ah1vWw9BUgwUBU1NTFV8UCCT924SG9M6UPErhH6g1PeucwBCHWathAAEqhO5U0BXOKal4MRYUze=s300",
+      "createTime": "2026-10-19T18:26:49Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Erin Mills, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Glen Erin Dr & Folkway Dr, Mississauga, Ontario, L5L. Reference coordinates: 43.54714, -79.699537. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOcoymHQ70gFMgFq1IyFpW26MRmNGTjDZs4eJ2p",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434331752-0zcb36lr28.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxIUQU1eOhpIlkhRqdZP8Z4kkbNAkkBHC5-72-XCnxexfWo_3VTkE8p-ENpzwLeWRHrrTyI18xGVWQxCGOkKkI9dGg9Z9SMHr9o5Pv9abAmeYi2DmTALwhfvHJk2NgXcyNEzg-t4eVWok=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxIUQU1eOhpIlkhRqdZP8Z4kkbNAkkBHC5-72-XCnxexfWo_3VTkE8p-ENpzwLeWRHrrTyI18xGVWQxCGOkKkI9dGg9Z9SMHr9o5Pv9abAmeYi2DmTALwhfvHJk2NgXcyNEzg-t4eVWok=s300",
+      "createTime": "2026-10-19T18:26:44Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Sheridan, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Homelands Dr & Woking Cres, Mississauga, Ontario, L5K. Reference coordinates: 43.524999, -79.666821. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNUvdrHPdArMlgIuPzbxRDotxFgZiCqKgSzfjV6",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434332436-9oecoa6k1vh.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLey8hdQXBcf-a0TfZCxJANs8MfgXJ4DNamJXrxit2TpwIBm8-kEpibcgE2OQctAZTvLWBFopfP6VHXz0P0rav0kou7P01VeKh4cX3zUA7-rv2vdMVA10jppcc10wv1d27k428gH3LKadA=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLey8hdQXBcf-a0TfZCxJANs8MfgXJ4DNamJXrxit2TpwIBm8-kEpibcgE2OQctAZTvLWBFopfP6VHXz0P0rav0kou7P01VeKh4cX3zUA7-rv2vdMVA10jppcc10wv1d27k428gH3LKadA=s300",
+      "createTime": "2026-10-19T18:26:40Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Erindale, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: The Credit Woodlands & Erinmore Dr, Mississauga, Ontario, L5C. Reference coordinates: 43.559054, -79.660053. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNZlvHWrgQ5zF-3qyhZuonEyUI39wa44MQkD0hT",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434331465-ef2ftd2lz0r.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHxMB_851MP3inI3cc89a1v3ln3ImHGjDrhsScoVq7sV4dWey_lWsckWyym-RfCgSHM42XRQfuvfbG1zImH8i3HRm-o81mDsMiueUH3IVQh72SFW-EoARO5_ij70vV_gGhbn9wFnYDLSMz=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcHxMB_851MP3inI3cc89a1v3ln3ImHGjDrhsScoVq7sV4dWey_lWsckWyym-RfCgSHM42XRQfuvfbG1zImH8i3HRm-o81mDsMiueUH3IVQh72SFW-EoARO5_ij70vV_gGhbn9wFnYDLSMz=s300",
+      "createTime": "2026-10-19T18:26:35Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Applewood, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Bloor St & Rymal Rd, Mississauga, Ontario, L4Y. Reference coordinates: 43.603778, -79.606612. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMOzn61J4MUCXoVSQ4agzIeie0Ej_cishgLIzNa",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434342234-dgnq5lofxhb.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMg2lM_DUDUfqDAm02Im9DJZK2EyG2VZlYm8h_RRlggGeKz5i6O5MJ4CDrpYKyTZe-UzJTNIxdTnGESwVWxSQqQriQ00kIgZfOX2r5lEEhBPB3pSh-fiy0D1Z65jX_nN2NuV9aoFojBH6g=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcMg2lM_DUDUfqDAm02Im9DJZK2EyG2VZlYm8h_RRlggGeKz5i6O5MJ4CDrpYKyTZe-UzJTNIxdTnGESwVWxSQqQriQ00kIgZfOX2r5lEEhBPB3pSh-fiy0D1Z65jX_nN2NuV9aoFojBH6g=s300",
+      "createTime": "2026-10-19T18:26:30Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Port Credit, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Queen St W & Maple Ave N, Mississauga, Ontario, L5H. Reference coordinates: 43.544108, -79.599223. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipM2gzpk_aIFrD6Z3F5LVCaDYAj-RkJOL66vw9Hp",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330475-cp0znfpcg4.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxGMX8r0k2WDrpEeOixLC4TpQ3Ay5RWfuCDiU3vBbkzcWXtnbsSaFfLtkzr4GugPlG8q7R0wrKROLaUPjmd89iR1-XbyLgPeGwBThjsZs-3T4O8LNPgZ8zVMgIHSkLiFFxTk2MzwRjPvM=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfxGMX8r0k2WDrpEeOixLC4TpQ3Ay5RWfuCDiU3vBbkzcWXtnbsSaFfLtkzr4GugPlG8q7R0wrKROLaUPjmd89iR1-XbyLgPeGwBThjsZs-3T4O8LNPgZ8zVMgIHSkLiFFxTk2MzwRjPvM=s300",
+      "createTime": "2026-10-19T18:26:24Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Lakeview, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Ogden Ave & Strathy Ave, Mississauga, Ontario, L5E. Reference coordinates: 43.585826, -79.571066. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPlzq0ZPyKDXwPYPa1aaoxhLteIEzde2QzGsXrx",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330325-bxlmd1u7wnv.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFztLVxdJ_91NVBjn4IIUyj_OoRMeK3V1J-Bvct-4ezpzmmTPVmBdZKT7Q42s3llHJZNPQK4wUH4Bl42itYVy0PU_SJlimO4jioxhp_NCF_n0MPS7quNxtqRv8aGwG58T4i-NJl5vLIem9=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFztLVxdJ_91NVBjn4IIUyj_OoRMeK3V1J-Bvct-4ezpzmmTPVmBdZKT7Q42s3llHJZNPQK4wUH4Bl42itYVy0PU_SJlimO4jioxhp_NCF_n0MPS7quNxtqRv8aGwG58T4i-NJl5vLIem9=s300",
+      "createTime": "2026-10-19T18:26:20Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Clarkson, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Truscott Dr & Lewisham Dr, Mississauga, Ontario, L5J. Reference coordinates: 43.515176, -79.643889. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMyxRhqFdvVRvkod8C3drn3r2wqLEQrRsco2hPZ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330407-kfax48bsw4o.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLczAmevjgCtqTqSJsPZfpIhmUb8JJXvYt-Diuo2_vN44i7QYK8t_eVdl4Oo1Rf4CCPj7y_zctpRoePNjNrIu0ZSiOeA_wbFu_7ltg0uJ9-oVp7HTDChf-piHqxTeJPwC2XBJaG2szzxtv4r=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLczAmevjgCtqTqSJsPZfpIhmUb8JJXvYt-Diuo2_vN44i7QYK8t_eVdl4Oo1Rf4CCPj7y_zctpRoePNjNrIu0ZSiOeA_wbFu_7ltg0uJ9-oVp7HTDChf-piHqxTeJPwC2XBJaG2szzxtv4r=s300",
+      "createTime": "2026-10-19T18:26:16Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Lorne Park, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Lorne Park Rd & Indian Rd, Mississauga, Ontario, L5H. Reference coordinates: 43.536251, -79.628478. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOrR7QsNfPbxl4aAxJxlxfg1IeDRn3DoqrNsK7O",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-photos-20261019%2F1792434330435-20tkv7snazx.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5zg79eAxec-dxjQFwfZk_O23rIHY7lkIL0AWtw0mYh5GH0r-9X9sbGKIswbk14n0cGKtyV20libbcLHya4JOMjJFRS_CKNktbJcA9MZX0xxsRmEDVgzz2JIueji6dYnk-rgBMGvUSroA=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf5zg79eAxec-dxjQFwfZk_O23rIHY7lkIL0AWtw0mYh5GH0r-9X9sbGKIswbk14n0cGKtyV20libbcLHya4JOMjJFRS_CKNktbJcA9MZX0xxsRmEDVgzz2JIueji6dYnk-rgBMGvUSroA=s300",
+      "createTime": "2026-10-19T18:26:03Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "EPF Pro Services \u2014 popcorn ceiling removal service area: Mineola, Mississauga, Ontario. AI-generated promotional interior illustration, not a completed customer project. Residential service-area reference: Mineola Rd E & Broadmoor Ave, Mississauga, Ontario, L5G. Reference coordinates: 43.56676, -79.585188. These identify the service area, not a photo capture location or customer address."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOFzTHivkX_MVT8C0OE8roCkoLdcZIetgcBxWj1",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFmv-_sxZ8CxYZHEPWN4cwgr-IdUiLKnWy_E8JfvqxzmJBrPct9mnFF9pX0FG55_OdkRpJxTxzCFIcE88lINCtjLqF_O4-raTpKvrpmY4ben2-B8mqQpxqGK0kqAVFukXgEiA8GSQa7I1P=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdFmv-_sxZ8CxYZHEPWN4cwgr-IdUiLKnWy_E8JfvqxzmJBrPct9mnFF9pX0FG55_OdkRpJxTxzCFIcE88lINCtjLqF_O4-raTpKvrpmY4ben2-B8mqQpxqGK0kqAVFukXgEiA8GSQa7I1P=s300",
+      "createTime": "2026-10-09T12:46:51Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPBMeLu6uOhpQqD49lFIQ7lepvibhX7yKb8SXjz",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLewM4KMvf6IsH_sIxqhGV4Vs4jl1SO3AGzr1nIq-KN7GdG82CdHRmuB7zRz_0oEG0z8I7S1d5of01VTXM8zIJJVZ_oZFA2B611sUOA7LJ4lajcWj6we7kqwWECc0yb0_9my6BYn76t90jEP=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLewM4KMvf6IsH_sIxqhGV4Vs4jl1SO3AGzr1nIq-KN7GdG82CdHRmuB7zRz_0oEG0z8I7S1d5of01VTXM8zIJJVZ_oZFA2B611sUOA7LJ4lajcWj6we7kqwWECc0yb0_9my6BYn76t90jEP=s300",
+      "createTime": "2026-10-09T12:46:38Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMu6sNAyIcGMoz6xVVb4FS9cCHJI6RSVo7a53WD",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255692-1y92mcm3e0q.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLedClLtLDu3UjYt63hUwM1rbJ6T083nDuONvfgAGmgj_jEhHlAO_DR6jII7ZrXRLOY9JfrA5ODkoq1pEQnh92EMIldG94BZXsra8XMKxRMi3-qA2dwSMK8ea1kUX6PozC_HCoVCtjdlBC1f=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLedClLtLDu3UjYt63hUwM1rbJ6T083nDuONvfgAGmgj_jEhHlAO_DR6jII7ZrXRLOY9JfrA5ODkoq1pEQnh92EMIldG94BZXsra8XMKxRMi3-qA2dwSMK8ea1kUX6PozC_HCoVCtjdlBC1f=s300",
+      "createTime": "2026-09-30T19:26:33Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipObVJLIcArCgNaohlHFjW3gTa36MMJwg0sQ0xq6",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255338-cxs9435xujw.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQ2BgWHMTxqk3o75vicZIMNtsNPebQgf0KqQW0n_9G6RhuroC1TYjeYbHwlsZh6pFofTTVuvO8ZZ70F8_JQ3JE2dyVzJC-mbQ1Ys9a0Fj4rZgdHKRt8X0bqO3zKN2tAscGx9VIIXxuNFf8=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfQ2BgWHMTxqk3o75vicZIMNtsNPebQgf0KqQW0n_9G6RhuroC1TYjeYbHwlsZh6pFofTTVuvO8ZZ70F8_JQ3JE2dyVzJC-mbQ1Ys9a0Fj4rZgdHKRt8X0bqO3zKN2tAscGx9VIIXxuNFf8=s300",
+      "createTime": "2026-09-30T19:26:31Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN_V-w7t-PekIeBoDQfsLOcO5mFCWWiNWS7vQdv",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255012-i1ghmx05x3p.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVGoffbA5MHBLagR3ZG3W9Bfkda9n0uMB3NvVNgVXg_-wwc6HgRS1jb5T--GO3XcOilRzpeNCSDImrS2WPy1aFxqXtxELGRHXh-phXmjDc7yfs0tfGR2suzihwowTlZzSDK6kO-XV0Aczp=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfVGoffbA5MHBLagR3ZG3W9Bfkda9n0uMB3NvVNgVXg_-wwc6HgRS1jb5T--GO3XcOilRzpeNCSDImrS2WPy1aFxqXtxELGRHXh-phXmjDc7yfs0tfGR2suzihwowTlZzSDK6kO-XV0Aczp=s300",
+      "createTime": "2026-09-30T19:26:28Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNR0aD1JPc26Tdj1FM0mmz0EP-6STBw2VSsaXSG",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796254663-dc1ndv7s3up.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfX-XqERsnj6ModYppPrKyqojoezPYcmgKLMwZ7bwWcUzCqsVmojg1BkOqOZ9-0FgssZvwWdEbXISi76E29Hsk_QvOHs1wqwhiYtS4u4q8fQME6UVDMCWE_Csd2tGZZAtXqHrSVg8V9jAor=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfX-XqERsnj6ModYppPrKyqojoezPYcmgKLMwZ7bwWcUzCqsVmojg1BkOqOZ9-0FgssZvwWdEbXISi76E29Hsk_QvOHs1wqwhiYtS4u4q8fQME6UVDMCWE_Csd2tGZZAtXqHrSVg8V9jAor=s300",
+      "createTime": "2026-09-30T19:26:25Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMth1xtSpjtQ_iAeyh_Ads5hKqiVlIcimvETion",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796254319-9m2empcmcyv.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDye3H6elcw7lXezn38YqwMrALQRmv4cvZukVmYiX3giGELaqvxs6quScr2x8LyxZWrLFTzx0E7ZTjvm2Auw63HM9AOYGO5VndPJP4ZyNrH1yc4hL8FiAUJaSfhBCI3qRcdmzoq2OuLKDS=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDye3H6elcw7lXezn38YqwMrALQRmv4cvZukVmYiX3giGELaqvxs6quScr2x8LyxZWrLFTzx0E7ZTjvm2Auw63HM9AOYGO5VndPJP4ZyNrH1yc4hL8FiAUJaSfhBCI3qRcdmzoq2OuLKDS=s300",
+      "createTime": "2026-09-30T19:26:22Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOsG4Qbyf-VT4YeDm6aNm7ZWHZIUOJhN-Qn_RG3",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253871-lh53uan13w.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIO5nEJLTxXNf4tDlLwGH9eqNlBwJqQd5Qa3FCboorZVsnQje3pGffbHUrD_cW62BB312MdUOcyNL3Jc4lSuXYLEnGySyOW5RdvLzsmrQJyf_eZY89_loVn6dqKxqH-DZpRD0Rdi1Llog3=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdIO5nEJLTxXNf4tDlLwGH9eqNlBwJqQd5Qa3FCboorZVsnQje3pGffbHUrD_cW62BB312MdUOcyNL3Jc4lSuXYLEnGySyOW5RdvLzsmrQJyf_eZY89_loVn6dqKxqH-DZpRD0Rdi1Llog3=s300",
+      "createTime": "2026-09-30T19:26:19Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNtQHVaeWLxtaJuPnmp2_HegdhCsKLHAoi-M0TN",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253435-wpy5wn8rzjq.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcsba0yJyMggF6SXPL4uPDMcxG3rrWWvrGfPsBTFpxO_lwDmzgpt8YEf07DAEjUGMJemQxQ5L5LRsPmilNlzHtHEIB2KFhlVT_DXkWH8HHzDn-IY_MrRUK84CCjZNst07m4eOIfz6T_GlkA=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcsba0yJyMggF6SXPL4uPDMcxG3rrWWvrGfPsBTFpxO_lwDmzgpt8YEf07DAEjUGMJemQxQ5L5LRsPmilNlzHtHEIB2KFhlVT_DXkWH8HHzDn-IY_MrRUK84CCjZNst07m4eOIfz6T_GlkA=s300",
+      "createTime": "2026-09-30T19:26:16Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNDoiQ3VnAY5G3hgK9zhuqtpMvTfaTITVKRQYGc",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253008-3kb0afu62m2.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcR9W1-Vpy83BtAWSlDsprAOuhMo1JEQ2xmI5nutStVYFZvKur3Pt06-ybOv9nJ0mZFVKRcuAH9yZ88ND0-8I2-ELGxYrSMC-50av3KR4kKp9_rJrRvMkjJmL8Ovw7znMxjRrb7NbwnJwHS=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcR9W1-Vpy83BtAWSlDsprAOuhMo1JEQ2xmI5nutStVYFZvKur3Pt06-ybOv9nJ0mZFVKRcuAH9yZ88ND0-8I2-ELGxYrSMC-50av3KR4kKp9_rJrRvMkjJmL8Ovw7znMxjRrb7NbwnJwHS=s300",
+      "createTime": "2026-09-30T19:26:13Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMHCb2zkMJBdpu9NudnR3-X2TJ2DOtOd8hH5jhC",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796252550-s7qp3ywgf6h.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLevdNoBiARtXzLwwnHgMiOhiF1Rio8KwPLRCpBum3TnBCa95HgTm-HRAstTxjjfex0twEGU7UuYinPazr-4lIDx6d7j1vkGup76oDotvO9E76mwUPC7tDKPpH9vwV2GyHgehKlsegC7fxcN=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLevdNoBiARtXzLwwnHgMiOhiF1Rio8KwPLRCpBum3TnBCa95HgTm-HRAstTxjjfex0twEGU7UuYinPazr-4lIDx6d7j1vkGup76oDotvO9E76mwUPC7tDKPpH9vwV2GyHgehKlsegC7fxcN=s300",
+      "createTime": "2026-09-30T19:26:10Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPpzXcUAdnXjGvP7VwmkKqkVjr32ysomh6lGXqE",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796252233-8qkhr8fknt9.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOLXAhQ14LPvYYDeMlOf8YaK6hGhrrpdxsc7KZoIRpij3mfCDXIOyCLHTWqQxTLmtlj8Avhi3gA6U6NNfy7M7YAGIGFMKzNd1afDX8BZsn5Y5Cm76O8-x-Lru545mFWDPTrdyeAtk2m6uH=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfOLXAhQ14LPvYYDeMlOf8YaK6hGhrrpdxsc7KZoIRpij3mfCDXIOyCLHTWqQxTLmtlj8Avhi3gA6U6NNfy7M7YAGIGFMKzNd1afDX8BZsn5Y5Cm76O8-x-Lru545mFWDPTrdyeAtk2m6uH=s300",
+      "createTime": "2026-09-30T19:26:07Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPJhZx5JPkXPKrCS-YSoL02fWK1aN_ILGw4xph8",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251762-ybcqxhep2h7.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXilLEpjKwMymV1w2W_bwqJ-ED68LE3Ah1XDvpzFbhjkPIlXpMsrpp352QUIefk0enhMys_DOM3auE_Tb6eNzqJzDX-9JCVj0yAuLkZi1lVLMsSSr4PQhCvo65670pr7gyh7ZU0d360qCA=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdXilLEpjKwMymV1w2W_bwqJ-ED68LE3Ah1XDvpzFbhjkPIlXpMsrpp352QUIefk0enhMys_DOM3auE_Tb6eNzqJzDX-9JCVj0yAuLkZi1lVLMsSSr4PQhCvo65670pr7gyh7ZU0d360qCA=s300",
+      "createTime": "2026-09-30T19:26:04Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Skylight drywall repair - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMRI7x63kgfyT647gMtpPx6u4dsCslKFmAZMvoQ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251367-xnudsv2127n.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeji9Mqkl0xykBBWHG1wLG0tMZ6VqL8x-yLakVh58zf0FAMIv1wC4xWdUgA8k5W5_7qfi-JNCSWDomhRPmZUjvPtDhrtqSZV5t30ixjobB7I3lAlFzZwbPilFoE5uAYUpZ7c1vi61zrFzlC=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeji9Mqkl0xykBBWHG1wLG0tMZ6VqL8x-yLakVh58zf0FAMIv1wC4xWdUgA8k5W5_7qfi-JNCSWDomhRPmZUjvPtDhrtqSZV5t30ixjobB7I3lAlFzZwbPilFoE5uAYUpZ7c1vi61zrFzlC=s300",
+      "createTime": "2026-09-30T19:26:01Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPMwweMMhyK3TZBFTOhFKW_bKKv0z0MzZAsHoI6",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251026-y5s5mft7t6g.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfykAGU8l6Vmso14CTgshBRR_PH1kRYjagK4r0akqX_rSUUYFR5-rUv3IGjnkibPTF_waM3UJjhZ0JaiZJDJyy55q_DnOzmU1Muvlz11SDwj8cKJnTCNmS5KhVAIlTCLOOsLYLPlJHFKk0C=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfykAGU8l6Vmso14CTgshBRR_PH1kRYjagK4r0akqX_rSUUYFR5-rUv3IGjnkibPTF_waM3UJjhZ0JaiZJDJyy55q_DnOzmU1Muvlz11SDwj8cKJnTCNmS5KhVAIlTCLOOsLYLPlJHFKk0C=s300",
+      "createTime": "2026-09-30T19:25:59Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNEJHGJo6S1sqwyLIN7NJEgmFAL9s7IUN01vi5B",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796250704-sorb7asks88.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8-OEWFU-MO7unPkWdeZGO99yaG0FTeCEWZkRh9wAOhtY0RJ2WPctis8wvq4lQO71vDcTBj-tjC1i5bGM0pxr-vgZ5pIKWUAN1U1hjSC8Rdn0Hys_Wcpj9TMEAUxtn8X0PUmVp_O7pODdk=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe8-OEWFU-MO7unPkWdeZGO99yaG0FTeCEWZkRh9wAOhtY0RJ2WPctis8wvq4lQO71vDcTBj-tjC1i5bGM0pxr-vgZ5pIKWUAN1U1hjSC8Rdn0Hys_Wcpj9TMEAUxtn8X0PUmVp_O7pODdk=s300",
+      "createTime": "2026-09-30T19:25:56Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOshKJECKpBjlQhOvkl99rn7dQERYaFgrOVEwy2",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796250383-oohc4l7a47c.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYywaydG3qC9f5TR3sxVGUmN0gSPJcr9pdNsiFqvj_CnbmW3f35O1w53xaTzB7aDRCGtDA-NsP-fg_ZSBadPoT5UcCsF2tFnYFLlsRYlQbVIObnBVWvIozyDwxkABftDqQpMueH01A3iI=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcYywaydG3qC9f5TR3sxVGUmN0gSPJcr9pdNsiFqvj_CnbmW3f35O1w53xaTzB7aDRCGtDA-NsP-fg_ZSBadPoT5UcCsF2tFnYFLlsRYlQbVIObnBVWvIozyDwxkABftDqQpMueH01A3iI=s300",
+      "createTime": "2026-09-30T19:25:54Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNJa98pdGhc-ZThjXjd_jYkAFqKA7r_y-I4UTsL",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249946-q7vzr0frkja.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWO73wAgx2mSqJPVeIXLY3b08K28TEqQ5Kn1Pt555KMc8OpqmKmKoEKmQ2c5hierDd699a_4xjJNM1ldvVSz_QhX03o9TvTB6QSb2D2xCwiXRok--4ClG5qK2Z1BRzIxweDTaLZ0k2oPZu=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWO73wAgx2mSqJPVeIXLY3b08K28TEqQ5Kn1Pt555KMc8OpqmKmKoEKmQ2c5hierDd699a_4xjJNM1ldvVSz_QhX03o9TvTB6QSb2D2xCwiXRok--4ClG5qK2Z1BRzIxweDTaLZ0k2oPZu=s300",
+      "createTime": "2026-09-30T19:25:51Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNeWFaQARK7_E5K95GN5kjTEJiPN6iHx2FkdfcL",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249657-730rvorce9v.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcj1g8j_bYKJauG6J73cJ6dWLo1YAzF0q3wpshloSDzh93cHMEV8PBI18gFegJXswChM6PyPmU4N7Xzv2zLVuuMA4HlT61cVgikVQ9nYHeZbDJ74TrB9ooI76efFY2eR0A6DXp_7C0CZ3Cm=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcj1g8j_bYKJauG6J73cJ6dWLo1YAzF0q3wpshloSDzh93cHMEV8PBI18gFegJXswChM6PyPmU4N7Xzv2zLVuuMA4HlT61cVgikVQ9nYHeZbDJ74TrB9ooI76efFY2eR0A6DXp_7C0CZ3Cm=s300",
+      "createTime": "2026-09-30T19:25:48Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOvXwvMP4-2COUKRgZplQWv1A1COWJzSx_QL9_1",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249051-7lkctrpjown.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe32Yf9yakK5ADkOhteZilalCAPem6HEmGsXjS92T-2BiM_VO2KAfSmBLKVpvkMopABJZBZsLp1Yy3_sLvHOAgYpf8dds1JAK55iXyBYUIESQenSGyKjJJcMXt1YJq3EAebxbN1CJeJ9af0=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe32Yf9yakK5ADkOhteZilalCAPem6HEmGsXjS92T-2BiM_VO2KAfSmBLKVpvkMopABJZBZsLp1Yy3_sLvHOAgYpf8dds1JAK55iXyBYUIESQenSGyKjJJcMXt1YJq3EAebxbN1CJeJ9af0=s300",
+      "createTime": "2026-09-30T19:25:44Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOPK-VDC5uy_exuzbrNkH5f-n2z8hDl5GAhHrM7",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796248774-b10hd40rkq.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJFGM3SXG8phJNMYmvA2DNMjUnn6kDUizhEJFKrGa-xBKVH0T1gBju6Z7HbFp45H9pySDamytqidLswHKe9VVfSaj9N-LrTEUg0dBBjzB7RNlaRWns_j9H501HoqUm5NjmGGHs_V142Zg=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdJFGM3SXG8phJNMYmvA2DNMjUnn6kDUizhEJFKrGa-xBKVH0T1gBju6Z7HbFp45H9pySDamytqidLswHKe9VVfSaj9N-LrTEUg0dBBjzB7RNlaRWns_j9H501HoqUm5NjmGGHs_V142Zg=s300",
+      "createTime": "2026-09-30T19:25:41Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMjvH_Mnr-GJZ9kNsncTM3z0N1GqUgf48jj3Sx-",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796248303-5ztziulvz17.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFET1QXdFQFA37rSau-2gQcn9J5c0lqJZrOQlH9RxnXYmFI78YEQYFvf-MG29f1jRgRK_xNed3wA_YOse4cxLnZWVLU84pdxt0n6dKl_0MrdEwuY9soBS6z3Hwkc90o6IPaU1sDiaMGUTi=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcFET1QXdFQFA37rSau-2gQcn9J5c0lqJZrOQlH9RxnXYmFI78YEQYFvf-MG29f1jRgRK_xNed3wA_YOse4cxLnZWVLU84pdxt0n6dKl_0MrdEwuY9soBS6z3Hwkc90o6IPaU1sDiaMGUTi=s300",
+      "createTime": "2026-09-30T19:25:38Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipP3NGeWb22pKQL3MU9dLpNW2q9Qp6wYTswwY6-O",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247954-qvfgg4urfu8.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0cUQjsVmO2verHZbTLgAAc1QttOLCU8mSKN5HXT5I_nKM06rKRUD-sYFA_VWwVDYpevl_eUy0_SHtP5viOH1GP0TXBwu8ntaAB_LHWzttyvvmgmlynA81DDm-cDFNL-98sEs7KOPACJ3u=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0cUQjsVmO2verHZbTLgAAc1QttOLCU8mSKN5HXT5I_nKM06rKRUD-sYFA_VWwVDYpevl_eUy0_SHtP5viOH1GP0TXBwu8ntaAB_LHWzttyvvmgmlynA81DDm-cDFNL-98sEs7KOPACJ3u=s300",
+      "createTime": "2026-09-30T19:25:36Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOyGxVZg14M90LhbQgygMkO-UeVYFUbPZj0vUoN",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247468-173d09d8x69.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcq0rQpzE7CMVctko4JjuGzzFF1K-J1UCT4-pAYo5VwXcSt_kVarxBsIeZREDwvS7prBXFHPKINAaGVqouUWkPVQHP9GBenmzW20Wf40PIYNqvjLDDk97n-K4tz5SSwFcMERa3sB5l56msc=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcq0rQpzE7CMVctko4JjuGzzFF1K-J1UCT4-pAYo5VwXcSt_kVarxBsIeZREDwvS7prBXFHPKINAaGVqouUWkPVQHP9GBenmzW20Wf40PIYNqvjLDDk97n-K4tz5SSwFcMERa3sB5l56msc=s300",
+      "createTime": "2026-09-30T19:25:33Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNRlJAn6roxHKgSWonwfgEtDxmm47vtOO--XYY3",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247100-3shyp0vjqna.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGeT4nKPC9AsXCTRRqpqzjUAhjaEVgsJQlBkTF54rQkHhAdfnDjYI7_dKMp4aKUkyTpTOBemxKCbObLJ-O2fcpMfGi6M7AJnqv2yrWnfd3-F5NUnNNkAl8TocJLRkmOOzbVSaYJz9dTAh6=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeGeT4nKPC9AsXCTRRqpqzjUAhjaEVgsJQlBkTF54rQkHhAdfnDjYI7_dKMp4aKUkyTpTOBemxKCbObLJ-O2fcpMfGi6M7AJnqv2yrWnfd3-F5NUnNNkAl8TocJLRkmOOzbVSaYJz9dTAh6=s300",
+      "createTime": "2026-09-30T19:25:30Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Skylight drywall repair - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOm8Tob_yqJxLPE3BpudlTi5rky0aCzuXcSjpSm",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796246740-g7wzjm4r2jv.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkawdMix_-BWqfhsF8KmxCQazXnmbJW5ZLTpMwcOS_1JYvFddatFff0QqInroc8Tv1mXuIiiXh2kROZ-0oi2kSl5GhT1ApXe86ZxhBKCd4PJyo_n2uYhxztch-hLhwF9-Z9hDzlylo1P4r=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkawdMix_-BWqfhsF8KmxCQazXnmbJW5ZLTpMwcOS_1JYvFddatFff0QqInroc8Tv1mXuIiiXh2kROZ-0oi2kSl5GhT1ApXe86ZxhBKCd4PJyo_n2uYhxztch-hLhwF9-Z9hDzlylo1P4r=s300",
+      "createTime": "2026-09-30T19:25:27Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPI4cLnuIOftXUzQ_vjPX5Nu351FIgFKt0sDvk3",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796246387-4utdbin32ba.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7Idu627VRNzwF3eT9FR-M7cNKCPEsKZ0ELqgaIVzNG0etkYlV1_0dUKdn2dXG98H2sYlbONhQcTo18kllk2QBaKYsw58Lq-sRCdFlx4JvQv-snGGmARhowxPVcfefVX-2cUuHAoGmQP36=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf7Idu627VRNzwF3eT9FR-M7cNKCPEsKZ0ELqgaIVzNG0etkYlV1_0dUKdn2dXG98H2sYlbONhQcTo18kllk2QBaKYsw58Lq-sRCdFlx4JvQv-snGGmARhowxPVcfefVX-2cUuHAoGmQP36=s300",
+      "createTime": "2026-09-30T19:25:24Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOWwWnDBNhAjx7SHX_AfVBXK-g5vbF7B7OOnNuB",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796245912-vramo3g4oo.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9biarJhbHqa-P0BTCNEjRODrzPySPAWTdbefjmyzW0PRK1N2hfRB9dnMN5Px8cQcZV4FhqpiSzOdiIAEzJOsDt-Ss4AwQNbm2PdnzhcloGUFHlLMbH73VkAW1f0ZoJ2QLfOk-FLIHXpt3=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd9biarJhbHqa-P0BTCNEjRODrzPySPAWTdbefjmyzW0PRK1N2hfRB9dnMN5Px8cQcZV4FhqpiSzOdiIAEzJOsDt-Ss4AwQNbm2PdnzhcloGUFHlLMbH73VkAW1f0ZoJ2QLfOk-FLIHXpt3=s300",
+      "createTime": "2026-09-30T19:25:21Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNYnwzuUUiaPpYJVMnWnhvgLvmIOAIFt6BmmeeY",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796245195-chlo7nyetje.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLchVkIC1NqTeJvtfFOe9fP-vpRrgZxA2B47dy2X9GpBpd7j1FjgphEfhPNMcCaHpHTFFCaSGSKtzpuddCWlO_DQkus-pQ_376gz3nVu2F-gOWduX2ECsbA1TDRTu8x5R9-z0Dh6tHM4ZZ4=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLchVkIC1NqTeJvtfFOe9fP-vpRrgZxA2B47dy2X9GpBpd7j1FjgphEfhPNMcCaHpHTFFCaSGSKtzpuddCWlO_DQkus-pQ_376gz3nVu2F-gOWduX2ECsbA1TDRTu8x5R9-z0Dh6tHM4ZZ4=s300",
+      "createTime": "2026-09-30T19:25:18Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMfJtYBc6XIgBO8sKMkXOuE17ZkdjLwg5Yi-PUL",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796244190-7klc5mt1pqv.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfc-RHDUE7svUjq6KkxuEDqJ0HGmAT94ezKXl1K5TfjsWLq4G9LKq1tryRfOHlIYuPuBDd-GiA-w_kgwVpSFyuGEWoJma2HZnNT7su2BgTZFE9rlW8nhA6LX7ol9rTnOMznRdwg-igVPY5M=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfc-RHDUE7svUjq6KkxuEDqJ0HGmAT94ezKXl1K5TfjsWLq4G9LKq1tryRfOHlIYuPuBDd-GiA-w_kgwVpSFyuGEWoJma2HZnNT7su2BgTZFE9rlW8nhA6LX7ol9rTnOMznRdwg-igVPY5M=s300",
+      "createTime": "2026-09-30T19:25:15Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMM6DjlEhIDjGDwVEZET9lYySfDRIebdpwUWDVi",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796243318-zhguo346rge.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcv9rtSIva6E98KNhPSNvuYmNiiV3SFeGJky8U8eWk1k5i-kFZ_aYfbhTSPqI7T-uP7943-s0ZMY_WZr5kBiZ05Pz4xKuQqQ-WMUy-fPYcZ28_nWwdI8IteCzexDpAczD5eOrFW1cIVUzSQ=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcv9rtSIva6E98KNhPSNvuYmNiiV3SFeGJky8U8eWk1k5i-kFZ_aYfbhTSPqI7T-uP7943-s0ZMY_WZr5kBiZ05Pz4xKuQqQ-WMUy-fPYcZ28_nWwdI8IteCzexDpAczD5eOrFW1cIVUzSQ=s300",
+      "createTime": "2026-09-30T19:25:12Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMBDUSuv1G3hjZhc3xK_LNeVqZ7kN37vlc7lKip",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796242873-aswpjuw6xhm.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdQC-tjFFSjRPhvEFlScHb6aalAoA5_GUsU_NemTw-hkqnkrvpLt1PL5fQ1o7hOEtGHYYJfRYYHMUjoU4ej1BeFZoGkt8SAkeuK5BgB2KvtR9ZNgJmj-1DE95yudYzzwNSLK-rhrMl8mfM=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdQC-tjFFSjRPhvEFlScHb6aalAoA5_GUsU_NemTw-hkqnkrvpLt1PL5fQ1o7hOEtGHYYJfRYYHMUjoU4ej1BeFZoGkt8SAkeuK5BgB2KvtR9ZNgJmj-1DE95yudYzzwNSLK-rhrMl8mfM=s300",
+      "createTime": "2026-09-30T19:25:09Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN0yURyal8nU_LFm-yJWDKW531Fpd_-V_nTVsqN",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-neighbourhood-30%2F1790795611288-osx1xez5bt.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLckMESPsbex51v_hJ_XjBWLDldHsfon4G853dwiA3SNMRKDCLjnGIa3YEnLTuwVMELf7leLjP65r4aeH8Hun7lveFyPxHVejqVr_kKClvtV2pU1EAB4sDW_iI4e0jZlgegZc1jaQsJaNchH=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLckMESPsbex51v_hJ_XjBWLDldHsfon4G853dwiA3SNMRKDCLjnGIa3YEnLTuwVMELf7leLjP65r4aeH8Hun7lveFyPxHVejqVr_kKClvtV2pU1EAB4sDW_iI4e0jZlgegZc1jaQsJaNchH=s300",
+      "createTime": "2026-09-30T19:17:15Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting \u2014 Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMAOb2DJXyAh2PpRpol2K06uHcL4Sn834KNYPHv",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774933116-5tx9ifkzawy.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcS-KIIpn3Ep5uVijXEE0uBgghUZ4uJWRWIm4WCXosXTlVmRNvFp5mCOjjoWnc1RFSS7gkcwXBWHfXag1gtv-uNVObztR2oSSXjKD4lQ8lxOTS0_-qLTKDr--gjGWfWLGS9H1PMp5IMeDs=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcS-KIIpn3Ep5uVijXEE0uBgghUZ4uJWRWIm4WCXosXTlVmRNvFp5mCOjjoWnc1RFSS7gkcwXBWHfXag1gtv-uNVObztR2oSSXjKD4lQ8lxOTS0_-qLTKDr--gjGWfWLGS9H1PMp5IMeDs=s300",
+      "createTime": "2026-09-30T19:17:11Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting \u2014 Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNWEebq5vkV_huu63rbSzHxlHiuGlp8XHIe5ow9",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-neighbourhood-30%2F1790795610567-6wa3h7zc8c4.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLegye1V1b4sjqGF8rSFeZURp7FPa45DKb0H9rtR9cuqDUQumnwmcTnUXGZzMDx4XWf7sxYMREO5u29emKrMOHgC3_0Mlz0m7IoIPoFgZ4wFv_JJUQYNIaXqMk6-sZldtTKo0-_H24OqbScd=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLegye1V1b4sjqGF8rSFeZURp7FPa45DKb0H9rtR9cuqDUQumnwmcTnUXGZzMDx4XWf7sxYMREO5u29emKrMOHgC3_0Mlz0m7IoIPoFgZ4wFv_JJUQYNIaXqMk6-sZldtTKo0-_H24OqbScd=s300",
+      "createTime": "2026-09-30T19:17:08Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting \u2014 Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPR3qBjbFO2kCq120n37XG9Br_h1PSBAPQU7KxW",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774931467-1tw6hkr0twe.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhhBk9GRnwPQEEgAHlMr3YuWQCNl4qW167GAK0SBU-f_l1XbVOcAYtvxBmCyMitrrcEcS5H0qHfq9gMNybDdagc3bTMEvBAEFCQwzkRpPYFEXtPZJ9A-JPf4RWHh3V1QR8ZDFLf4gFac3v=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhhBk9GRnwPQEEgAHlMr3YuWQCNl4qW167GAK0SBU-f_l1XbVOcAYtvxBmCyMitrrcEcS5H0qHfq9gMNybDdagc3bTMEvBAEFCQwzkRpPYFEXtPZJ9A-JPf4RWHh3V1QR8ZDFLf4gFac3v=s300",
+      "createTime": "2026-09-30T19:17:05Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting \u2014 Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNyMS9grxSy401cMW149rjVDFeNN53Yt3NiG_tJ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-neighbourhood-30%2F1790795609294-vcpj20auocg.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHt6chYbDtr2Exa2bI-hWPHk-CRg6lO2jwQDRPp9oPeaQUZNuutzV6vgpcVS6be4xK65fG9iZTBW453zLC60Wv_vdrhvxsQPzR-gLemrpKBczDDKsjs4YTgQUxO-YPMB3MxRMc2PtNY4xV=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfHt6chYbDtr2Exa2bI-hWPHk-CRg6lO2jwQDRPp9oPeaQUZNuutzV6vgpcVS6be4xK65fG9iZTBW453zLC60Wv_vdrhvxsQPzR-gLemrpKBczDDKsjs4YTgQUxO-YPMB3MxRMc2PtNY4xV=s300",
+      "createTime": "2026-09-30T19:17:02Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting \u2014 Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPozdO7DYs0eO0CDVz7TkHL1iLy9Q3ssenWcr6p",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774928717-saugjcug3gj.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLclxsI_n89gav2D8z2TS5mZwKx7x98n-1HoqRuMgeMB8foFj8dS52BmOiGPan1eZy-48G2AmvjZxr7ZhCz0QUO9rzey6WVtPAXapz1emLkLKSDYdkyf5MhCNfS7hTpfmY5mOdXJ4Z3C_i8=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLclxsI_n89gav2D8z2TS5mZwKx7x98n-1HoqRuMgeMB8foFj8dS52BmOiGPan1eZy-48G2AmvjZxr7ZhCz0QUO9rzey6WVtPAXapz1emLkLKSDYdkyf5MhCNfS7hTpfmY5mOdXJ4Z3C_i8=s300",
+      "createTime": "2026-09-30T19:16:58Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPfN_LOmOIsITnJVSEfqctdQORWsuMziUFJXjCt",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-neighbourhood-30%2F1790795608189-8wd6wk9mwhc.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeABAs1VN2BWsnx0fLRQjOXstggJQ-MPUGzeI_fhAZKvHMN2YP6-iZdaaxhMn2SDw5Jqumhzf5zcg85BmPC8JwZNUVlFfpwZnQ7WILLOrJIvZyh9mRR3j3wUnltNnC0wIAbQ16FDtMHxlI=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeABAs1VN2BWsnx0fLRQjOXstggJQ-MPUGzeI_fhAZKvHMN2YP6-iZdaaxhMn2SDw5Jqumhzf5zcg85BmPC8JwZNUVlFfpwZnQ7WILLOrJIvZyh9mRR3j3wUnltNnC0wIAbQ16FDtMHxlI=s300",
+      "createTime": "2026-09-30T19:15:18Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting \u2014 Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMplnt-ndcrcIPAU_tnlPVSnl8M67WMfvPw6Ajn",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774928349-qjp6t8ehvn.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdstWZRQiwhdMLBgXpG5VvLpcyNICBad_h_Flf2zmR8K6PrEsucVVni6hmOh8_Tt-9_9V_hYSVwLfzMFYbybF4xBf75AgdP1JiIz-Cin4r14m3LoHThyC6LyarRUAqgcOzf_pP_CiydJ5jg=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdstWZRQiwhdMLBgXpG5VvLpcyNICBad_h_Flf2zmR8K6PrEsucVVni6hmOh8_Tt-9_9V_hYSVwLfzMFYbybF4xBf75AgdP1JiIz-Cin4r14m3LoHThyC6LyarRUAqgcOzf_pP_CiydJ5jg=s300",
+      "createTime": "2026-09-30T19:15:15Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNZeSkB8yx6ad01niie1lChsc0_4WMGhugkcZfA",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-neighbourhood-30%2F1790795607597-kddi2gofzo.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKYFtIhr7mieECVawkpi-9splwb4Q4ryfuZs38aJmsCa4oFxIUqKrnOmHq6kpT5v6_Ii1I_sRA9gzOqE91wyEpyZeFV_529ek-TiVbQh_zPucTK9ArfMigWPZaFGofBO2JQM1VBr0tso0=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdKYFtIhr7mieECVawkpi-9splwb4Q4ryfuZs38aJmsCa4oFxIUqKrnOmHq6kpT5v6_Ii1I_sRA9gzOqE91wyEpyZeFV_529ek-TiVbQh_zPucTK9ArfMigWPZaFGofBO2JQM1VBr0tso0=s300",
+      "createTime": "2026-09-30T19:15:13Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNYQLVaFVSaRa2Ko1uJy5VVr2m8NLq4QtHJ8spx",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774921300-c6g9fhusg5.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfEBuzo3PW3BGNNup9TiHiOuVQoyAT9mZdAcLsHcFibhjRZRH1qhfiEB2TVqi9dsi6yyFkK_5W6pUdLdNdPZAKWlAojGkFeL5E8u1esauFONHiMlGDTGQiKPjTCbsXEh9Ki3qItXxjEKwi=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdfEBuzo3PW3BGNNup9TiHiOuVQoyAT9mZdAcLsHcFibhjRZRH1qhfiEB2TVqi9dsi6yyFkK_5W6pUdLdNdPZAKWlAojGkFeL5E8u1esauFONHiMlGDTGQiKPjTCbsXEh9Ki3qItXxjEKwi=s300",
+      "createTime": "2026-09-30T19:15:10Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMVKlwH9EbCyscbAvFk6jqVf7tTUYAsMELwkHYg",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774936358-5f506hayzah.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcG_X0Yhs0vNA514-2SWsQkfwUPWtiGIrWllu45ztbLtytfEsUftVXlCg6rB2qoutvK52Y-U_25peBXpqHVXZLi_165w84u1_kR_5kNoVkS1rTj88-QT582WUI8Js4aAXBlemB0LkEdMYvA=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcG_X0Yhs0vNA514-2SWsQkfwUPWtiGIrWllu45ztbLtytfEsUftVXlCg6rB2qoutvK52Y-U_25peBXpqHVXZLi_165w84u1_kR_5kNoVkS1rTj88-QT582WUI8Js4aAXBlemB0LkEdMYvA=s300",
+      "createTime": "2026-09-30T19:15:02Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Skylight drywall repair \u2014 Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipO-vogiKH281Gxz1XGC7dU0JbOBfMnNmGCOTy8m",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774930713-cnoi7djd9rc.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCMJ5tjpeEUMGbLzRrr5dMqNLu3E56Q5X3TckTsR9heGMni7MBGb5Ou_DHBklOKQ6dfPxjfidhY4zdQA_5_KtvYAlgpz-Wj6ZbPcKBmHCdi-UXEdWmgN5rDevkck065ePNKv4ehHqbGaQh=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfCMJ5tjpeEUMGbLzRrr5dMqNLu3E56Q5X3TckTsR9heGMni7MBGb5Ou_DHBklOKQ6dfPxjfidhY4zdQA_5_KtvYAlgpz-Wj6ZbPcKBmHCdi-UXEdWmgN5rDevkck065ePNKv4ehHqbGaQh=s300",
+      "createTime": "2026-09-30T19:14:59Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting \u2014 Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNy0N3ulhb7OKPtO71lsqPPE_99nkccAtI3vOXE",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774934381-qqz3xptp3b.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoYK58Td4PPwWfMMRla-BOc-F5R-oPjHKwujjiWJIy3PPmQT6VKdcGR1X0m72nCj9rintepebnA281coI1WocPSqASfUiHLAC5j8NyeqyGBKLPb6vOZReYpQbDU3HUyuwzZWKl6ypKcMdE=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfoYK58Td4PPwWfMMRla-BOc-F5R-oPjHKwujjiWJIy3PPmQT6VKdcGR1X0m72nCj9rintepebnA281coI1WocPSqASfUiHLAC5j8NyeqyGBKLPb6vOZReYpQbDU3HUyuwzZWKl6ypKcMdE=s300",
+      "createTime": "2026-09-30T19:14:56Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Interior painting \u2014 Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipO6Vfsu-lHkZpHOgvGfs-FCji1zd5PCT4ZZTCcJ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774929428-fh3u0qruf9s.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTLGaDeyOuG_5ZCTBTozU1Zi0HcCNfQfcNqlBqrWbXOth14SnBws5rS9zYBqe9RDe_kmZ72ON2Y6TKPZP0vaouSv70HiQTAugh-WXoEqvV7LAuXPIRrnFzKAQdMlRnmMgcMD38IFdOkb6Y=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTLGaDeyOuG_5ZCTBTozU1Zi0HcCNfQfcNqlBqrWbXOth14SnBws5rS9zYBqe9RDe_kmZ72ON2Y6TKPZP0vaouSv70HiQTAugh-WXoEqvV7LAuXPIRrnFzKAQdMlRnmMgcMD38IFdOkb6Y=s300",
+      "createTime": "2026-09-30T19:14:53Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPFccvVyycZ6Tg--k22doSXuh1tzRvtB2VpOu4E",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774925035-i4ua9wtwmr.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuu_psCKluqC762F8Onb0rz6RPwiCyBkOoKbFxcxtUUhiPSIW1q-Y0DeEHfFBzlaHxvANzZTIeHsnm8qGP8AmFZQ-wXWlwtGut6otpGdGWyydlyjw88iUb2eKo5IQQDOTD-5KX_AfDuGI=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuu_psCKluqC762F8Onb0rz6RPwiCyBkOoKbFxcxtUUhiPSIW1q-Y0DeEHfFBzlaHxvANzZTIeHsnm8qGP8AmFZQ-wXWlwtGut6otpGdGWyydlyjw88iUb2eKo5IQQDOTD-5KX_AfDuGI=s300",
+      "createTime": "2026-09-30T19:14:50Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipP-GYvhstinokYGNEbl8wKeV3plHcIZ3X-rze3D",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774924504-evpiw4tv0ge.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhaB3Kw7HmjJdBv0yafcRaQiOJgdzDvoKVHXg0psrA77oSj7kggbNCrQBrVv5--rBa8D68lIJKcW893NEhlakdkR42QcdiE4mUsQPXCOkW9Fvvpgt7oLh7STv7myoMLhck_08iPNzebWE=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhaB3Kw7HmjJdBv0yafcRaQiOJgdzDvoKVHXg0psrA77oSj7kggbNCrQBrVv5--rBa8D68lIJKcW893NEhlakdkR42QcdiE4mUsQPXCOkW9Fvvpgt7oLh7STv7myoMLhck_08iPNzebWE=s300",
+      "createTime": "2026-09-30T19:14:47Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPUyW2xXStCNfzP8nvieJkxGfQmGsBUgNdiFv2t",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774927745-gzqzam4stlt.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcozK1n0gJ8Ksn09G3coVB7qSDn9KWYJnP8bV4CPe-p5mzWZTaM_J8-wZhOYvuifCNK9RUVRp47Tn0zDGaIl-a0qb0jAPGP40kps5KuDUVxKLmX3Yyuj4Ap62QzZEPtd9WIALWRffpkYoc=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcozK1n0gJ8Ksn09G3coVB7qSDn9KWYJnP8bV4CPe-p5mzWZTaM_J8-wZhOYvuifCNK9RUVRp47Tn0zDGaIl-a0qb0jAPGP40kps5KuDUVxKLmX3Yyuj4Ap62QzZEPtd9WIALWRffpkYoc=s300",
+      "createTime": "2026-09-30T19:14:44Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOtWcJ-5KU485IXNpV7y7mNZby5QnLYeHF3LMLF",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774923363-ku4tykxswj.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuNh6p_QGIMg2d5GWcdP8eMRhwDeGA16fWqoNNFKxy437ZuvFhWOTIHvTWkJWvUgHAzuX6B687IJqRJHLczf6FsUstp_n89Ygn2u5rNk698u4Ms3ptmPCuzn-6XPpkfX2yFI-uSidb7Wm0=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfuNh6p_QGIMg2d5GWcdP8eMRhwDeGA16fWqoNNFKxy437ZuvFhWOTIHvTWkJWvUgHAzuX6B687IJqRJHLczf6FsUstp_n89Ygn2u5rNk698u4Ms3ptmPCuzn-6XPpkfX2yFI-uSidb7Wm0=s300",
+      "createTime": "2026-09-30T19:14:41Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNjDb9XTDZv8LV9IgrbNgkc_c52HO-R84CSjMPE",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774926249-61nldgphhg9.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfu3tDn5jlnK3cT0LkA73eDIVpoaxnsik49jtFcyo7qKLxjmtY_1YpVQGeIg91enge9tQqL1Z1DaihA465pbUr3cPapQiiPFtRbTKXG-cUN6HbBXoHlzSEEMTSP2Z6WL10HpQqCM6kyzZM=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfu3tDn5jlnK3cT0LkA73eDIVpoaxnsik49jtFcyo7qKLxjmtY_1YpVQGeIg91enge9tQqL1Z1DaihA465pbUr3cPapQiiPFtRbTKXG-cUN6HbBXoHlzSEEMTSP2Z6WL10HpQqCM6kyzZM=s300",
+      "createTime": "2026-09-30T19:14:38Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPTDHVmZPS54B2P5lYb5gmFA-o9v8LM1mTbIt2V",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774922326-hyhpqxhvdvt.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMMCI7cGkRoUILBvHxfYl7kcc2zB7HONRcoZztfLEDkL6i14GllaNuE46HsQzJgBX11Q4QFbiVdueugagI2cTq2AaGxUlq9EKDoFBaUHDi_eqO8VxRzisUosTepnlOi3K5FblzNn1EHFJc=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeMMCI7cGkRoUILBvHxfYl7kcc2zB7HONRcoZztfLEDkL6i14GllaNuE46HsQzJgBX11Q4QFbiVdueugagI2cTq2AaGxUlq9EKDoFBaUHDi_eqO8VxRzisUosTepnlOi3K5FblzNn1EHFJc=s300",
+      "createTime": "2026-09-30T19:14:35Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOawCQOQiY6PCvwtyXaizy873b8WZw5V1ikE6zN",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774926952-shbf24h1evm.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdl39uiIFt-mlk_7ieImQgTK_1TZjGXGwO7H-BIwztsWVwJE384xGIDby0WzewURzVlu4ERvDbwvhUcHoPoTLT2bh872hCq_SKPOrg7PRA0i1ONBzcdghpjswHg5HUkPZKMXhsXkEJ1ckY=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdl39uiIFt-mlk_7ieImQgTK_1TZjGXGwO7H-BIwztsWVwJE384xGIDby0WzewURzVlu4ERvDbwvhUcHoPoTLT2bh872hCq_SKPOrg7PRA0i1ONBzcdghpjswHg5HUkPZKMXhsXkEJ1ckY=s300",
+      "createTime": "2026-09-30T19:14:33Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipO8q64VkqK2tV0Ox86PQqeG4gIE60bpEMApWtMi",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774920732-1uxn6izjkn.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOvMrKi6zygmzSj-JTd9tFalimfz5I1vFkEyqPBktgczBF9JNdhLu2M1I3Gvs1p9xMOwzVSrMAqb9pNqIEuP_I3-v9Pn8-cbuMVdqNIpDXD0aYUV_DxtUTL8ZQ5bEw9S-55WWjmSZYZOkJ=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdOvMrKi6zygmzSj-JTd9tFalimfz5I1vFkEyqPBktgczBF9JNdhLu2M1I3Gvs1p9xMOwzVSrMAqb9pNqIEuP_I3-v9Pn8-cbuMVdqNIpDXD0aYUV_DxtUTL8ZQ5bEw9S-55WWjmSZYZOkJ=s300",
+      "createTime": "2026-09-30T19:14:30Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPaMTicSDAKLD3Zi8FPlbLvOPH8o5Z8x4tgJBzo",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774936903-t7epdl2t2ec.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDEiJFcrJXry-Pc81v-5LDGvgpHV74gn0m2AD5aBWAYtgvPyD64OZs4PaApuO0rly5CEiLCb_4jAeEoK4x0mCEr8s922D5zbRCUXcO8U18SBihuhHofnvdR-JthLpAS4b899XsuRZXsABz=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfDEiJFcrJXry-Pc81v-5LDGvgpHV74gn0m2AD5aBWAYtgvPyD64OZs4PaApuO0rly5CEiLCb_4jAeEoK4x0mCEr8s922D5zbRCUXcO8U18SBihuhHofnvdR-JthLpAS4b899XsuRZXsABz=s300",
+      "createTime": "2026-09-30T19:14:26Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Skylight drywall repair \u2014 Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMPrBX1pgNFQc_io5x7uLrlHK7ECi8OtNCi68Vh",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774920234-yzlp0t1eng.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAJLzSlF2aK98rDn27ML9VdOVXhxPaZvGkp5aCbXc7whJkjxO8hK1s0sO_wLUDLBIOyFlVe14GQ5XgKfa0c5VSTpjMbFlU2GmcrySahC-ddSrgTuaYW9Xtv7FKZPUSi_wbPr6zw9FUgbY=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfAJLzSlF2aK98rDn27ML9VdOVXhxPaZvGkp5aCbXc7whJkjxO8hK1s0sO_wLUDLBIOyFlVe14GQ5XgKfa0c5VSTpjMbFlU2GmcrySahC-ddSrgTuaYW9Xtv7FKZPUSi_wbPr6zw9FUgbY=s300",
+      "createTime": "2026-09-30T19:14:24Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPjla3aRN_D9wr-DZwLZ-5SW8rXhUEL6UYvEB1H",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774927309-wb3rcpmxvv.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvmEBMgn35cIzKbKOZ2dIDJJItbG_YcTH0DnFk21Pstg400EgGFYsXp2wp_M9lTwpdZ6LjSf6_QJMDfQfQD4aZoiBOQfJ3JUyMNdZjnAiozHCMaDo6bATYT4CbtoYf9n8uAFDZ0n1Wvqo=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvmEBMgn35cIzKbKOZ2dIDJJItbG_YcTH0DnFk21Pstg400EgGFYsXp2wp_M9lTwpdZ6LjSf6_QJMDfQfQD4aZoiBOQfJ3JUyMNdZjnAiozHCMaDo6bATYT4CbtoYf9n8uAFDZ0n1Wvqo=s300",
+      "createTime": "2026-09-30T19:14:20Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMiu21zYpufsKaFIzlPDieEaaeUeg5Z2HzJ6YFw",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774691630-m7h12n07n7.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTwl8P6cXG0DZJha-XJNaCylS0sBVH-No8fQDh0VHEVe6jvNt9TIVqm60x2JxKclmSvLyl5YIT8SWDQ-GCo8TuZLSIdOA9N2rNpamzBlI4MfbSDTuPFxcwfbMrCuUuovyY-5qM1C1H3vdR=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcTwl8P6cXG0DZJha-XJNaCylS0sBVH-No8fQDh0VHEVe6jvNt9TIVqm60x2JxKclmSvLyl5YIT8SWDQ-GCo8TuZLSIdOA9N2rNpamzBlI4MfbSDTuPFxcwfbMrCuUuovyY-5qM1C1H3vdR=s300",
+      "createTime": "2026-09-30T19:14:17Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOgSOcouhJm4s3fHNBZ2QT64AgvGFiY5SQqt9m4",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774925846-zt61vtqucs.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLexNUGKyTW9pC0R8s5bpkrub_FnoPPetbst9hfh7w5vHiKYBX2WldKr-ozU5-ZN_xNl4P5OFN8NGJM7I-mmbStLqrR6GoWqZPwSMoM11j8Wm_15treiZeRg3Cxqj8MVBJ4jcK3rb5ETZLfs=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLexNUGKyTW9pC0R8s5bpkrub_FnoPPetbst9hfh7w5vHiKYBX2WldKr-ozU5-ZN_xNl4P5OFN8NGJM7I-mmbStLqrR6GoWqZPwSMoM11j8Wm_15treiZeRg3Cxqj8MVBJ4jcK3rb5ETZLfs=s300",
+      "createTime": "2026-09-30T19:14:14Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPMtvmlRx6AA9Om3kWjbu9bU93k453oXbABzoA5",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774690489-j7q5fpya8yd.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCfr_x3IGoRAsE6EtEbywnbp-YHAdHWc722LzYm75dQVfhnD9kYMSNY4E8IbgMl7GWLC7NPLkT3cOgQ2XsCj4wk7llyRxscnFA96JEz77cc_fsmG5HWe6gI_bcg_4bhxntwObjsKzcDzKm=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcCfr_x3IGoRAsE6EtEbywnbp-YHAdHWc722LzYm75dQVfhnD9kYMSNY4E8IbgMl7GWLC7NPLkT3cOgQ2XsCj4wk7llyRxscnFA96JEz77cc_fsmG5HWe6gI_bcg_4bhxntwObjsKzcDzKm=s300",
+      "createTime": "2026-09-30T19:14:10Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMPPOILvujoqHfR6fK-qmKLQM59fjXYZQbNPDaZ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774925433-hprqkvo1hr.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfKJjENYbjisCF4OjIo6KmlT4yyXmGUAKEX2JXu76kP5v2gZTDNFYq4N7-k1Rio7iYGz0V5sZD4TGJKY39CMFtIL0FdfwU_nelYAWEc08k7PBRIoM3uKKlsIJVP77OasZPeBoR2HtN8-HdN=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfKJjENYbjisCF4OjIo6KmlT4yyXmGUAKEX2JXu76kP5v2gZTDNFYq4N7-k1Rio7iYGz0V5sZD4TGJKY39CMFtIL0FdfwU_nelYAWEc08k7PBRIoM3uKKlsIJVP77OasZPeBoR2HtN8-HdN=s300",
+      "createTime": "2026-09-30T19:14:07Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Drywall installation \u2014 Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNoOxKo0amMB_YuwU6_Ae4lCwsEw9mu5xM59uNf",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fepf-mississauga-40-20260930%2F1790774690001-s6bcu3z1zum.png",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPLDnCwCsOCvseGb8Ri1OLrpinFvJdHXbgIoyKW6RDU3t_HvpILZsN0-0BdTIkQWCdOWKD_DjAW1rz7eLORE2PjV_BqrYdcQkV-u19Z3JsUr2yJII2BHtIv-WuROlt7ymD3njI52BLfG55=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfPLDnCwCsOCvseGb8Ri1OLrpinFvJdHXbgIoyKW6RDU3t_HvpILZsN0-0BdTIkQWCdOWKD_DjAW1rz7eLORE2PjV_BqrYdcQkV-u19Z3JsUr2yJII2BHtIv-WuROlt7ymD3njI52BLfG55=s300",
+      "createTime": "2026-09-30T19:14:03Z",
+      "dimensions": {
+        "widthPixels": 1448,
+        "heightPixels": 1086
+      },
+      "description": "Popcorn ceiling removal \u2014 Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration for our service area; not a photograph of a completed customer project."
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNDCAzLzY-jYKoz_EshjaMK6cSxNKyqov1qjqRP",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9JdGBYOIkDy6ak7bVJzyus2LVtJErO4el89rfzpXFKp-qzQPtsAoKbGwFGZIQ5Qa-xXYpO8CmPVc5-KcaPioQ6_oNIm287uQholxJNE2wBMBbRZdikYHYd-2Smyu0YkJJ6h6PDz6q0ibM=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9JdGBYOIkDy6ak7bVJzyus2LVtJErO4el89rfzpXFKp-qzQPtsAoKbGwFGZIQ5Qa-xXYpO8CmPVc5-KcaPioQ6_oNIm287uQholxJNE2wBMBbRZdikYHYd-2Smyu0YkJJ6h6PDz6q0ibM=s300",
+      "createTime": "2026-09-09T17:37:04Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPKZ-lOu-fYQd268Iy7-c0jFt3_b2XeJnaiv5HH",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwueS3bso4cXSzzaxmcksqrf_Sqtb33LJij7CamG4cCF1yWvV9sjQYT4wrmbqveu-8eczIlCr_wSjoaaY3lGmxBdWsKh5VxwWZNZWWtgbRzYRv7v5EB_4HA-oGBq2L5XnkOC374BoTdQO6=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcwueS3bso4cXSzzaxmcksqrf_Sqtb33LJij7CamG4cCF1yWvV9sjQYT4wrmbqveu-8eczIlCr_wSjoaaY3lGmxBdWsKh5VxwWZNZWWtgbRzYRv7v5EB_4HA-oGBq2L5XnkOC374BoTdQO6=s300",
+      "createTime": "2026-09-09T17:36:43Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipORS3CXwmwfZDFGP57dmX7sl1LJYM8Z3nOZAo9E",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvN6A-3O2mFi7S5jCnaCaAXOkz2qB3AVnl4ffjJKs-m5FdXzr62_NmkqhHaZGGilxR9fPbeL7Bk7NfHHmfjVYdW5mWxQ7TUbBlYMGGPIFtBlyaJy1dUySFcG24v6abs_xBmPdCmn9UAxw=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcvN6A-3O2mFi7S5jCnaCaAXOkz2qB3AVnl4ffjJKs-m5FdXzr62_NmkqhHaZGGilxR9fPbeL7Bk7NfHHmfjVYdW5mWxQ7TUbBlYMGGPIFtBlyaJy1dUySFcG24v6abs_xBmPdCmn9UAxw=s300",
+      "createTime": "2026-09-03T15:52:20Z",
+      "dimensions": {
+        "widthPixels": 3024,
+        "heightPixels": 4032
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipP4JQce-_mhum6n-zw2SK8EnUcLTmUJDGr--kqO",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcLJZXqw6FV7QyiFqI7eqWrj1DBopo0wNvFqOolMETpU5lh9qxxBQ1_1mIJ-3lVTPulictJC7YPBfVzGHftL4_WIh92BVmwK_8QyoLBfo6SSIo7Mu9yXOE1taS5BQ92jmLOw6ovU2J_jt2Q=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcLJZXqw6FV7QyiFqI7eqWrj1DBopo0wNvFqOolMETpU5lh9qxxBQ1_1mIJ-3lVTPulictJC7YPBfVzGHftL4_WIh92BVmwK_8QyoLBfo6SSIo7Mu9yXOE1taS5BQ92jmLOw6ovU2J_jt2Q=s300",
+      "createTime": "2026-09-02T16:14:29Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOh5ie3azW2YzsDfxLNh6MuRu6nssibK0Ycppb-",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqoK43CF7MUOz_OJzV4N8bXC6YzV7Huu3Ehj7Ef3kiaUPsQAZGegRYJIm7Ya3zkLQlLUmBeo0pdT9LVl8Vu2LXrjkZUljhkj0gKsaA50GlRNwyAWCBOM7ymdkowVu2VrTwiUIb0-Lg0H_Q=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeqoK43CF7MUOz_OJzV4N8bXC6YzV7Huu3Ehj7Ef3kiaUPsQAZGegRYJIm7Ya3zkLQlLUmBeo0pdT9LVl8Vu2LXrjkZUljhkj0gKsaA50GlRNwyAWCBOM7ymdkowVu2VrTwiUIb0-Lg0H_Q=s300",
+      "createTime": "2026-09-02T16:14:28Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipONJL3eCEo877Xf7GBGpxOKdirwXT8jZaJSTGu4",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdeCGtnb-8IWNeWXKpEJvaaJE6VOWEEIX5DiQS76JTPPsyk4DWW7jEtnLjFU4smkQIPio1O5RVn0AWtmtTDooPiej1mlkQHdUPz9bRQvYaQ4_PrPiDZPWZeSZUz-i-XRSbaWns4GOAzi0vu=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdeCGtnb-8IWNeWXKpEJvaaJE6VOWEEIX5DiQS76JTPPsyk4DWW7jEtnLjFU4smkQIPio1O5RVn0AWtmtTDooPiej1mlkQHdUPz9bRQvYaQ4_PrPiDZPWZeSZUz-i-XRSbaWns4GOAzi0vu=s300",
+      "createTime": "2026-09-02T16:14:26Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN7ybidLudQHgOVr0-j3upscASuTUGtlfX9YjBI",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVerC4bOxaPWROWeNI-l6olHBE-bAyriPnDo7_XQ5Ohi_MR9rPZSDp-BdoUrIVRXfBA5qa3Cu8p8-Tkuv2lZZVdUyQ8hNKTil6rnCEQP0gGp-IQdbyoxgn6C7z9THPF2KB5knjemgjtAZJ=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdVerC4bOxaPWROWeNI-l6olHBE-bAyriPnDo7_XQ5Ohi_MR9rPZSDp-BdoUrIVRXfBA5qa3Cu8p8-Tkuv2lZZVdUyQ8hNKTil6rnCEQP0gGp-IQdbyoxgn6C7z9THPF2KB5knjemgjtAZJ=s300",
+      "createTime": "2026-08-29T20:07:49Z",
+      "dimensions": {
+        "widthPixels": 3024,
+        "heightPixels": 4032
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPGlAVitlj02YRJ9O66-wfaQ5R9Edz3C3omHowt",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOLBLcn5byV1BXJQMryXH2jhXsvrv7v1HS332gVqPbhGLceKRRDV4f5JO_yn24PVW7JKDBYCE7-m8d8PPGW0ef_EwE4HxuWkMzyM_GIeCpMXkJxtOjt4FbuBhZ6jbNSZCxhg05ZOw6bscg=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcOLBLcn5byV1BXJQMryXH2jhXsvrv7v1HS332gVqPbhGLceKRRDV4f5JO_yn24PVW7JKDBYCE7-m8d8PPGW0ef_EwE4HxuWkMzyM_GIeCpMXkJxtOjt4FbuBhZ6jbNSZCxhg05ZOw6bscg=s300",
+      "createTime": "2026-08-29T20:07:48Z",
+      "dimensions": {
+        "widthPixels": 3024,
+        "heightPixels": 4032
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNI41GZQZQfnSMVWHXf_3_BUzdTiDZRH9C4kvDB",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEfU68rOlIgOck2vBnAd1pYSH87kOiuAhgS7ySD4kbj--bG1k8HIanoUeopEsxqQk8pc0-4QRJeklEE_6GcPSL-pphtiIe1upIC3bqV824bnpVrMsfzR13kmbOS1QWoH8pbZbzdo0bZaQq=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEfU68rOlIgOck2vBnAd1pYSH87kOiuAhgS7ySD4kbj--bG1k8HIanoUeopEsxqQk8pc0-4QRJeklEE_6GcPSL-pphtiIe1upIC3bqV824bnpVrMsfzR13kmbOS1QWoH8pbZbzdo0bZaQq=s300",
+      "createTime": "2026-08-29T20:07:45Z",
+      "dimensions": {
+        "widthPixels": 3024,
+        "heightPixels": 4032
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMk5RlzBl0jzeivIORegS1_I-UnuyPnxcO2qMXC",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLflnU1dfCyOw8ynAOmHnT1FIUkxQjOUOSDCikGwOIUO3o62F6d21dj9Fs2Qnex4agLh76IHI7YrZhBRlUP8A3munuWJQYxBUTv6JxpKBPo_bSMQjjcWTA1uo4ZWCRyimkuMu8IrAF0RtGoP=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLflnU1dfCyOw8ynAOmHnT1FIUkxQjOUOSDCikGwOIUO3o62F6d21dj9Fs2Qnex4agLh76IHI7YrZhBRlUP8A3munuWJQYxBUTv6JxpKBPo_bSMQjjcWTA1uo4ZWCRyimkuMu8IrAF0RtGoP=s300",
+      "createTime": "2026-08-26T14:10:33Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPmS2cZzKGZXqXZtnsl1sywd4uVJU72rFBnXUeI",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeS4YN_p7RLNYbCfWnLEOI3jHLSt_1jJASy2l4mnvwioVLhUY2DhtNBk33P4eke_Sk_nsGQvH5E9R2whUzkUZi2_p2LOY23scAPOXTAVHnQIo4k3mEDfec3VNAxBTHRucvyXy3AHB-8FRFh=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeS4YN_p7RLNYbCfWnLEOI3jHLSt_1jJASy2l4mnvwioVLhUY2DhtNBk33P4eke_Sk_nsGQvH5E9R2whUzkUZi2_p2LOY23scAPOXTAVHnQIo4k3mEDfec3VNAxBTHRucvyXy3AHB-8FRFh=s300",
+      "createTime": "2026-08-26T14:10:32Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN_ClZDgr69k6OKaULD6HUZH_xxnk0R4XOh9xy1",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4tBWAmnbvyJFqWSR7nLtHVh5uEShXkkCz-SzOskdQrRVwe3bDOlSJ2gY2IQ-q2AclBUIxmgjGN6Ti9-IokoKkSElpBOVJRgFu1fjPJkhNhDthMyeOiLb-3wOTxJdp92uRgPzTxZfzQ2I=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf4tBWAmnbvyJFqWSR7nLtHVh5uEShXkkCz-SzOskdQrRVwe3bDOlSJ2gY2IQ-q2AclBUIxmgjGN6Ti9-IokoKkSElpBOVJRgFu1fjPJkhNhDthMyeOiLb-3wOTxJdp92uRgPzTxZfzQ2I=s300",
+      "createTime": "2026-08-19T15:52:46Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      },
+      "description": "Garage refinishing "
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOm3JwK0mszxSAfknBXl3GGJLQnM-JJzkjg35LI",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcW9DKGn9yzN8V-7N5NAFsiYS_aafcYgltr-IVB8dPoI2KfiPCWZXh57JL9l-e6aXl8rIksK9_DsGvJwspNlSQftSU1SrrHnxXGJVoy8X80YfZIYA-_mCNiJxFBPorsQ33GWXjCTuxMKyg=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcW9DKGn9yzN8V-7N5NAFsiYS_aafcYgltr-IVB8dPoI2KfiPCWZXh57JL9l-e6aXl8rIksK9_DsGvJwspNlSQftSU1SrrHnxXGJVoy8X80YfZIYA-_mCNiJxFBPorsQ33GWXjCTuxMKyg=s300",
+      "createTime": "2026-08-05T21:41:57Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOe_lgGGYF_gIVJ71UJLCw2tTvqmwsh5voOUTU4",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLenHSbdUHh2XE5ZDBGffx9CHbgvW4oGgxrKnATG-urASoYJ5isyM6TOrhuYJ7CQeVIdREoP2AJ5zLdOmKbyB1KjyMD0X433vjOlbinopzcPRtj6-1fH1UGt2HLc068h97Vac7q9g2mwxVE=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLenHSbdUHh2XE5ZDBGffx9CHbgvW4oGgxrKnATG-urASoYJ5isyM6TOrhuYJ7CQeVIdREoP2AJ5zLdOmKbyB1KjyMD0X433vjOlbinopzcPRtj6-1fH1UGt2HLc068h97Vac7q9g2mwxVE=s300",
+      "createTime": "2026-08-05T21:41:56Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOnte7WUX1AkPQB7I9Jz9FzJQZwzs_acOY5p_yL",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMKUTTZjZtDssEwhjcQoK-_OpHDzh3FMfhe0pnoAP84QtQ70WBv1Yaks99XB79wsuIK9qlmbPLzVCl5Y-0vved8x5codD1KlRbC3_TpvNi_IGKs1hVYqIjQ1-ScAc6X0HmDE2nnvucFCDj=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfMKUTTZjZtDssEwhjcQoK-_OpHDzh3FMfhe0pnoAP84QtQ70WBv1Yaks99XB79wsuIK9qlmbPLzVCl5Y-0vved8x5codD1KlRbC3_TpvNi_IGKs1hVYqIjQ1-ScAc6X0HmDE2nnvucFCDj=s300",
+      "createTime": "2026-07-29T21:22:33Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN9a-QuTZB8SLXGHSrmmADSzuRYQmoGfH_5ddlm",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5lBDV3ifps0UYESeg4rSw1opviDemWm48ugHmU9OWgctKyL2SJPM_Yj4rUgNQplo84mGqpyvpzT8YlVdFFISkvQCzo-wUrQz0qCtd5ehQ6Ysp6G31X4TgQ6uSRcPxN4M440lgaUF_ckDd=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLd5lBDV3ifps0UYESeg4rSw1opviDemWm48ugHmU9OWgctKyL2SJPM_Yj4rUgNQplo84mGqpyvpzT8YlVdFFISkvQCzo-wUrQz0qCtd5ehQ6Ysp6G31X4TgQ6uSRcPxN4M440lgaUF_ckDd=s300",
+      "createTime": "2026-07-20T15:08:31Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      },
+      "description": "Popcorn ceiling removal "
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipO1l0TvOFQSgWPtpF7bVJoaXDN0UIzZI-QHl8WN",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf96gahuSNd5mEujvjei2RkAY9VmpkQ2p9ztaYNFNIhcvHhloPaaG6Ik6YJADuWEMbxSjOkO82e7HLz_0iXUwgj4o2zmanPCaZ0iiAHTjYS6zN5kR4sbfhgswTQcKhki6_l_AJseFuHY8ac=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf96gahuSNd5mEujvjei2RkAY9VmpkQ2p9ztaYNFNIhcvHhloPaaG6Ik6YJADuWEMbxSjOkO82e7HLz_0iXUwgj4o2zmanPCaZ0iiAHTjYS6zN5kR4sbfhgswTQcKhki6_l_AJseFuHY8ac=s300",
+      "createTime": "2026-07-20T15:08:30Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      },
+      "description": "Popcorn ceiling removal"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipP-UcEJXvR9VnHMdTBGkmsmwxMOOL-s8Xb_UVp-",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbj7k1VOtnpJJJSDGM2Y1J7WpjlUgnK-UMuOC_NPZECTpLKjcfwspazU_6e2UynKoMdbRCns_Tsfjyx89w9eJQsbSQHAQ1h4J-yrVkcAKE59Sdb7CSJoMbimo4i6HFNETjX5WMQHrr7MQ=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfbj7k1VOtnpJJJSDGM2Y1J7WpjlUgnK-UMuOC_NPZECTpLKjcfwspazU_6e2UynKoMdbRCns_Tsfjyx89w9eJQsbSQHAQ1h4J-yrVkcAKE59Sdb7CSJoMbimo4i6HFNETjX5WMQHrr7MQ=s300",
+      "createTime": "2026-07-20T15:08:28Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMcLQZsAhJMu-MiR6JxipDLkLbcdXubKcMcae6D",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfTpIDXmjDisFesM8s03XCI42Auap5u196lbqniPJqMl09XBvqkjVKh5ncqt5kcVa-NujIv-utHD0UviEExloYKLGpziUKeUhgpNwDgUROn42rKIhDurZjzKx3Ibb0v07RnWtGtdwqVl-2c=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfTpIDXmjDisFesM8s03XCI42Auap5u196lbqniPJqMl09XBvqkjVKh5ncqt5kcVa-NujIv-utHD0UviEExloYKLGpziUKeUhgpNwDgUROn42rKIhDurZjzKx3Ibb0v07RnWtGtdwqVl-2c=s300",
+      "createTime": "2026-07-15T13:11:17Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      },
+      "description": "Popcorn ceiling removal"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN4e3JowGAQUwFFzrpNrf8sgofzCmopJCBnXmLG",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaV2gaSlsCjyFeytMs5I9VAK70o9EvU_DmeC8W6lgi14_NOqgGjMENPLOap_kWtR3PMVbHuLvKAo5XVOpOIt94C2mxZicLzKLVB-jsmy8awHqeZhgeBgsPT7XEjIH_o3N1zyKtLjDn7a3j=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeaV2gaSlsCjyFeytMs5I9VAK70o9EvU_DmeC8W6lgi14_NOqgGjMENPLOap_kWtR3PMVbHuLvKAo5XVOpOIt94C2mxZicLzKLVB-jsmy8awHqeZhgeBgsPT7XEjIH_o3N1zyKtLjDn7a3j=s300",
+      "createTime": "2026-07-15T13:11:17Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      },
+      "description": "Popcorn ceiling removal Mississauga "
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNmPOUkBcOuMQ5qaVnu5cJ-LTx4KRbsZMeGWap0",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhXBRZltgDusWf_BHSZalfOGTP04uMiMXPhIXadF2nECpwCyYEqixPSH3wMO4tXJXhrqYHqe0UydHaD5XyexzrujJ4KO68DMSkEtyEYE9bDe774ASHnPsgriHZTvV1wdw8Hz6_QxHIoyw=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdhXBRZltgDusWf_BHSZalfOGTP04uMiMXPhIXadF2nECpwCyYEqixPSH3wMO4tXJXhrqYHqe0UydHaD5XyexzrujJ4KO68DMSkEtyEYE9bDe774ASHnPsgriHZTvV1wdw8Hz6_QxHIoyw=s300",
+      "createTime": "2026-07-09T18:18:31Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipO0fvnMEOriXiNXCi4-PKU1Z56pLAWakTwRH5SW",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtMESG7qzof3XhvcFkEN2aTBvPQ4KtI9Us_QfrObTN5CkETWO9MO1buXdd3NZBR8R4Uhtk5bmBMNZ1i_6A5bFXKGQNg4AWnPFOVqiNU-UjUHW_5LHRjf9azx-7cqx66MhlY0HcQxsMJhCf=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdtMESG7qzof3XhvcFkEN2aTBvPQ4KtI9Us_QfrObTN5CkETWO9MO1buXdd3NZBR8R4Uhtk5bmBMNZ1i_6A5bFXKGQNg4AWnPFOVqiNU-UjUHW_5LHRjf9azx-7cqx66MhlY0HcQxsMJhCf=s300",
+      "createTime": "2026-07-09T18:18:31Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPcIqoxOkg5_crklQHVCUNtloRddxgV8o3_Yjid",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972759895-qv7ffs7257.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjDV8AXEpnHFBWHwzTODDrFDkFdN1biFCJetKg5B_6KQ6DIuql5JUG4zmRZG__lgGsMpg0wjroSwgpT_ZSsuwhB9Fx0hpMWaYkoiF3Z7vEgk2_UWtOpQZgqNS08rSxoEO3gzx2CdZXFDLQ=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdjDV8AXEpnHFBWHwzTODDrFDkFdN1biFCJetKg5B_6KQ6DIuql5JUG4zmRZG__lgGsMpg0wjroSwgpT_ZSsuwhB9Fx0hpMWaYkoiF3Z7vEgk2_UWtOpQZgqNS08rSxoEO3gzx2CdZXFDLQ=s300",
+      "createTime": "2026-07-08T04:00:30Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Clarkson \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMFJ81xNn2KdDVEU-9B1QpifKwbyL--UYP3UKse",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972759607-l8i9p8f9twj.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhvwWEz9CWph3i8PgaPuOkeCBt6CBbu2E8b5tLVo7ZNMRWNgRuCEbL0-Mx6BAM7uNJkzkcIqfc4oAYD4VpS2PPuZ-tnuoFiCszr_8Fv1OUCSQKLBrcI6YrIxV4s20PtyGtdXD-oqG0k5g=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfhvwWEz9CWph3i8PgaPuOkeCBt6CBbu2E8b5tLVo7ZNMRWNgRuCEbL0-Mx6BAM7uNJkzkcIqfc4oAYD4VpS2PPuZ-tnuoFiCszr_8Fv1OUCSQKLBrcI6YrIxV4s20PtyGtdXD-oqG0k5g=s300",
+      "createTime": "2026-07-07T04:00:55Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Vista Heights \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipP-R4qZ-szqWVwYcCsZrBxdXEN8jPfM0_G_8vuz",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972759300-jf9bj7clwhs.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfq5CnEXMxjyanzDH_6OVvNPTrYBIVrdbc2JKoXnu3PSxHdOcytxKr7TOC3aJvR2Adij_w-hwd_YJIKR6R_QmAsSL2tuH-eqc80L9oJAVb8sun2HSUrMte13n6-lzDiFApyMVz496MQtxtl=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfq5CnEXMxjyanzDH_6OVvNPTrYBIVrdbc2JKoXnu3PSxHdOcytxKr7TOC3aJvR2Adij_w-hwd_YJIKR6R_QmAsSL2tuH-eqc80L9oJAVb8sun2HSUrMte13n6-lzDiFApyMVz496MQtxtl=s300",
+      "createTime": "2026-07-06T04:00:59Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Rattray Park Estates \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNJi0B5H2DLnkCiMo2GMX7GBQg5pbfhKe-6q8BE",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972759093-xvad5m228jq.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcj4BCI0QbAG748ElIx5pRnlF85CbGHUXhWOa_bouAyd8IOI32l_g1IRvn35Vwx1W7gC_NnURcuMR1Kg8QG4kTmbwEL-wTm7QJC85juDhM7u-FbERmm4XYTWa2VyTyT1wJMZzqXkIgPnyf2=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcj4BCI0QbAG748ElIx5pRnlF85CbGHUXhWOa_bouAyd8IOI32l_g1IRvn35Vwx1W7gC_NnURcuMR1Kg8QG4kTmbwEL-wTm7QJC85juDhM7u-FbERmm4XYTWa2VyTyT1wJMZzqXkIgPnyf2=s300",
+      "createTime": "2026-07-05T04:00:36Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Rathwood \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOIRV3MXnu4b9lArVc_HFM9aeao8G3jzQtAuoZe",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972758852-fpqwiilt25w.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLevs7ec9v-8s1na6ycAWVqnt0i-_O-Fuz0sTeyqOiNi_Rw-ALXLSS0QDCMr_jMZ5svYSl0rRIz011P8Qva2vwe0rS-tgMNvc5UTFJvA3VMLgfk4WsqMFh5FjZ2QqDstlO19dRW_cPj6T8c=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLevs7ec9v-8s1na6ycAWVqnt0i-_O-Fuz0sTeyqOiNi_Rw-ALXLSS0QDCMr_jMZ5svYSl0rRIz011P8Qva2vwe0rS-tgMNvc5UTFJvA3VMLgfk4WsqMFh5FjZ2QqDstlO19dRW_cPj6T8c=s300",
+      "createTime": "2026-07-04T04:00:11Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Britannia East Business Park \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMAEgESznQh0bdxBh_fMrxkta-sb4oN6wkjeBuc",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972758634-xhf73ab4qe.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfN_nMFtkfnwxCfspv3A-f9yUE7OKgAEuwjBXsACRJzR6mIRL0mql9asn7z-9weaxsCnHGeXEEAnqPFKMpCn3ovtV7_pjA5BUTcG19vizCL7Fxfv2gB5d59IwlbGcXlti-99fHmDDfSu680=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfN_nMFtkfnwxCfspv3A-f9yUE7OKgAEuwjBXsACRJzR6mIRL0mql9asn7z-9weaxsCnHGeXEEAnqPFKMpCn3ovtV7_pjA5BUTcG19vizCL7Fxfv2gB5d59IwlbGcXlti-99fHmDDfSu680=s300",
+      "createTime": "2026-07-03T04:00:10Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Park Royal \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipP6L8c5ISjeZWUI1HzVnVcVYU32sv5c4ANQrqW6",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972758406-pw8tavjkpp.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeRhvwMRW3tKqdeAVfZDeMc-9Axj64pNTIEFLmCmvAtkMMxudWDcaIW8EBE77XdC1jeJAHy4pD1gznfzcyM5QwKemzF83YJrY3jCIFiwfi6rQf2hp37upIQhjZAWryKY7BDhP916JIA9aX9=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeRhvwMRW3tKqdeAVfZDeMc-9Axj64pNTIEFLmCmvAtkMMxudWDcaIW8EBE77XdC1jeJAHy4pD1gznfzcyM5QwKemzF83YJrY3jCIFiwfi6rQf2hp37upIQhjZAWryKY7BDhP916JIA9aX9=s300",
+      "createTime": "2026-07-02T04:00:11Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Lorne Park Estates \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMzhO9BYYrVE_oH9rGTR6jkCbNKP9y8V1Ytdj6_",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972758144-0nvhkzyu565.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEkIdL4frJ1wLPTXrNshPjiV1-UjuIGM2MRQG4scy0CLDS6dV_BanumRdOxRhJQzxnmRnUVtxP8VV3zc-_2arxOGJuUxz2Ad0-BFX8TMMhX3IbvzWsMky3sFPujUtoLHra8ZKyRyxY_c3b=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfEkIdL4frJ1wLPTXrNshPjiV1-UjuIGM2MRQG4scy0CLDS6dV_BanumRdOxRhJQzxnmRnUVtxP8VV3zc-_2arxOGJuUxz2Ad0-BFX8TMMhX3IbvzWsMky3sFPujUtoLHra8ZKyRyxY_c3b=s300",
+      "createTime": "2026-07-01T04:00:13Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Mississauga \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMREHSrbyOtYoe-Nbj2tyo2R7qKNrgZHE-FUEvO",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972757911-99vbxi9ssm6.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-DeukaBMIaNSp4PmVQUdD_uEyQtxh82V4jSqMw1rqf7OnBaJhaW3Wt12vGpymEethEk41ofPI1MTuB4zYdoMgr2n5_jP-6ctIGiWr9REzAiq8AcZ07UqgFIiheE7bAcHBK-4muuXTj-Ol=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLe-DeukaBMIaNSp4PmVQUdD_uEyQtxh82V4jSqMw1rqf7OnBaJhaW3Wt12vGpymEethEk41ofPI1MTuB4zYdoMgr2n5_jP-6ctIGiWr9REzAiq8AcZ07UqgFIiheE7bAcHBK-4muuXTj-Ol=s300",
+      "createTime": "2026-06-30T04:00:10Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Churchill Meadows \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNwzLhCOpnoKOlBcMSxXgc3lttDRBMQ-y0xh8o2",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972757527-tbs2fuqvk7f.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0TllpFpGIEyMuOLvXWU5QwE89lH2Bes206MJm2NKN8Gdw3BBNatpuDXE2EEIQVZ9jC-Rt1UM-vOMFmX5LCTF3EoywSoHw2HAJdADeLQCc47ckCkfFxQgCJvH7bryKcz8bXYq1kz6jV_Kc=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc0TllpFpGIEyMuOLvXWU5QwE89lH2Bes206MJm2NKN8Gdw3BBNatpuDXE2EEIQVZ9jC-Rt1UM-vOMFmX5LCTF3EoywSoHw2HAJdADeLQCc47ckCkfFxQgCJvH7bryKcz8bXYq1kz6jV_Kc=s300",
+      "createTime": "2026-06-29T04:00:10Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Sheridan Homelands \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNoZt_CcYrwP33DL4zTrB2dh4I2JYmTPebLwn1f",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972757310-2hs8td16dhv.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJN8lgORBpo98froGWmAKZ2NAz8MGaH_5ocHxNDfC9V_FAEYfIPTz_p7rkimx83EJybEB1DGjsCaEODWiUKNRzidnBQo1LKxg1fulgMg8avBVpfP6jQbLZe2_hNDyIbw5-0wo03YKuLV6w=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeJN8lgORBpo98froGWmAKZ2NAz8MGaH_5ocHxNDfC9V_FAEYfIPTz_p7rkimx83EJybEB1DGjsCaEODWiUKNRzidnBQo1LKxg1fulgMg8avBVpfP6jQbLZe2_hNDyIbw5-0wo03YKuLV6w=s300",
+      "createTime": "2026-06-28T04:00:11Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Sheridan Homelands \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMj2lh3RbxV9AMPZ24-2-px2RHqrENEU3_ok5zP",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972757118-mxqi4ystm7k.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfU7tzdmAPxXDbyd0iFb2J1VING8YEHwxQdyCsH-rCOuPk6yssDeJsNV1pcB-8wdhEVhbQojjuKQPRUSzpEHcfV04FnKTO2smpjxMs7eRwDjEuItORwfi-X2Vhzoi9LpWcDuJPSy14f_jDm=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfU7tzdmAPxXDbyd0iFb2J1VING8YEHwxQdyCsH-rCOuPk6yssDeJsNV1pcB-8wdhEVhbQojjuKQPRUSzpEHcfV04FnKTO2smpjxMs7eRwDjEuItORwfi-X2Vhzoi9LpWcDuJPSy14f_jDm=s300",
+      "createTime": "2026-06-27T04:00:32Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Rattray Park Estates \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNZBkZ2RrbJlDy9-IZg3BaIh7uesOICfFjqSlPc",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972756867-xou0in23fxc.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnoVccZ7kJlxYKE8vh5FNwor5aEQ0YQiui9_k09fX1FVaLQRsLxQaUlgL0SopmYT1vkeym-HW_FxZDQHejRNkzm5ORnbxjBmQXVh5PITjKqnN1XNM6xILmzZbD8v0N_-j_h65lFeq_O1M=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdnoVccZ7kJlxYKE8vh5FNwor5aEQ0YQiui9_k09fX1FVaLQRsLxQaUlgL0SopmYT1vkeym-HW_FxZDQHejRNkzm5ORnbxjBmQXVh5PITjKqnN1XNM6xILmzZbD8v0N_-j_h65lFeq_O1M=s300",
+      "createTime": "2026-06-26T04:00:31Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Hanlan \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNaHTeZw99lEpllVoL94mTNP5v4eChZTINyy_34",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972756602-zy7uy0g7mph.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfpUXrHTDLAQankI6H0go2TZRnJ6rSn_tvyywg1EP52gIIChf7rbmrbsHXzQ0VQSAAV-AXpCUULZLeojHcYUrIq9yIAUVucRFJOY8t8x8OpUnHi3iyenAAQQj6lz0Vu7WOPPgEt_X3Vxvyz=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfpUXrHTDLAQankI6H0go2TZRnJ6rSn_tvyywg1EP52gIIChf7rbmrbsHXzQ0VQSAAV-AXpCUULZLeojHcYUrIq9yIAUVucRFJOY8t8x8OpUnHi3iyenAAQQj6lz0Vu7WOPPgEt_X3Vxvyz=s300",
+      "createTime": "2026-06-25T04:00:22Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Streetsville Junction \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMbPFXPLyUrbOzaOjS7b0cj9ropa424-ABzIkIJ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972756363-n75qwqefz9s.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0sTGUPKm1HM_K_5fRcJKhmLFNT98JX312lDVBaVabUwoN_M_r8Px4AlbWAjBMtURSw32HtZFkA8egf6_DBc8A6eImOj0mbFVY1ChSL1Z5nCN4zv5x9ZvfUxpI2VRR7s4OhPwrt3Lx39if=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf0sTGUPKm1HM_K_5fRcJKhmLFNT98JX312lDVBaVabUwoN_M_r8Px4AlbWAjBMtURSw32HtZFkA8egf6_DBc8A6eImOj0mbFVY1ChSL1Z5nCN4zv5x9ZvfUxpI2VRR7s4OhPwrt3Lx39if=s300",
+      "createTime": "2026-06-24T04:00:22Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Britannia East Business Park \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMa19EbGHykPELZgLJpU8vzrzVMBnxTNpq3GHpn",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972756124-da3rr6xwh1g.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqCq4LCUF8h4Eyv6mN8mhCXu8vjNaK7U456AjwTW_vrCVPg0VceaUI-STdEcx-A50XhJ6fqxB1tFd8fEUpPLdYFXZd1Y6BNfqDb-gUkBeWGu4OLoW_c8MhwgdoZ4kvw1VF7SSkXrOgndsF=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcqCq4LCUF8h4Eyv6mN8mhCXu8vjNaK7U456AjwTW_vrCVPg0VceaUI-STdEcx-A50XhJ6fqxB1tFd8fEUpPLdYFXZd1Y6BNfqDb-gUkBeWGu4OLoW_c8MhwgdoZ4kvw1VF7SSkXrOgndsF=s300",
+      "createTime": "2026-06-23T04:00:21Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Clarkson \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPmv_Qw7Ackd_i6Ly0xRNgfcqzR9xM8t6mya6vl",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972755906-tmza0i69dza.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLffYrc2OvfptIgCH4KpEE5IthlyQdvq-SEMwJ4_eT7f8zri0oBrxKx1idIobrUuXNRfL-0eRseSLV3ZdqtR1vYhQ3jgIco40Of7GY9xEzSeoyVHpL4NBcqEmltlWw_FUV2TqETt-XpQJlc=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLffYrc2OvfptIgCH4KpEE5IthlyQdvq-SEMwJ4_eT7f8zri0oBrxKx1idIobrUuXNRfL-0eRseSLV3ZdqtR1vYhQ3jgIco40Of7GY9xEzSeoyVHpL4NBcqEmltlWw_FUV2TqETt-XpQJlc=s300",
+      "createTime": "2026-06-22T04:00:21Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Mount Charles \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOqxH_2XGliu2G4__leZ6ExB39AjrNNtIHDRxYz",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972755678-xnqgz0dzlfo.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfXZ7_NAsNHh-gG7NuNPXHvecCoKgOCOvfyTZfwFAHZkhX2NY_SeCTKLlbzYfpa_aZCMw76xS1U9xMrYoEgZieHsz6MCwwn3At5_ALo8I1SQoOP6WSfH29qUjl-zcKcRXw7u7R4wmsgL0EJ=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfXZ7_NAsNHh-gG7NuNPXHvecCoKgOCOvfyTZfwFAHZkhX2NY_SeCTKLlbzYfpa_aZCMw76xS1U9xMrYoEgZieHsz6MCwwn3At5_ALo8I1SQoOP6WSfH29qUjl-zcKcRXw7u7R4wmsgL0EJ=s300",
+      "createTime": "2026-06-21T04:00:21Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Meadow Wood \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPPA2GcuSbEPkmB5wUgBTx492wUK4e65Luu5iyD",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972755467-70ezg2yojc5.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdoNRosfs7WbQhw9E-nQFk5U8BDo5KdXNCaeLN0_kkofd9LzyrxcvidUXxAlil9lEpGT6DNPwYHiqe7Aw-koL1KZKydHvpRN5RdUWhKDm3TDInos9ynEaId-QVPnDxZwuzKSXYT-iQ4MSI=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcdoNRosfs7WbQhw9E-nQFk5U8BDo5KdXNCaeLN0_kkofd9LzyrxcvidUXxAlil9lEpGT6DNPwYHiqe7Aw-koL1KZKydHvpRN5RdUWhKDm3TDInos9ynEaId-QVPnDxZwuzKSXYT-iQ4MSI=s300",
+      "createTime": "2026-06-20T04:00:27Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Riverview \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNcYScJp2w0qhk6xWWe6nMetDI7_Lf462lmTgBp",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972755126-m66xwum3k8d.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvW8O4Skfas-dAFdKqbk-E039o1cU2kRGomc80zqlR7jEmOVoIaOvlFMHYfBAOwiRtMrSARjjMAYYlG3kLcfgG-0mBsSW2KmGrzer_bnxn5vEM9I3NLpljco92WLDmDnJGG4CmMb1Vkyk=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvW8O4Skfas-dAFdKqbk-E039o1cU2kRGomc80zqlR7jEmOVoIaOvlFMHYfBAOwiRtMrSARjjMAYYlG3kLcfgG-0mBsSW2KmGrzer_bnxn5vEM9I3NLpljco92WLDmDnJGG4CmMb1Vkyk=s300",
+      "createTime": "2026-06-19T04:00:27Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Riverview \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOitvuH4Zf5XRTaTJ9jKoBOwTcCVtCobYgz5Hj8",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLehBUQNJNHiYeQFNa1vyBouKQVAcpyuh96wmGl8MlBU7ReOvxf-Q5HFLA1xVt_eAm_ESUhuFFqBOsbhf8IBDvotW_CLr_d0CaI6uV6KrcBjbcrlxuW_71TWWDUYO20GAyZDtfNQf_nHsnHp=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLehBUQNJNHiYeQFNa1vyBouKQVAcpyuh96wmGl8MlBU7ReOvxf-Q5HFLA1xVt_eAm_ESUhuFFqBOsbhf8IBDvotW_CLr_d0CaI6uV6KrcBjbcrlxuW_71TWWDUYO20GAyZDtfNQf_nHsnHp=s300",
+      "createTime": "2026-06-18T16:35:58Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      },
+      "description": "Popcorn ceiling removal Ancaster "
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOBOUboIIiYNDOjDbngclhRq0opy2TfqRQapkKT",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDObkpY2DE76zE3DFJNfAmS6JaBRlOiKGCzwAyDPmdfMD-XqVxF2_ah4m5OMKpBoDd9LGSVr2HygIguj6Uf4O973SEoSqKBq3rEiTDEH0KmCYPsPS3PZ2yCIz3jfwMHMvOGg5CgUe0OAXV=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdDObkpY2DE76zE3DFJNfAmS6JaBRlOiKGCzwAyDPmdfMD-XqVxF2_ah4m5OMKpBoDd9LGSVr2HygIguj6Uf4O973SEoSqKBq3rEiTDEH0KmCYPsPS3PZ2yCIz3jfwMHMvOGg5CgUe0OAXV=s300",
+      "createTime": "2026-06-18T12:20:37Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      },
+      "description": "Popcorn ceiling removal Ancaster "
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOwo97ijvDujBM7jvtxqPvdEFuLfnr8wYKFI_li",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972754728-rio3m6x8ykc.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfeCjGhXqp5wsTNNDoY6k_fjzqKiKoxABe1McNYfc2L483q_ft7F6DUiT8dFmUs5m6a4Q6OHN85rhRfH5G1-tiLzG18OK6NkeYa59oEIMKkwLillzHq4Tg5djywJz0fGwD9InFIWGri3is_=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfeCjGhXqp5wsTNNDoY6k_fjzqKiKoxABe1McNYfc2L483q_ft7F6DUiT8dFmUs5m6a4Q6OHN85rhRfH5G1-tiLzG18OK6NkeYa59oEIMKkwLillzHq4Tg5djywJz0fGwD9InFIWGri3is_=s300",
+      "createTime": "2026-06-17T04:00:56Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Mississauga \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMmxvTTD27Xw6-RCBQbM4jKqN4jVPtBjYaODrMB",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_Zh1eqqEtgj03ofHQXos3v96PjpdSLPCnP_TTHM_wBukOx1UDnsw2qAqD_byNnYmTRPd0ch04TQh8TgQn7f6Ic7yDxlFN6ssJxh-WeBU2WhszF4XZ-fwR5uHYEbpHoysuD30uOP2N559i=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLf_Zh1eqqEtgj03ofHQXos3v96PjpdSLPCnP_TTHM_wBukOx1UDnsw2qAqD_byNnYmTRPd0ch04TQh8TgQn7f6Ic7yDxlFN6ssJxh-WeBU2WhszF4XZ-fwR5uHYEbpHoysuD30uOP2N559i=s300",
+      "createTime": "2026-06-16T13:49:08Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMBp4VygIiC3X_bFe_PGSBHw55uRUHdllebMk5Z",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZZu7Nlkn0JDsAxmyoiDEnJ6TGND8aUf3TQxGmJziwmN1z6c23V1ZTmBMkTmeL3qSz6fU73zQy-D6dfWNlnCj4ODY2Rimc_nSY-KmE9z-rwVLe6zH1T93n1jEiRra59ssE-Kk0hcSpFKEX=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcZZu7Nlkn0JDsAxmyoiDEnJ6TGND8aUf3TQxGmJziwmN1z6c23V1ZTmBMkTmeL3qSz6fU73zQy-D6dfWNlnCj4ODY2Rimc_nSY-KmE9z-rwVLe6zH1T93n1jEiRra59ssE-Kk0hcSpFKEX=s300",
+      "createTime": "2026-06-16T13:49:07Z",
+      "dimensions": {
+        "widthPixels": 1080,
+        "heightPixels": 1440
+      }
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOxFBFZIW6TNGXTZRERXDRsJOAMVVRAI78jYd1H",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972754507-zcpq2p8wfrm.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRiYSPBpdXdckTyueVbNdu-nq7CpXUrJAMk5LLylv8bCBiCcIe_DIOHC30hwlCjY-PFrtumH3hFE9qIZMgtYuRpjwoO42XCAcjVvL5IT_6KIhSkA9zpKw8-ZV78BPUldKFoTcqmWIai2ph=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfRiYSPBpdXdckTyueVbNdu-nq7CpXUrJAMk5LLylv8bCBiCcIe_DIOHC30hwlCjY-PFrtumH3hFE9qIZMgtYuRpjwoO42XCAcjVvL5IT_6KIhSkA9zpKw8-ZV78BPUldKFoTcqmWIai2ph=s300",
+      "createTime": "2026-06-16T04:00:14Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Barbertown \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPlKgZhjMv__K9p5sU8Zd9zRiBzQKA_Wokkgo_1",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972754304-kir1kt32spd.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdckFShGLSCOi_LtFWZqiJ0vMopx6EU8fzmOoy9hYRirqKzFNczYUcYLPM7LpbQY8wie8VaF_HGmfRojh3KGlWr2stv6OPB5_Z1MUF1LZKa5NchZvzsBOMNsan3BtjJekrNb8IBoKqK9LQ=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdckFShGLSCOi_LtFWZqiJ0vMopx6EU8fzmOoy9hYRirqKzFNczYUcYLPM7LpbQY8wie8VaF_HGmfRojh3KGlWr2stv6OPB5_Z1MUF1LZKa5NchZvzsBOMNsan3BtjJekrNb8IBoKqK9LQ=s300",
+      "createTime": "2026-06-15T04:00:07Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Neighbourhood Circle \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOorNSqd0Na7hcKocOw2l1tZhSNx6UP5VoX4xNQ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972754087-5w848lar18l.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPmURTqAThWXqYN6nBp89hK3k4VQHQkRyRcRzg753AQha5oz9A5W1K6b9jjA6faRyDcHbEx8tA162D68sacCuy_2U9k6opfr42iy01eCubIJ13SOkvMPOrssY_SI8Lr5lPacy-PpWhw9UO=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcPmURTqAThWXqYN6nBp89hK3k4VQHQkRyRcRzg753AQha5oz9A5W1K6b9jjA6faRyDcHbEx8tA162D68sacCuy_2U9k6opfr42iy01eCubIJ13SOkvMPOrssY_SI8Lr5lPacy-PpWhw9UO=s300",
+      "createTime": "2026-06-14T04:00:08Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Meadowvale Village \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOAxC1kbem61x2Xeo__l-g_MUjNM4UasJ6PHgY7",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972753854-8c8wamrnp6y.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeX-ujy_GwrWrS55HF3TdxtsNhU-5LN9toaV-Rd4fJyU-D5f8CsaAZOmpB8crOATDk90C2KTnaYUMUCCYIZyijJnYQ4n9ic3D6_B3VGPv_u4CG8kelmHsaroYgAkY_H0hCT-WDi_vVD3xhI=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeX-ujy_GwrWrS55HF3TdxtsNhU-5LN9toaV-Rd4fJyU-D5f8CsaAZOmpB8crOATDk90C2KTnaYUMUCCYIZyijJnYQ4n9ic3D6_B3VGPv_u4CG8kelmHsaroYgAkY_H0hCT-WDi_vVD3xhI=s300",
+      "createTime": "2026-06-13T04:01:00Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Meadowvale Station \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMnqezsxtY5ziD_hR-NMEyFUKVv4O1V98qd-Bd2",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972753637-5ek63tq0qaa.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWalZYodRdjDYjvwGZCvDCCRTGeZ7eW8p728h5XC8YvdVrWFQzeYjMef97nwXr_Sr1i-SDQYSyBrG70AJK1FcMEn2YsSvYU_TEJy9Yq9Fye1lQ2zudbwtK4yWwfx68x4TR-Fb-im9dmeLq=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfWalZYodRdjDYjvwGZCvDCCRTGeZ7eW8p728h5XC8YvdVrWFQzeYjMef97nwXr_Sr1i-SDQYSyBrG70AJK1FcMEn2YsSvYU_TEJy9Yq9Fye1lQ2zudbwtK4yWwfx68x4TR-Fb-im9dmeLq=s300",
+      "createTime": "2026-06-12T04:00:18Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Rathwood \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipONld3IXjCDBO5GQrl7uqSJXs4BowpiOBvPGSPk",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972753402-4frbgeccblw.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_NEJQ4tt1NCq4RG-G-rtkwkmPdGCnhiNZvlXO6LMrYLqji6pxTweR7aXByhLYeJHDDtf9lli7y4uVHsfSJo8O7qVEuvP8auB0dFLEJjnYPTvla4_GBmRdMiuFoLAsyQo4PCo57JwTJJLh=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLc_NEJQ4tt1NCq4RG-G-rtkwkmPdGCnhiNZvlXO6LMrYLqji6pxTweR7aXByhLYeJHDDtf9lli7y4uVHsfSJo8O7qVEuvP8auB0dFLEJjnYPTvla4_GBmRdMiuFoLAsyQo4PCo57JwTJJLh=s300",
+      "createTime": "2026-06-11T04:00:17Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Churchill Meadows \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOgBwt6Lox5JXmCkYTgc9AdR2aD6ieEgzH720MQ",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972753113-nq92rp1unco.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWgrIzcLqfxQZ7z690govNS0swV0IzbKdB7ewZCNVugkrdoFKPlMoUg9rD7DFXvoABD00MGmtR27ek_ABN9CUhFrmHCCEo3oNXI-T-yxSQeb6-xFt0FvR0Nk62Qj5v4_5PJM2V4zDF7Lh0=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWgrIzcLqfxQZ7z690govNS0swV0IzbKdB7ewZCNVugkrdoFKPlMoUg9rD7DFXvoABD00MGmtR27ek_ABN9CUhFrmHCCEo3oNXI-T-yxSQeb6-xFt0FvR0Nk62Qj5v4_5PJM2V4zDF7Lh0=s300",
+      "createTime": "2026-06-10T04:00:23Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Derry West \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOXw0shF1xsf51Ze0n2WUAlzqeaaC65XDG-ISMd",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972721072-dy8478lv25l.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNMUuExP_fCdBAxPFQXHPsTQE6ykVw1d336liz4OoevvND-LzL2b4bjn-A17Z2g_vlyUn58LRFWtPWWON9qWYV2d8RPMlAVzHtH_e39coEBKGer2nifnJhd2erLYhppJkDk9_hoEpsnSrT=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNMUuExP_fCdBAxPFQXHPsTQE6ykVw1d336liz4OoevvND-LzL2b4bjn-A17Z2g_vlyUn58LRFWtPWWON9qWYV2d8RPMlAVzHtH_e39coEBKGer2nifnJhd2erLYhppJkDk9_hoEpsnSrT=s300",
+      "createTime": "2026-06-10T04:00:16Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Meadowvale \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPhLTDJ1j2kAoI50v1Xi5_ytZibZJksW8orOiH0",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972752899-6y12wc31k8f.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQ-M1YeBduGCgrx795_zJudLoeNMx5IDrc4Bb2EFGR7mwl3f2TCyReSsV0DrrAIRglWPH5aBOHYZvU6IEAcQsdvQ1u2T73teAdP18ALr2vOFcIwGbsFyZIqvjsCtUJZoln3rarXaTsvvVx=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLcQ-M1YeBduGCgrx795_zJudLoeNMx5IDrc4Bb2EFGR7mwl3f2TCyReSsV0DrrAIRglWPH5aBOHYZvU6IEAcQsdvQ1u2T73teAdP18ALr2vOFcIwGbsFyZIqvjsCtUJZoln3rarXaTsvvVx=s300",
+      "createTime": "2026-06-09T04:00:25Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Erindale \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNWRtxD2FWYHqJtXvym6ukOZeeZjD6sUDngMwgH",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972720793-cziuctx6ohw.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfryC6MaL1Y0lLptrQAg6JQCgMKX79YWCQ-4iMbKI1mxKgpGw2LZXSGIhz8h3Qicnf6Tv6PIsB8_NVzsVzIvAGco8P9CQKVyqgTNOCgdVMIJNAcBZNnoG0HAytZ4iLB0VSJGCf8AwByD2_T=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfryC6MaL1Y0lLptrQAg6JQCgMKX79YWCQ-4iMbKI1mxKgpGw2LZXSGIhz8h3Qicnf6Tv6PIsB8_NVzsVzIvAGco8P9CQKVyqgTNOCgdVMIJNAcBZNnoG0HAytZ4iLB0VSJGCf8AwByD2_T=s300",
+      "createTime": "2026-06-09T04:00:20Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Sheridan Park \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    },
+    {
+      "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN0T0zD00lmPIgYfrUFUnKU09rwvtJgCnIPZuF3",
+      "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2F1780972454226-e3h2igrz34j.jpg",
+      "mediaFormat": "PHOTO",
+      "locationAssociation": {
+        "category": "ADDITIONAL"
+      },
+      "googleUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLddbZKNou4mj3T_NJFfKTxAsuqS7mwaZiG08DPxEmep7uTi8RGZm3FZTYXPbzzH-xQLKXXZEt6JrrTk95LseJ39ERGgpasd-DFeYeBAMo1aL7jhIUmwjIyHy99SWomReT3pOf77bGiYL1ho=s0",
+      "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLddbZKNou4mj3T_NJFfKTxAsuqS7mwaZiG08DPxEmep7uTi8RGZm3FZTYXPbzzH-xQLKXXZEt6JrrTk95LseJ39ERGgpasd-DFeYeBAMo1aL7jhIUmwjIyHy99SWomReT3pOf77bGiYL1ho=s300",
+      "createTime": "2026-06-09T02:34:18Z",
+      "dimensions": {
+        "widthPixels": 1536,
+        "heightPixels": 1024
+      },
+      "description": "Popcorn ceiling removal \u2022 Mississauga \u2022 Meadowvale South \u2014 Popcorn Ceiling Removal - EPF Pro Services"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "frontendUrl": "https://gmbfrontend.pages.dev",
+  "frontendLiveAsset": "index-BOBQWIOh.js",
+  "backendCommit": "770fb403672cf78c835c322c94dfb063af7cd138",
+  "frontendFeatureCommit": "3dd80edabb7becaf4d0a5d38000a63e02a048ab6",
+  "automatedTests": {
+    "passed": 27,
+    "failed": 0
+  },
+  "renderChecks": "Offer form and preview passed",
+  "browserInteraction": "Unavailable: no browser provider",
+  "backendDeployment": "Deployed and verified",
+  "googleOfferPublication": "LIVE: confirmed directly with Google GET and list APIs",
+  "scheduledOffers": 2,
+  "preparedOfferDrafts": 0,
+  "existingPostSchedules": "118 prior queue entries unchanged",
+  "googleReference": "https://developers.google.com/my-business/reference/rest/v4/accounts.locations.localPosts",
+  "backendVersion": "0c84ed2f-f618-42ef-b317-4282d704c8e8",
+  "frontendLiveMatchesBuild": true,
+  "verifiedProfileCount": 13,
+  "verifiedSchedulerSettingsUnchanged": true,
+  "frontendLatestCommit": "d4ae461",
+  "verificationDate": "2026-11-02"
+}

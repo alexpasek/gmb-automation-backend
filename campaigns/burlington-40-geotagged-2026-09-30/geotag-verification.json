@@ -1,0 +1,842 @@
+[
+  {
+    "id": "aldershot-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-aldershot-burlington-1.jpg",
+      "GPSLatitude": 43.31498,
+      "GPSLongitude": -79.84613,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Aldershot Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Aldershot, Burlington",
+      "City": "Burlington",
+      "Location": "Aldershot",
+      "Description": "Popcorn ceiling removal for homeowners in Aldershot, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "aldershot-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/drywall-installation-aldershot-burlington-2.jpg",
+      "GPSLatitude": 43.31498,
+      "GPSLongitude": -79.84613,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Aldershot Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Drywall installation - Aldershot, Burlington",
+      "City": "Burlington",
+      "Location": "Aldershot",
+      "Description": "Drywall installation for homeowners in Aldershot, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "alton-village-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-alton-village-burlington-1.jpg",
+      "GPSLatitude": 43.39918,
+      "GPSLongitude": -79.81814,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Alton Village Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Alton Village, Burlington",
+      "City": "Burlington",
+      "Location": "Alton Village",
+      "Description": "Popcorn ceiling removal for homeowners in Alton Village, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "alton-village-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/drywall-installation-alton-village-burlington-2.jpg",
+      "GPSLatitude": 43.39918,
+      "GPSLongitude": -79.81814,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Alton Village Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Drywall installation - Alton Village, Burlington",
+      "City": "Burlington",
+      "Location": "Alton Village",
+      "Description": "Drywall installation for homeowners in Alton Village, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "brant-hills-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-brant-hills-burlington-1.jpg",
+      "GPSLatitude": 43.36375,
+      "GPSLongitude": -79.84502,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Brant Hills Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Brant Hills, Burlington",
+      "City": "Burlington",
+      "Location": "Brant Hills",
+      "Description": "Popcorn ceiling removal for homeowners in Brant Hills, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "brant-hills-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/interior-painting-brant-hills-burlington-2.jpg",
+      "GPSLatitude": 43.36375,
+      "GPSLongitude": -79.84502,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Interior painting Burlington",
+        "Wall and trim painting",
+        "Brant Hills Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Interior painting - Brant Hills, Burlington",
+      "City": "Burlington",
+      "Location": "Brant Hills",
+      "Description": "Interior painting for homeowners in Brant Hills, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "downtown-burlington-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-central-burlington-1.jpg",
+      "GPSLatitude": 43.32142,
+      "GPSLongitude": -79.7989,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Downtown Burlington Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Downtown Burlington, Burlington",
+      "City": "Burlington",
+      "Location": "Downtown Burlington",
+      "Description": "Popcorn ceiling removal for homeowners in Downtown Burlington, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "downtown-burlington-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/drywall-installation-central-burlington-2.jpg",
+      "GPSLatitude": 43.32142,
+      "GPSLongitude": -79.7989,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Downtown Burlington Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Drywall installation - Downtown Burlington, Burlington",
+      "City": "Burlington",
+      "Location": "Downtown Burlington",
+      "Description": "Drywall installation for homeowners in Downtown Burlington, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "corporate-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-corporate-burlington-1.jpg",
+      "GPSLatitude": 43.39106,
+      "GPSLongitude": -79.77883,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Corporate Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Corporate, Burlington",
+      "City": "Burlington",
+      "Location": "Corporate",
+      "Description": "Popcorn ceiling removal for homeowners in Corporate, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "corporate-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-corporate-burlington-2.jpg",
+      "GPSLatitude": 43.39106,
+      "GPSLongitude": -79.77883,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Corporate Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Corporate, Burlington",
+      "City": "Burlington",
+      "Location": "Corporate",
+      "Description": "Popcorn ceiling removal for homeowners in Corporate, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "dynes-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-dynes-burlington-1.jpg",
+      "GPSLatitude": 43.34882,
+      "GPSLongitude": -79.78207,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Dynes Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Dynes, Burlington",
+      "City": "Burlington",
+      "Location": "Dynes",
+      "Description": "Popcorn ceiling removal for homeowners in Dynes, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "dynes-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-dynes-burlington-2.jpg",
+      "GPSLatitude": 43.34882,
+      "GPSLongitude": -79.78207,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Dynes Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Dynes, Burlington",
+      "City": "Burlington",
+      "Location": "Dynes",
+      "Description": "Popcorn ceiling removal for homeowners in Dynes, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "elizabeth-gardens-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-elizabeth-gardens-burlington-1.jpg",
+      "GPSLatitude": 43.36888,
+      "GPSLongitude": -79.73473,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Elizabeth Gardens Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Elizabeth Gardens, Burlington",
+      "City": "Burlington",
+      "Location": "Elizabeth Gardens",
+      "Description": "Popcorn ceiling removal for homeowners in Elizabeth Gardens, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "elizabeth-gardens-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-elizabeth-gardens-burlington-2.jpg",
+      "GPSLatitude": 43.36888,
+      "GPSLongitude": -79.73473,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Elizabeth Gardens Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Elizabeth Gardens, Burlington",
+      "City": "Burlington",
+      "Location": "Elizabeth Gardens",
+      "Description": "Popcorn ceiling removal for homeowners in Elizabeth Gardens, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "headon-forest-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/drywall-installation-headon-forest-burlington-1.jpg",
+      "GPSLatitude": 43.37602,
+      "GPSLongitude": -79.82989,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Headon Forest Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Drywall installation - Headon Forest, Burlington",
+      "City": "Burlington",
+      "Location": "Headon Forest",
+      "Description": "Drywall installation for homeowners in Headon Forest, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "headon-forest-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-headon-forest-burlington-2.jpg",
+      "GPSLatitude": 43.37602,
+      "GPSLongitude": -79.82989,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Headon Forest Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Headon Forest, Burlington",
+      "City": "Burlington",
+      "Location": "Headon Forest",
+      "Description": "Popcorn ceiling removal for homeowners in Headon Forest, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "longmoor-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-longmoor-burlington-1.jpg",
+      "GPSLatitude": 43.35852,
+      "GPSLongitude": -79.77161,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Longmoor Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Longmoor, Burlington",
+      "City": "Burlington",
+      "Location": "Longmoor",
+      "Description": "Popcorn ceiling removal for homeowners in Longmoor, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "longmoor-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-longmoor-burlington-2.jpg",
+      "GPSLatitude": 43.35852,
+      "GPSLongitude": -79.77161,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Longmoor Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Longmoor, Burlington",
+      "City": "Burlington",
+      "Location": "Longmoor",
+      "Description": "Popcorn ceiling removal for homeowners in Longmoor, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "millcroft-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-millcroft-burlington-1.jpg",
+      "GPSLatitude": 43.39268,
+      "GPSLongitude": -79.81809,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Millcroft Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Millcroft, Burlington",
+      "City": "Burlington",
+      "Location": "Millcroft",
+      "Description": "Popcorn ceiling removal for homeowners in Millcroft, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "millcroft-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/drywall-installation-millcroft-burlington-2.jpg",
+      "GPSLatitude": 43.39268,
+      "GPSLongitude": -79.81809,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Millcroft Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Drywall installation - Millcroft, Burlington",
+      "City": "Burlington",
+      "Location": "Millcroft",
+      "Description": "Drywall installation for homeowners in Millcroft, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "mountainside-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-mountainside-burlington-1.jpg",
+      "GPSLatitude": 43.35326,
+      "GPSLongitude": -79.82088,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Mountainside Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Mountainside, Burlington",
+      "City": "Burlington",
+      "Location": "Mountainside",
+      "Description": "Popcorn ceiling removal for homeowners in Mountainside, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "mountainside-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/interior-painting-mountainside-burlington-2.jpg",
+      "GPSLatitude": 43.35326,
+      "GPSLongitude": -79.82088,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Interior painting Burlington",
+        "Wall and trim painting",
+        "Mountainside Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Interior painting - Mountainside, Burlington",
+      "City": "Burlington",
+      "Location": "Mountainside",
+      "Description": "Interior painting for homeowners in Mountainside, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "palmer-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/drywall-installation-palmer-burlington-1.jpg",
+      "GPSLatitude": 43.37433,
+      "GPSLongitude": -79.80516,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Palmer Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Drywall installation - Palmer, Burlington",
+      "City": "Burlington",
+      "Location": "Palmer",
+      "Description": "Drywall installation for homeowners in Palmer, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "palmer-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-palmer-burlington-2.jpg",
+      "GPSLatitude": 43.37433,
+      "GPSLongitude": -79.80516,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Palmer Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Palmer, Burlington",
+      "City": "Burlington",
+      "Location": "Palmer",
+      "Description": "Popcorn ceiling removal for homeowners in Palmer, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "pinedale-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-pinedale-burlington-1.jpg",
+      "GPSLatitude": 43.38157,
+      "GPSLongitude": -79.75623,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Pinedale Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Pinedale, Burlington",
+      "City": "Burlington",
+      "Location": "Pinedale",
+      "Description": "Popcorn ceiling removal for homeowners in Pinedale, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "pinedale-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-pinedale-burlington-2.jpg",
+      "GPSLatitude": 43.38157,
+      "GPSLongitude": -79.75623,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Pinedale Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Pinedale, Burlington",
+      "City": "Burlington",
+      "Location": "Pinedale",
+      "Description": "Popcorn ceiling removal for homeowners in Pinedale, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "plains-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-plains-burlington-1.jpg",
+      "GPSLatitude": 43.3337,
+      "GPSLongitude": -79.82596,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Plains Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Plains, Burlington",
+      "City": "Burlington",
+      "Location": "Plains",
+      "Description": "Popcorn ceiling removal for homeowners in Plains, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "plains-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-plains-burlington-2.jpg",
+      "GPSLatitude": 43.3337,
+      "GPSLongitude": -79.82596,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Plains Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Plains, Burlington",
+      "City": "Burlington",
+      "Location": "Plains",
+      "Description": "Popcorn ceiling removal for homeowners in Plains, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "roseland-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-roseland-burlington-1.jpg",
+      "GPSLatitude": 43.33728,
+      "GPSLongitude": -79.77843,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Roseland Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Roseland, Burlington",
+      "City": "Burlington",
+      "Location": "Roseland",
+      "Description": "Popcorn ceiling removal for homeowners in Roseland, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "roseland-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/interior-painting-roseland-burlington-2.jpg",
+      "GPSLatitude": 43.33728,
+      "GPSLongitude": -79.77843,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Interior painting Burlington",
+        "Wall and trim painting",
+        "Roseland Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Interior painting - Roseland, Burlington",
+      "City": "Burlington",
+      "Location": "Roseland",
+      "Description": "Interior painting for homeowners in Roseland, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "rural-burlington-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-rural-burlington-burlington-1.jpg",
+      "GPSLatitude": 43.41649,
+      "GPSLongitude": -79.88263,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Rural Burlington Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Rural Burlington, Burlington",
+      "City": "Burlington",
+      "Location": "Rural Burlington",
+      "Description": "Popcorn ceiling removal for homeowners in Rural Burlington, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "rural-burlington-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-rural-burlington-burlington-2.jpg",
+      "GPSLatitude": 43.41649,
+      "GPSLongitude": -79.88263,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Rural Burlington Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Rural Burlington, Burlington",
+      "City": "Burlington",
+      "Location": "Rural Burlington",
+      "Description": "Popcorn ceiling removal for homeowners in Rural Burlington, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "shoreacres-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/drywall-installation-shoreacres-burlington-1.jpg",
+      "GPSLatitude": 43.35419,
+      "GPSLongitude": -79.75278,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Shoreacres Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Drywall installation - Shoreacres, Burlington",
+      "City": "Burlington",
+      "Location": "Shoreacres",
+      "Description": "Drywall installation for homeowners in Shoreacres, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "shoreacres-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-shoreacres-burlington-2.jpg",
+      "GPSLatitude": 43.35419,
+      "GPSLongitude": -79.75278,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Shoreacres Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Shoreacres, Burlington",
+      "City": "Burlington",
+      "Location": "Shoreacres",
+      "Description": "Popcorn ceiling removal for homeowners in Shoreacres, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "tansley-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-tansley-burlington-1.jpg",
+      "GPSLatitude": 43.37929,
+      "GPSLongitude": -79.79853,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Tansley Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Tansley, Burlington",
+      "City": "Burlington",
+      "Location": "Tansley",
+      "Description": "Popcorn ceiling removal for homeowners in Tansley, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "tansley-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/interior-painting-tansley-burlington-2.jpg",
+      "GPSLatitude": 43.37929,
+      "GPSLongitude": -79.79853,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Interior painting Burlington",
+        "Wall and trim painting",
+        "Tansley Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Interior painting - Tansley, Burlington",
+      "City": "Burlington",
+      "Location": "Tansley",
+      "Description": "Interior painting for homeowners in Tansley, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "the-orchard-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/drywall-installation-the-orchard-burlington-1.jpg",
+      "GPSLatitude": 43.40721,
+      "GPSLongitude": -79.78515,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "The Orchard Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Drywall installation - The Orchard, Burlington",
+      "City": "Burlington",
+      "Location": "The Orchard",
+      "Description": "Drywall installation for homeowners in The Orchard, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "the-orchard-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-the-orchard-burlington-2.jpg",
+      "GPSLatitude": 43.40721,
+      "GPSLongitude": -79.78515,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "The Orchard Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - The Orchard, Burlington",
+      "City": "Burlington",
+      "Location": "The Orchard",
+      "Description": "Popcorn ceiling removal for homeowners in The Orchard, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "tyandaga-1",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/popcorn-ceiling-removal-tyandaga-burlington-1.jpg",
+      "GPSLatitude": 43.35395,
+      "GPSLongitude": -79.86064,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Tyandaga Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Popcorn ceiling removal - Tyandaga, Burlington",
+      "City": "Burlington",
+      "Location": "Tyandaga",
+      "Description": "Popcorn ceiling removal for homeowners in Tyandaga, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  },
+  {
+    "id": "tyandaga-2",
+    "tags": {
+      "SourceFile": "backend/campaigns/burlington-40-geotagged-2026-09-30/images/drywall-installation-tyandaga-burlington-2.jpg",
+      "GPSLatitude": 43.35395,
+      "GPSLongitude": -79.86064,
+      "GPSProcessingMethod": "MANUAL SERVICE-AREA REFERENCE",
+      "ImageWidth": 1448,
+      "ImageHeight": 1086,
+      "Subject": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Tyandaga Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "Title": "Drywall installation - Tyandaga, Burlington",
+      "City": "Burlington",
+      "Location": "Tyandaga",
+      "Description": "Drywall installation for homeowners in Tyandaga, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+    }
+  }
+]

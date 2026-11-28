@@ -1,0 +1,1686 @@
+{
+  "profileId": "profile-116118369255335894193-5223601481889907889",
+  "businessName": "Popcorn Ceiling Removal - EPF Pro Services",
+  "photos": [
+    {
+      "id": "erin-mills-1",
+      "sourceId": "02",
+      "neighbourhood": "Erin Mills",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/erin-mills-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796242873-aswpjuw6xhm.jpg",
+      "status": "ACCEPTED",
+      "sha256": "432c9700ede4bca56946c46aee87e979f61b59ff00fcb939b076c62fcde014bd",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5365546,
+        "longitude": -79.6856955,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDYHfRKdeCN3syTwRks8s7m",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796242873-aswpjuw6xhm.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYSu1V8kM5jnLDkv6P7plViKyrgyNd6iDryBuqTBare55kl0aBD_4CZvRlkfxhHm9cqmQvyqTgQ5uygozPVsOQtXR0V9zyb80GUjeAqJ5UKIlHTX0acFhqMiyd1KLtwboz7hFSozGiqzoBU",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDYHfRKdeCN3syTwRks8s7m=s300",
+        "createTime": "2026-09-30T19:25:09Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMBDUSuv1G3hjZhc3xK_LNeVqZ7kN37vlc7lKip",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796242873-aswpjuw6xhm.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/Fpjp6smnwgVTM4iZvlu3T-f_12OqQl-6a8pYbM-zTBwZvTbi_ULfozW8VAKEi6bztpAEmkefKUO2fUNrLQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMBDUSuv1G3hjZhc3xK_LNeVqZ7kN37vlc7lKip=s300",
+        "createTime": "2026-09-30T19:25:07Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "erin-mills-2",
+      "sourceId": "12",
+      "neighbourhood": "Erin Mills",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/erin-mills-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796243318-zhguo346rge.jpg",
+      "status": "ACCEPTED",
+      "sha256": "73ddc4504b7753215274280acfd1acbb7fa5a12726dd771e9394529ec2800b1e",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5365546,
+        "longitude": -79.6856955,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAqveXCZ4P0i7WATYyRcxMv",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796243318-zhguo346rge.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Obr6XxQxJbWa0aM4BdcOOjtX2N_AYr-Ie6ZunS1DGuCqKhZJVNW8_YVz6N6Msc4n6dCCTkWB5TUdSAq3w738iUqVrJ4mvEngPy3BjtL0sAgkXVs7lYdrjNQs0jxZG1cyDYET_Af5UCTskkU",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAqveXCZ4P0i7WATYyRcxMv=s300",
+        "createTime": "2026-09-30T19:25:12Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMM6DjlEhIDjGDwVEZET9lYySfDRIebdpwUWDVi",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796243318-zhguo346rge.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/XtbEoCtcYMChW_smtuwn5TeYZ-vX9gKTNnJzSWgkGwVtDMRX4oKfcN2tZTCiwD-YBeHuh1O8PIIyKKD0Hg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMM6DjlEhIDjGDwVEZET9lYySfDRIebdpwUWDVi=s300",
+        "createTime": "2026-09-30T19:25:11Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Erin Mills, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "city-centre-1",
+      "sourceId": "03",
+      "neighbourhood": "City Centre",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/city-centre-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796244190-7klc5mt1pqv.jpg",
+      "status": "ACCEPTED",
+      "sha256": "2dac719e56b8acc02e9c66c562a143c4facdce2fbc97b765411afff95f5233ae",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5884987,
+        "longitude": -79.6441075,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhA4xmCCUUQk7slht3RAkRRk",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796244190-7klc5mt1pqv.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZp4uiXxbG8-nqQ6Kz592NWaxsv7PijDifZSfZdnvjuJgOp80CU6h38TVG2Y76t56wjXNR-wUobMgncl4ccjiaa2PPEvCHb6Ilq4jr21hB7r1Hwvy9EfUgNCc-Gl5fQYQWD1wzuN1E5B8lC",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhA4xmCCUUQk7slht3RAkRRk=s300",
+        "createTime": "2026-09-30T19:25:15Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMfJtYBc6XIgBO8sKMkXOuE17ZkdjLwg5Yi-PUL",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796244190-7klc5mt1pqv.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/L9beXDmrATPpXeGwBkYUx2RHmUqMdLBQiqotHovv2qpxWHkY2Dfx8a17OHFvR7zmyO5UoLVfWZ0StFO4sA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMfJtYBc6XIgBO8sKMkXOuE17ZkdjLwg5Yi-PUL=s300",
+        "createTime": "2026-09-30T19:25:15Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "city-centre-2",
+      "sourceId": "13",
+      "neighbourhood": "City Centre",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/city-centre-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796245195-chlo7nyetje.jpg",
+      "status": "ACCEPTED",
+      "sha256": "eb7a3d6d354a2d3e32b95542f5fd1a202f005018225959be99bc7bdc2f44acae",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5884987,
+        "longitude": -79.6441075,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAfLl9tToF_b2zlNJLIwEqx",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796245195-chlo7nyetje.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZAYucYlO0gtB2fUIZmmrVanC5ZZa8XD-olCxa1zYUrA4tjtHMsb1OD_LqHCULUsYTqGqjikb-Ieo0fXZ3VIjA0k6mytM8wU0LxbuVVlBp_Asnu8TdRBCs50Rpvab2TdHtpimrhwaJDOHk",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAfLl9tToF_b2zlNJLIwEqx=s300",
+        "createTime": "2026-09-30T19:25:18Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNYnwzuUUiaPpYJVMnWnhvgLvmIOAIFt6BmmeeY",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796245195-chlo7nyetje.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/wPleAESZN2lLZTiYRA1jtk1QNwBOmELrG9wjHSYWWOqw6ulVAgkXY5RsPH_CBY4300Q1AIoRYsw91sSwLw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNYnwzuUUiaPpYJVMnWnhvgLvmIOAIFt6BmmeeY=s300",
+        "createTime": "2026-09-30T19:25:18Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - City Centre, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "streetsville-1",
+      "sourceId": "04",
+      "neighbourhood": "Streetsville",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/streetsville-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796245912-vramo3g4oo.jpg",
+      "status": "ACCEPTED",
+      "sha256": "4b6cb0ec3612bddf6e0ddea8bd9210c1ba3d91e05a72782d3d69b076e61b6ff3",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5811361,
+        "longitude": -79.7127963,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDK8-wiM_-q9rZhJKaju1kO",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796245912-vramo3g4oo.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OY1GkvDWJalivtULmelVZhnACf5CjUIXfk_1hOdeLj2MiA-iJMwpCTFv5QVoQuL88irdSBChxjmIurSKdOEFzBqUo66ynmUt9M7n0CDnKjn2KH3z1TZzEEnZ3J8Qri7LBNvgbh4gSRrurTM",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDK8-wiM_-q9rZhJKaju1kO=s300",
+        "createTime": "2026-09-30T19:25:21Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOWwWnDBNhAjx7SHX_AfVBXK-g5vbF7B7OOnNuB",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796245912-vramo3g4oo.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/jjt2q7q88Lkx-X52b9rJ4oHSV76GBdWQfwyVaqxyHtIAGSw1IYTo9dlkyfGa4fCWZy7M4XXKpvjesa2qGQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOWwWnDBNhAjx7SHX_AfVBXK-g5vbF7B7OOnNuB=s300",
+        "createTime": "2026-09-30T19:25:21Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "streetsville-2",
+      "sourceId": "16",
+      "neighbourhood": "Streetsville",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/streetsville-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796246387-4utdbin32ba.jpg",
+      "status": "ACCEPTED",
+      "sha256": "35f9c95af474da50874ce1448d97e85e8bc2e0529443e4846ba4366d6882d4a5",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5811361,
+        "longitude": -79.7127963,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAW8I_Lc_rAcEz-mSnsnJ--",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796246387-4utdbin32ba.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObA_SZiMGYZRRiEUZyiC-wOmEbcQMnaU1JTDmAtFBcWV9TvxRKNX2-bXRUvrL4NtdYoL4wpqV2AOKXRKXDLf5h-_kntLDb_hSnzDx1tpz24JSi9gZOtSXU2gLXGkuR4lk1oQWVYgT_PA5ZU",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAW8I_Lc_rAcEz-mSnsnJ--=s300",
+        "createTime": "2026-09-30T19:25:24Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPI4cLnuIOftXUzQ_vjPX5Nu351FIgFKt0sDvk3",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796246387-4utdbin32ba.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/biSiAz74bEVbe4ZzwufOzyYWkMbdr2XTu4AFsWzGxIgpPRGJt-jOkxp_fdCFlj5e61yUFjIdo1oTsWNQSw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPI4cLnuIOftXUzQ_vjPX5Nu351FIgFKt0sDvk3=s300",
+        "createTime": "2026-09-30T19:25:23Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Streetsville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "churchill-meadows-1",
+      "sourceId": "05",
+      "neighbourhood": "Churchill Meadows",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/churchill-meadows-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796246740-g7wzjm4r2jv.jpg",
+      "status": "ACCEPTED",
+      "sha256": "a34ffbbc3c14f50689075b8ac47757f6c678ff39f9fd314b609aed9d2cfc327f",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5585201,
+        "longitude": -79.7412753,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBkkvx6qgVYEuCj1Sp4uRE4",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796246740-g7wzjm4r2jv.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Oar4nw0GucOjQbTiDpXbXmRHqeYvmyKLVCyxulU_-fj1cz9YhYEy6engUaHLY_TJwXoWU07hQSUoUgOdPqApCW_gsES2gU7RIF1gYcBV6Kl8hEpqAtuehikzJ56QDHFAPLOvB4ABBL2YjOv",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBkkvx6qgVYEuCj1Sp4uRE4=s300",
+        "createTime": "2026-09-30T19:25:27Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOm8Tob_yqJxLPE3BpudlTi5rky0aCzuXcSjpSm",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796246740-g7wzjm4r2jv.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/vm92MQrklpHPC-gi5CtgpvHNvU2QaGuRm_eVsz68v11KYJjJNjjOXVHnKvgK85W_SNOfiL_JalcifK2YFA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOm8Tob_yqJxLPE3BpudlTi5rky0aCzuXcSjpSm=s300",
+        "createTime": "2026-09-30T19:25:26Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "churchill-meadows-2",
+      "sourceId": "35",
+      "neighbourhood": "Churchill Meadows",
+      "number": 2,
+      "service": "Skylight drywall repair",
+      "caption": "Skylight drywall repair - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/churchill-meadows-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247100-3shyp0vjqna.jpg",
+      "status": "ACCEPTED",
+      "sha256": "24c6217bcdee69f4164d4c1360a20c65ec9cfea510520374b7b3883dc12bcfea",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5585201,
+        "longitude": -79.7412753,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDvrRllG2iwk7X1tgKcBMMY",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247100-3shyp0vjqna.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaIyVnUXw_qnQe8O_O4A_izr6hY7Je2Y0k1ONdnzFxnFj4BCphGHBMPJCoPuWQYHuBCg8SjG2gZladco5ewv68iQn5HD1f07gKU4fnpauG_BFynF0pGsyOREOPM-95gvth3cUipfRGGXj4o",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDvrRllG2iwk7X1tgKcBMMY=s300",
+        "createTime": "2026-09-30T19:25:30Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Skylight drywall repair - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNRlJAn6roxHKgSWonwfgEtDxmm47vtOO--XYY3",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247100-3shyp0vjqna.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/t8m5IfmnuCfpeSf4zgSl8c07LG68JgmdIkd55FZxyaQSN--ghb-WxCqmuOxOGwjwFgYpCBgb_QzaoKb_Mw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNRlJAn6roxHKgSWonwfgEtDxmm47vtOO--XYY3=s300",
+        "createTime": "2026-09-30T19:25:29Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Skylight drywall repair - Churchill Meadows, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "applewood-1",
+      "sourceId": "06",
+      "neighbourhood": "Applewood",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/applewood-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247468-173d09d8x69.jpg",
+      "status": "ACCEPTED",
+      "sha256": "5eb1cf75e0755cd3efa844d82a948e9f6b8548b4f6d7b6ac81fd66605d777bb4",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.6088604,
+        "longitude": -79.5967879,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCuDdC1DRWrT2lpO572ge-W",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247468-173d09d8x69.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYn8wQx4tL59oltv1xACE0JD59bbGn0-nSt3fqfit2koGJdbXIcbrI5d3kZQt0RgBp_yzLu4UvBj_kdN0yr_DhhGm1Gl9xjCCfUs_Nkwg0Ql0AAETNGaLFJ_JYm0KAaMD0lQRpKPdxk11BV",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCuDdC1DRWrT2lpO572ge-W=s300",
+        "createTime": "2026-09-30T19:25:33Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOyGxVZg14M90LhbQgygMkO-UeVYFUbPZj0vUoN",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247468-173d09d8x69.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/jf0JxpkVAGUZfxMr07LQhaLWwgpBFf0E-aAEzG7jOeZhxIV7IgmhX32JFvUdQHBdK4X8NE-Mhtiz1ILeSw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOyGxVZg14M90LhbQgygMkO-UeVYFUbPZj0vUoN=s300",
+        "createTime": "2026-09-30T19:25:32Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "applewood-2",
+      "sourceId": "15",
+      "neighbourhood": "Applewood",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/applewood-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247954-qvfgg4urfu8.jpg",
+      "status": "ACCEPTED",
+      "sha256": "de3ff1e0b2c41e63221d31ce2dbf812b0c52289b059bbabc6e51ba3668d04ad4",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.6088604,
+        "longitude": -79.5967879,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCuAWKOx2J3p8YwPRXH_5up",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247954-qvfgg4urfu8.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Oa8AKQ-hfrF6x-CI3IHw27W_kacb9ujBnTqXfZY_zjr5Ba_fJxYC-VoevALH86rf8iJUloJ5mGIFfW3WZHmJKHUFr1e2FcpimPoc0O0mKidqxKG6hJcHs7dWbupSHZIdOCLlnO3eDp7LN0j",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCuAWKOx2J3p8YwPRXH_5up=s300",
+        "createTime": "2026-09-30T19:25:36Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipP3NGeWb22pKQL3MU9dLpNW2q9Qp6wYTswwY6-O",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796247954-qvfgg4urfu8.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/lt69CgqRQrHYKoohumMHNBxZ_1fcXKtjNlIxhz16neqiA7usdi_RVDPEAWkejiQavXx2aYN_tdP2FL6y2Q=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipP3NGeWb22pKQL3MU9dLpNW2q9Qp6wYTswwY6-O=s300",
+        "createTime": "2026-09-30T19:25:35Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Applewood, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "lorne-park-1",
+      "sourceId": "08",
+      "neighbourhood": "Lorne Park",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/lorne-park-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796248303-5ztziulvz17.jpg",
+      "status": "ACCEPTED",
+      "sha256": "31470716c8b8ee05d2187b91cf66e8c3672b0252f5d69716a77438f3f7d27b9b",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5348538,
+        "longitude": -79.616687,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBMcAaLksKq_Ep1W6a40kBO",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796248303-5ztziulvz17.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaazN_Dr8aCyGt3GYBPdS3iKByQSpUbiMY6kCHdrOUDV8qL44iYot4pLB7mFNeBLQ6cr5F-VKOhPpmIkXjuk71ioQ3ji2keLn3NcHD7beMcqdiMVhXwlu9OKTpySHN8CNlyMU4Tjwi1Q96H",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBMcAaLksKq_Ep1W6a40kBO=s300",
+        "createTime": "2026-09-30T19:25:38Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMjvH_Mnr-GJZ9kNsncTM3z0N1GqUgf48jj3Sx-",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796248303-5ztziulvz17.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/eL_0kSKMGOE93TpFrDVECJHyw2JpdVzUguwiD1uknZ8Xa6CzZfR0IBQhqmGZ1xlwcv0O-dcBl5yKsOxr8A=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMjvH_Mnr-GJZ9kNsncTM3z0N1GqUgf48jj3Sx-=s300",
+        "createTime": "2026-09-30T19:25:38Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "lorne-park-2",
+      "sourceId": "14",
+      "neighbourhood": "Lorne Park",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/lorne-park-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796248774-b10hd40rkq.jpg",
+      "status": "ACCEPTED",
+      "sha256": "52ed7b8d838e4ebf2ec21225a101d9f60c1080bb1898bbaee1f25775b3dd7053",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5348538,
+        "longitude": -79.616687,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCgHbLX7tTh1_myyTX8ZPjS",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796248774-b10hd40rkq.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObioR0xP8BpuztEvEbgspECE72K0Hmnt311_CBEh-oLd7PQAv6Ov5EAq6gOXdhYGelLM-_S6fXgJuiccsM6GF3bRW51YkeI3a7tFwc6tg04IgvdFZON2AQI2A4Yf0szaKNSNF8VDmDyLaA",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCgHbLX7tTh1_myyTX8ZPjS=s300",
+        "createTime": "2026-09-30T19:25:41Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOPK-VDC5uy_exuzbrNkH5f-n2z8hDl5GAhHrM7",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796248774-b10hd40rkq.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/GXG3Gu__A16rR-GN2zIn5OPyARz464sjHZp21m6JDRhJoMfuYHj-HNc2vxI6sNQf2oYYEXVkZSz3Eaz_RQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOPK-VDC5uy_exuzbrNkH5f-n2z8hDl5GAhHrM7=s300",
+        "createTime": "2026-09-30T19:25:40Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Lorne Park, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "clarkson-1",
+      "sourceId": "09",
+      "neighbourhood": "Clarkson",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/clarkson-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249051-7lkctrpjown.jpg",
+      "status": "ACCEPTED",
+      "sha256": "94f36cf6dfce3fc548f39e189e22a82d9a4a9f80d3676789412f4dbd00c675e7",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5110439,
+        "longitude": -79.6299343,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDpPFC2Op9ifKLicHCosgAg",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249051-7lkctrpjown.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZOr_geM9_dDqLBIMyBgIZbALSfZnhGliqfgPrFg7QbsBsSHqFmJdlOXgvxW_zNPoZustwS9BXub-q3e2LybWgVjMF6MUPIEeIP7NHT_DSp3lxjyFIwyXkQOMGrjgoL0V9_aJsrIBCnqY6_",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDpPFC2Op9ifKLicHCosgAg=s300",
+        "createTime": "2026-09-30T19:25:44Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOvXwvMP4-2COUKRgZplQWv1A1COWJzSx_QL9_1",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249051-7lkctrpjown.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/k6cjt_tBWRdu-MHjzby2CiM-quWffRawYzMgKuYpWynkYngsb2eKbf3cN3kepN2jeBgizT0MZ1FDp_l7ig=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOvXwvMP4-2COUKRgZplQWv1A1COWJzSx_QL9_1=s300",
+        "createTime": "2026-09-30T19:25:44Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "clarkson-2",
+      "sourceId": "17",
+      "neighbourhood": "Clarkson",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/clarkson-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249657-730rvorce9v.jpg",
+      "status": "ACCEPTED",
+      "sha256": "4d681dda9578385e0916441203a626905322015e3d3a20e88b2d85eaa92f1014",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5110439,
+        "longitude": -79.6299343,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhAOsXIuYIbPlxsgluGtl_eA",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249657-730rvorce9v.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYvrst7RhqC8rvxY6Utj8Z_3uUqFUo2AnAoauDLTpcjX9umiOACHotMmmiGHRhnBERQqaHSfJWR40wlvcgK7vpT4LZhVewrGc6hnMdg-oTFux4gOU2MBZjat2E1IZn4IRIOAZl7PaO1cQPA",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAOsXIuYIbPlxsgluGtl_eA=s300",
+        "createTime": "2026-09-30T19:25:48Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNeWFaQARK7_E5K95GN5kjTEJiPN6iHx2FkdfcL",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249657-730rvorce9v.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/KBa83tDJDWstIjATS41cqpVJweF7w8XRNclxl0kCWYyB7FDJeVkR0IaOHJdv8Je16jPeIiihHRIe7ki-Cw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNeWFaQARK7_E5K95GN5kjTEJiPN6iHx2FkdfcL=s300",
+        "createTime": "2026-09-30T19:25:47Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Clarkson, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "meadowvale-1",
+      "sourceId": "10",
+      "neighbourhood": "Meadowvale",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/meadowvale-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249946-q7vzr0frkja.jpg",
+      "status": "ACCEPTED",
+      "sha256": "f047e9524f8a1329f7cad1cda53faef54a9582226700ee34811c0294c3084c09",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5827131,
+        "longitude": -79.7538171,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCvJ2DAflxiEPlJuzUae6Pq",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249946-q7vzr0frkja.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObxXqBEkORoeuSP06BauVz3Sf4rHNrdBChOANrIdxWKjvWksNDDI0ghYWEMQwsP87iehyQw0BKMM1oub3UCiy-En_ZzgdPc0DL7jPvbRS6TlEhkHdE5nswgnpj6kZcJlAhFhBCA6jU04fxz",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCvJ2DAflxiEPlJuzUae6Pq=s300",
+        "createTime": "2026-09-30T19:25:51Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNJa98pdGhc-ZThjXjd_jYkAFqKA7r_y-I4UTsL",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796249946-q7vzr0frkja.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/0Wl5Q9ud-amssWr2E57Z7x66paRNu2rsIXm8JNKB5P6-fRPECWuqdOGaljMI1ujPJJdeYSHsu0z6KSDx7w=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNJa98pdGhc-ZThjXjd_jYkAFqKA7r_y-I4UTsL=s300",
+        "createTime": "2026-09-30T19:25:50Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "meadowvale-2",
+      "sourceId": "11",
+      "neighbourhood": "Meadowvale",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/meadowvale-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796250383-oohc4l7a47c.jpg",
+      "status": "ACCEPTED",
+      "sha256": "b39277260180143a25b667ee479e5278dd621cc51faecaddb81f67885e8497aa",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5827131,
+        "longitude": -79.7538171,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhADERZGnceNs__IKWZtYWIB",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796250383-oohc4l7a47c.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObCQS8lY93wESqz1j0K_7vhgRyn6qup0wTptSOxQeEoGrM9XUm45Vk4ubSg2J9gVLyd1DvW2njacLpn-zIiXK9q2TR2ThD5-tOpH6Vc2J8HU48g85LKBGO58Ol8aOtZLpy5ZKmTfU2umtA",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhADERZGnceNs__IKWZtYWIB=s300",
+        "createTime": "2026-09-30T19:25:54Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOshKJECKpBjlQhOvkl99rn7dQERYaFgrOVEwy2",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796250383-oohc4l7a47c.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/TmnSfauM3UoKByEd3-xYElNn-fNIdqJjXnjQlyYZaPsF5hF9jmNI-V1-pJEqvVf5ODjOGqcl_XXbdH7GJg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOshKJECKpBjlQhOvkl99rn7dQERYaFgrOVEwy2=s300",
+        "createTime": "2026-09-30T19:25:53Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Meadowvale, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "malton-1",
+      "sourceId": "20",
+      "neighbourhood": "Malton",
+      "number": 1,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/malton-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796250704-sorb7asks88.jpg",
+      "status": "ACCEPTED",
+      "sha256": "90e44265e8b48496eef0e0fe160bbc09edb013aacdd9296bd91eeb6d3ad3ea5a",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.7210703,
+        "longitude": -79.6418676,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCe10rn_YzOieomopFwIVO2",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796250704-sorb7asks88.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZIOSYDg-ltkiczLQ1NxOJsbbRCOjuH6Pvc22SIgnqsrsBN3JqmVFoJjwlGKDcQ_nWF3ns0JDbqMionvYefBwDVcLtI7rD-86hQ-PoNrUB_71Wz4FMCgZhuX9mjYQw6GmSpbtx2QyUF2zH6",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCe10rn_YzOieomopFwIVO2=s300",
+        "createTime": "2026-09-30T19:25:56Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNEJHGJo6S1sqwyLIN7NJEgmFAL9s7IUN01vi5B",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796250704-sorb7asks88.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/STvvSvAjZb6Ou63Xk2RhJfQYie4JNXPecIW-QdzEC7mb0rWuLoH-uPJFQxxCAT2rOC6m1u6DXo2wKDXayg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNEJHGJo6S1sqwyLIN7NJEgmFAL9s7IUN01vi5B=s300",
+        "createTime": "2026-09-30T19:25:56Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "malton-2",
+      "sourceId": "30",
+      "neighbourhood": "Malton",
+      "number": 2,
+      "service": "Interior painting",
+      "caption": "Interior painting - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/malton-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251026-y5s5mft7t6g.jpg",
+      "status": "ACCEPTED",
+      "sha256": "8c5dfa81428a2517cbf3ea69f5805ad8d6aad59b360204057bb9d21e1f774dd1",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.7210703,
+        "longitude": -79.6418676,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhANd7cySyUH-fHZPbJZFnL1",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251026-y5s5mft7t6g.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObAZmxavsa-lPYr3MtCXXZW8vw2oC951K73xKXD4_IMjiEAaVmKsCOqW4JmHJAU3-ls8dqyyPeFV4o7X-oEHfyEzBJJsBOwsLLOeawe_6mPye7_HAWy9tiXcrGwy3zT-HVLt2UdC9jneb7D",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhANd7cySyUH-fHZPbJZFnL1=s300",
+        "createTime": "2026-09-30T19:25:59Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPMwweMMhyK3TZBFTOhFKW_bKKv0z0MzZAsHoI6",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251026-y5s5mft7t6g.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/624nvtNVMz0ETs-n_2OSz83jAuFZG-S8AZmXqNE8Chnf7FyFsipcXf8ox1z1TqCjghaFUOdW5kV-aiCDew=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPMwweMMhyK3TZBFTOhFKW_bKKv0z0MzZAsHoI6=s300",
+        "createTime": "2026-09-30T19:25:58Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Malton, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "port-credit-1",
+      "sourceId": "22",
+      "neighbourhood": "Port Credit",
+      "number": 1,
+      "service": "Interior painting",
+      "caption": "Interior painting - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/port-credit-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251367-xnudsv2127n.jpg",
+      "status": "ACCEPTED",
+      "sha256": "0fa8de7bce5878731932ba7b3ab0b2cfbf92330c5a05c4e9455b3d39f96eb909",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5538827,
+        "longitude": -79.5842661,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCUMrhwdl76FPQ33zx9Lccb",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251367-xnudsv2127n.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OboTcIIiRQ9jIM8vXce10GzEYhwFWVWR_XkfAcrud08-jOdystZdXHVp4HfoEu6r4t0c7XDo5sQ58CIVmktodrG10JiN3r1Ow6rCP-raBfe4mQfxjZpiRB0PW49auFyUM-nxdG0E3pAk6iP",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCUMrhwdl76FPQ33zx9Lccb=s300",
+        "createTime": "2026-09-30T19:26:01Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMRI7x63kgfyT647gMtpPx6u4dsCslKFmAZMvoQ",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251367-xnudsv2127n.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/7UXMlYTucNxXD95RCHGdNun1jZRhQKGn_sAC52y9TKdZKwCG3BuA08S0WlviE3njiq44WDWmMD5Htdi4kw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMRI7x63kgfyT647gMtpPx6u4dsCslKFmAZMvoQ=s300",
+        "createTime": "2026-09-30T19:26:01Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "port-credit-2",
+      "sourceId": "34",
+      "neighbourhood": "Port Credit",
+      "number": 2,
+      "service": "Skylight drywall repair",
+      "caption": "Skylight drywall repair - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/port-credit-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251762-ybcqxhep2h7.jpg",
+      "status": "ACCEPTED",
+      "sha256": "1dd3d58ef3fa8590f9ecec1e0d91ebbc96a372de37653c922f61135e6ac04ed0",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5538827,
+        "longitude": -79.5842661,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCPkXOY147VVQDLHBheerkE",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251762-ybcqxhep2h7.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYmNESguUa2BaDxtGAy9XGC4fnEddqrDuS88cJ-rL_SgEVy7mdsB9Kgw07ZiuX7vwstebUN32qLnPhSp1dN3RHjdHBRehRc3EvB2zVVoacsCJJohICaKf4Tv7WEsi6aHTlj8OMKmBs4Lm3x",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCPkXOY147VVQDLHBheerkE=s300",
+        "createTime": "2026-09-30T19:26:04Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Skylight drywall repair - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPJhZx5JPkXPKrCS-YSoL02fWK1aN_ILGw4xph8",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796251762-ybcqxhep2h7.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/5sNSZMJChxIZMNBVC2ST4pG__E-RoTUMZEDja9kFeLT1yr52q9RS4CBVx9yM9Brk0ui79-Un207nci5jMA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPJhZx5JPkXPKrCS-YSoL02fWK1aN_ILGw4xph8=s300",
+        "createTime": "2026-09-30T19:26:04Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Skylight drywall repair - Port Credit, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "lakeview-1",
+      "sourceId": "07",
+      "neighbourhood": "Lakeview",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/lakeview-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796252233-8qkhr8fknt9.jpg",
+      "status": "ACCEPTED",
+      "sha256": "3650ec12a3d05edfb0ecae811d9323e245116e6a75b950038cf606774e182970",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5826574,
+        "longitude": -79.5706488,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDlO0XTSh_HhSOW2Li1K57a",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796252233-8qkhr8fknt9.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Obq0nwT6jvfxF-nENihfgJ901GDdaL1PJISB7A0cMQAdHF50sIifnz1d5sE5Vigu_uHp7_7KHnjpTFD5Zq-b7-hLWa787qywZMMs7SoeEOlJjY6LODUXkp1nu1vuL9xR3re65zcGvmyLzrz",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDlO0XTSh_HhSOW2Li1K57a=s300",
+        "createTime": "2026-09-30T19:26:07Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipPpzXcUAdnXjGvP7VwmkKqkVjr32ysomh6lGXqE",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796252233-8qkhr8fknt9.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/Jr7UTlSjcvn9i5EL9QjXRF2QDLk-CiqPjK3Rjx-ZPK8Gt5iGiTfVpBEbP9StkBNowXossX03XQeJiAxSZQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPpzXcUAdnXjGvP7VwmkKqkVjr32ysomh6lGXqE=s300",
+        "createTime": "2026-09-30T19:26:06Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "lakeview-2",
+      "sourceId": "01",
+      "neighbourhood": "Lakeview",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/lakeview-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796252550-s7qp3ywgf6h.jpg",
+      "status": "ACCEPTED",
+      "sha256": "cf31e1c71b782d9bdff3407157d190461b1ca4a350a0989f4cf9768c7050e698",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5826574,
+        "longitude": -79.5706488,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCDyz5bIhJWwaAjbvfFNLg_",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796252550-s7qp3ywgf6h.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Obct1h5fCbyRgibM_7lYoE2UxFM-8iS_LhR1WGZ2ne9i3S-2z59xpd4XnkIpLyZ8HlTSq5oe6_VwHfn0hQkkLZ6CouYeDGYSPeYXLo2BTeukEbs97L0nXqL8DqSItxs2DurzHEKtC4cEETi",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCDyz5bIhJWwaAjbvfFNLg_=s300",
+        "createTime": "2026-09-30T19:26:10Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMHCb2zkMJBdpu9NudnR3-X2TJ2DOtOd8hH5jhC",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796252550-s7qp3ywgf6h.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/_bODGUzZupni06mo2YtCdh3HL7Vuvp-0apV2w_ltYMfQCC-BQswwtn-V7BL5PfCMJhxuS7iiFrLxeUMWow=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMHCb2zkMJBdpu9NudnR3-X2TJ2DOtOd8hH5jhC=s300",
+        "createTime": "2026-09-30T19:26:09Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal - Lakeview, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "hurontario-1",
+      "sourceId": "18",
+      "neighbourhood": "Hurontario",
+      "number": 1,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/hurontario-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253008-3kb0afu62m2.jpg",
+      "status": "ACCEPTED",
+      "sha256": "1c6f0a93d01d24ca58ae56c4adff5de097667c26d518fccf7e48e393288099fb",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.61449,
+        "longitude": -79.66354,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://mapcarta.com/N13267426955"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhA2cq2W9nf0AbTr89BDgLjQ",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253008-3kb0afu62m2.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OboeDrzD4TJWz-vDj8gt_toTCkjtCgp54wbFHaGmTxrmxGze-Xue3lCVGnb5ujEk3WTczaccOn6ikvPNIiwvJIis2zDS_bSM5jnRY-qn6vEONm-yhjswBgcxL2AsDq6dVcaMgs-geaI0EAo",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhA2cq2W9nf0AbTr89BDgLjQ=s300",
+        "createTime": "2026-09-30T19:26:13Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNDoiQ3VnAY5G3hgK9zhuqtpMvTfaTITVKRQYGc",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253008-3kb0afu62m2.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/rV14MQoXAoHQ0VoGj8qOIpLS0HvpMFxD-_pnpVUsrqkAW756r0G2tVm63xH8GQyZQJm-l0SARwhhXcSIEw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNDoiQ3VnAY5G3hgK9zhuqtpMvTfaTITVKRQYGc=s300",
+        "createTime": "2026-09-30T19:26:12Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "hurontario-2",
+      "sourceId": "25",
+      "neighbourhood": "Hurontario",
+      "number": 2,
+      "service": "Interior painting",
+      "caption": "Interior painting - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/hurontario-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253435-wpy5wn8rzjq.jpg",
+      "status": "ACCEPTED",
+      "sha256": "f045d8a76c786acafbb904b151f7d5e21b90901dd7301a363043d2ce62628c86",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.61449,
+        "longitude": -79.66354,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://mapcarta.com/N13267426955"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhB-J-Mm2KCdbUyp5V4N4Myo",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253435-wpy5wn8rzjq.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaJxPp32_E0UPDbMYN3Qjnmlp_M2qgUQf9wvQIKszofeIvV5ucUONE17WgpVueiJMJ32eFyqvvQM7k1E_RXohXjUxlrkKKLECrFRH6RxWcYyhztrN4YGLIW_8399VAEiZltm4lPLDbIqvev",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhB-J-Mm2KCdbUyp5V4N4Myo=s300",
+        "createTime": "2026-09-30T19:26:16Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNtQHVaeWLxtaJuPnmp2_HegdhCsKLHAoi-M0TN",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253435-wpy5wn8rzjq.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/S4nVydC1XXUompcyySC8pDPTa5zFlfaF1dem2TJeYknBJ9qw5PtmAq0f-KixZINigh_4YK8U3OQseZraxA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNtQHVaeWLxtaJuPnmp2_HegdhCsKLHAoi-M0TN=s300",
+        "createTime": "2026-09-30T19:26:15Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Hurontario, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "sheridan-1",
+      "sourceId": "19",
+      "neighbourhood": "Sheridan",
+      "number": 1,
+      "service": "Drywall installation",
+      "caption": "Drywall installation - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/sheridan-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253871-lh53uan13w.jpg",
+      "status": "ACCEPTED",
+      "sha256": "8d26f2646dc76ca2b1d86569f60cfd94ed0ba742566792c0c3e59ac7b92a5640",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5299931,
+        "longitude": -79.6673026,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCATtKrDTUbji4wreWeMeQv",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253871-lh53uan13w.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaBtuxjPZYzLcSqSuJA5vinxm2DZHyRwgH6nUNkjhCCn6YVGJ73RO3pNr1Nz2H79GU4oxlf3zwoFSO_sJxjg0d7xAUf5zfX6Yu-pchYnfdbJccgMpfMyY6za0n2bS--4Kp4iR0EHQGKY2or",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCATtKrDTUbji4wreWeMeQv=s300",
+        "createTime": "2026-09-30T19:26:19Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipOsG4Qbyf-VT4YeDm6aNm7ZWHZIUOJhN-Qn_RG3",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796253871-lh53uan13w.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/_NZ9BBxcQ7VUvsRJzekIZkDbK8QRNuuNx_PwWgqvftusiF4MdpGoyfRlk5RcbnF_RECkHRNx9tXMb1W64A=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOsG4Qbyf-VT4YeDm6aNm7ZWHZIUOJhN-Qn_RG3=s300",
+        "createTime": "2026-09-30T19:26:19Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "sheridan-2",
+      "sourceId": "26",
+      "neighbourhood": "Sheridan",
+      "number": 2,
+      "service": "Interior painting",
+      "caption": "Interior painting - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/sheridan-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796254319-9m2empcmcyv.jpg",
+      "status": "ACCEPTED",
+      "sha256": "3972e9d6cf7a15fbb6d85d6922e006f9b9343809a700772643d835f390faa559",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5299931,
+        "longitude": -79.6673026,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDyvwMhXOWSARWfyCtFMaeL",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796254319-9m2empcmcyv.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYsmE4gyVpx2ADbT7UkMw2-_Z6AaLP44DXjJ_jT8cizk2kNerLwB3FJveZSBkahYfFZE9nHbxn59q-e3sXxlEBDTziJsieGgUYzZ0iaglXUzneId0puSthzk3OJH9tZDQzqK9JeKYKRWEu7",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDyvwMhXOWSARWfyCtFMaeL=s300",
+        "createTime": "2026-09-30T19:26:22Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMth1xtSpjtQ_iAeyh_Ads5hKqiVlIcimvETion",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796254319-9m2empcmcyv.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/D1iRFQOG-2Krv3lqCHY-GA1gdWfZeqB2f7Q0sA17ZCJVOLVgZ-Nc9miw37CGvn7NEoGU8f_gguUw0Odq9A=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMth1xtSpjtQ_iAeyh_Ads5hKqiVlIcimvETion=s300",
+        "createTime": "2026-09-30T19:26:21Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Sheridan, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "cooksville-1",
+      "sourceId": "24",
+      "neighbourhood": "Cooksville",
+      "number": 1,
+      "service": "Interior painting",
+      "caption": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/cooksville-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796254663-dc1ndv7s3up.jpg",
+      "status": "ACCEPTED",
+      "sha256": "b6dec2da8e2790ed8e303e903e3e8e0bec4f0c1bc5e2ea0440f31ca0742ce93f",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5802334,
+        "longitude": -79.6164078,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDqFtLfYm_cm8681ZZO5Sa4",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796254663-dc1ndv7s3up.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OapenR_lgT22PfNq06yd19yLZJlz-roCrPLSV6L8kRSAHSfSFJXjzBSfmNebIbtd1TcYvVMwdNFeFezn5iLoqMoLiKJY-snIIpxnkELRJ_gXvUjIie3bdIecFAdS3QyTYMJodlmVSbDA54D",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDqFtLfYm_cm8681ZZO5Sa4=s300",
+        "createTime": "2026-09-30T19:26:25Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipNR0aD1JPc26Tdj1FM0mmz0EP-6STBw2VSsaXSG",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796254663-dc1ndv7s3up.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/6sWji9QuEpFMPkx5cgsP1UrsBG54E4M8EvZjDXLCqpmclIA02MNRH215pXaF7h3BSqujk7bb780Fuli_LA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNR0aD1JPc26Tdj1FM0mmz0EP-6STBw2VSsaXSG=s300",
+        "createTime": "2026-09-30T19:26:24Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "cooksville-2",
+      "sourceId": "21",
+      "neighbourhood": "Cooksville",
+      "number": 2,
+      "service": "Interior painting",
+      "caption": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/cooksville-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255012-i1ghmx05x3p.jpg",
+      "status": "ACCEPTED",
+      "sha256": "f93cdad0c5961326225d0d6b664fba0ab65efb94c9fed8b562de067655b76535",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.5802334,
+        "longitude": -79.6164078,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://www.mapofmississauga.com/category/neighbourhoods/"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhDR5AGhtTPszXbxv8MRDOYs",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255012-i1ghmx05x3p.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObxNa286u_Alofcjd2ogbC647ymN83kVzz1pNN1YYpi4O_Ozf9cU8JwFDsKlV7_4gD13CgqeWtngSHHmv-rJjssTtc7F_ZlrWvXAg3QsOiRKZrGA4bMi0WYGDv26rD49ge_vxphGNPSb49_",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDR5AGhtTPszXbxv8MRDOYs=s300",
+        "createTime": "2026-09-30T19:26:28Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipN_V-w7t-PekIeBoDQfsLOcO5mFCWWiNWS7vQdv",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255012-i1ghmx05x3p.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/mqZ3VqXOWK_yO7ZAbp38zRY4F3GR85oNuwNMA831ZoKkqOTIJrOqbEpWMWBYNzKYPLzidtrULHyetB5XGw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipN_V-w7t-PekIeBoDQfsLOcO5mFCWWiNWS7vQdv=s300",
+        "createTime": "2026-09-30T19:26:27Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Cooksville, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "mineola-1",
+      "sourceId": "27",
+      "neighbourhood": "Mineola",
+      "number": 1,
+      "service": "Interior painting",
+      "caption": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/mineola-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255338-cxs9435xujw.jpg",
+      "status": "ACCEPTED",
+      "sha256": "ef598310d7f0b1336ce1ceb93dad305246808e959a224d4965e22a804a645ea4",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.56175,
+        "longitude": -79.59074,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://mapcarta.com/N13241090853"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhBRqAkpKloXNaY9vNeDa1Jt",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255338-cxs9435xujw.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OamU0y5PUqwn1FBiKn0fLk6L_HKo52mF5Os-kC7G7hwXBin-OJpdrmo_8RXS8YgnXp7JytGKdmAtzEQkN38eOIkMQIOceo5ueIgyWQGSPsNWCveMem_sRYHyvKMoGFmAkXyhUYZOOwehd0Q",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBRqAkpKloXNaY9vNeDa1Jt=s300",
+        "createTime": "2026-09-30T19:26:31Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipObVJLIcArCgNaohlHFjW3gTa36MMJwg0sQ0xq6",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255338-cxs9435xujw.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/c_yS-uvKq6ilxvW2wZYNxNwvbkEvT8yAE6yfsBxPThxt4A4WkoL2lPTNevUBpZ_rJRGlU_3WKa9p9hIHLg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipObVJLIcArCgNaohlHFjW3gTa36MMJwg0sQ0xq6=s300",
+        "createTime": "2026-09-30T19:26:30Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    },
+    {
+      "id": "mineola-2",
+      "sourceId": "23",
+      "neighbourhood": "Mineola",
+      "number": 2,
+      "service": "Interior painting",
+      "caption": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location.",
+      "category": "ADDITIONAL",
+      "imagePath": "images/mineola-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255692-1y92mcm3e0q.jpg",
+      "status": "ACCEPTED",
+      "sha256": "0bca369304932a14099b80a9dd60805e7e71f6fb1129f72084acacf275ff9800",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "geo": {
+        "latitude": 43.56175,
+        "longitude": -79.59074,
+        "meaning": "Neighbourhood service-area reference; not a photo capture location",
+        "source": "https://mapcarta.com/N13241090853"
+      },
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/CIABIhCAHFLzW9RyMFIjsDcGnHyJ",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255692-1y92mcm3e0q.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZjkumgZs2Xm5n3mTYYLmFgufBCUyaY8BkVYHoEaJNij1MuCStrR1862udBOqSNicwuir7DEwcBud1fq3mhInOZrFYXL5sIKdo-lqS0EGo3mNbtdWSZ-J6Ia7wHFkfFmVfC44tAA2EahbvS",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCAHFLzW9RyMFIjsDcGnHyJ=s300",
+        "createTime": "2026-09-30T19:26:33Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/5223601481889907889/media/AF1QipMu6sNAyIcGMoz6xVVb4FS9cCHJI6RSVo7a53WD",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fmississauga-geotagged-30%2F1790796255692-1y92mcm3e0q.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/AovXpU7vDdxhJcsUk4Jkmgcw-Nglk73KJl7NcWOcBSzDZKzmcsQqNfRJKpA7afq8ksEsJf9gdZF7GHD8VA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMu6sNAyIcGMoz6xVVb4FS9cCHJI6RSVo7a53WD=s300",
+        "createTime": "2026-09-30T19:26:33Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting - Mineola, Mississauga. EPF Pro Services. AI-generated promotional illustration. Geotag represents the neighbourhood service area, not a photographed job location."
+      }
+    }
+  ]
+}

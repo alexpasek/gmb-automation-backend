@@ -3,3 +3,8 @@ node_modules
 .DS_Store
 dist
 /.env
+
+# Local campaign export bundles duplicate the versioned campaign assets.
+/campaigns/*.zip
+__pycache__/
+*.py[cod]

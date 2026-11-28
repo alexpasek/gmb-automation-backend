@@ -1,0 +1,303 @@
+[
+  {
+    "i": 1,
+    "city": "Mississauga",
+    "room": "living room with ivory sofa and oak flooring",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic living room with ivory sofa and oak flooring. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims.",
+    "source": "/Users/alex/.codex/generated_images/01a21fb3-dadd-7e70-a9cc-40b791e2496d/exec-bad046c7-881f-4043-a851-ec0ca4a42fd4.png"
+  },
+  {
+    "i": 2,
+    "city": "GTA",
+    "room": "living room with ivory sofa and oak flooring",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic living room with ivory sofa and oak flooring. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 3,
+    "city": "Burlington",
+    "room": "living room with ivory sofa and oak flooring",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic living room with ivory sofa and oak flooring. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 4,
+    "city": "Oakville",
+    "room": "living room with ivory sofa and oak flooring",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic living room with ivory sofa and oak flooring. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 5,
+    "city": "Toronto",
+    "room": "living room with ivory sofa and oak flooring",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic living room with ivory sofa and oak flooring. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 6,
+    "city": "Mississauga",
+    "room": "dining room with walnut table and linen chairs",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic dining room with walnut table and linen chairs. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 7,
+    "city": "GTA",
+    "room": "dining room with walnut table and linen chairs",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic dining room with walnut table and linen chairs. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 8,
+    "city": "Burlington",
+    "room": "dining room with walnut table and linen chairs",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic dining room with walnut table and linen chairs. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 9,
+    "city": "Oakville",
+    "room": "dining room with walnut table and linen chairs",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic dining room with walnut table and linen chairs. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 10,
+    "city": "Toronto",
+    "room": "dining room with walnut table and linen chairs",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic dining room with walnut table and linen chairs. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 11,
+    "city": "Mississauga",
+    "room": "serene bedroom with upholstered bed and soft blue accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic serene bedroom with upholstered bed and soft blue accents. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 12,
+    "city": "GTA",
+    "room": "serene bedroom with upholstered bed and soft blue accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic serene bedroom with upholstered bed and soft blue accents. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 13,
+    "city": "Burlington",
+    "room": "serene bedroom with upholstered bed and soft blue accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic serene bedroom with upholstered bed and soft blue accents. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 14,
+    "city": "Oakville",
+    "room": "serene bedroom with upholstered bed and soft blue accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic serene bedroom with upholstered bed and soft blue accents. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 15,
+    "city": "Toronto",
+    "room": "serene bedroom with upholstered bed and soft blue accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic serene bedroom with upholstered bed and soft blue accents. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 16,
+    "city": "Mississauga",
+    "room": "open-plan kitchen with warm wood cabinets and stone island",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic open-plan kitchen with warm wood cabinets and stone island. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 17,
+    "city": "GTA",
+    "room": "open-plan kitchen with warm wood cabinets and stone island",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic open-plan kitchen with warm wood cabinets and stone island. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 18,
+    "city": "Burlington",
+    "room": "open-plan kitchen with warm wood cabinets and stone island",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic open-plan kitchen with warm wood cabinets and stone island. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 19,
+    "city": "Oakville",
+    "room": "open-plan kitchen with warm wood cabinets and stone island",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic open-plan kitchen with warm wood cabinets and stone island. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 20,
+    "city": "Toronto",
+    "room": "open-plan kitchen with warm wood cabinets and stone island",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic open-plan kitchen with warm wood cabinets and stone island. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 21,
+    "city": "Mississauga",
+    "room": "family room with sectional sofa and built-in shelves",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic family room with sectional sofa and built-in shelves. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 22,
+    "city": "GTA",
+    "room": "family room with sectional sofa and built-in shelves",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic family room with sectional sofa and built-in shelves. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 23,
+    "city": "Burlington",
+    "room": "family room with sectional sofa and built-in shelves",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic family room with sectional sofa and built-in shelves. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 24,
+    "city": "Oakville",
+    "room": "family room with sectional sofa and built-in shelves",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic family room with sectional sofa and built-in shelves. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 25,
+    "city": "Toronto",
+    "room": "family room with sectional sofa and built-in shelves",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic family room with sectional sofa and built-in shelves. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 26,
+    "city": "Mississauga",
+    "room": "bright home office with oak desk and pale sage accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic bright home office with oak desk and pale sage accents. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 27,
+    "city": "GTA",
+    "room": "bright home office with oak desk and pale sage accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic bright home office with oak desk and pale sage accents. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 28,
+    "city": "Burlington",
+    "room": "bright home office with oak desk and pale sage accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic bright home office with oak desk and pale sage accents. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 29,
+    "city": "Oakville",
+    "room": "bright home office with oak desk and pale sage accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic bright home office with oak desk and pale sage accents. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 30,
+    "city": "Toronto",
+    "room": "bright home office with oak desk and pale sage accents",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic bright home office with oak desk and pale sage accents. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 31,
+    "city": "Mississauga",
+    "room": "condo living room with large windows and cream sofa",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic condo living room with large windows and cream sofa. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 32,
+    "city": "GTA",
+    "room": "condo living room with large windows and cream sofa",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic condo living room with large windows and cream sofa. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 33,
+    "city": "Burlington",
+    "room": "condo living room with large windows and cream sofa",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic condo living room with large windows and cream sofa. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 34,
+    "city": "Oakville",
+    "room": "condo living room with large windows and cream sofa",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic condo living room with large windows and cream sofa. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 35,
+    "city": "Toronto",
+    "room": "condo living room with large windows and cream sofa",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic condo living room with large windows and cream sofa. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 36,
+    "city": "Mississauga",
+    "room": "entryway with slim console and understated pendant",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic entryway with slim console and understated pendant. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 37,
+    "city": "GTA",
+    "room": "entryway with slim console and understated pendant",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic entryway with slim console and understated pendant. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 38,
+    "city": "Burlington",
+    "room": "entryway with slim console and understated pendant",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic entryway with slim console and understated pendant. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 39,
+    "city": "Oakville",
+    "room": "entryway with slim console and understated pendant",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic entryway with slim console and understated pendant. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 40,
+    "city": "Toronto",
+    "room": "entryway with slim console and understated pendant",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic entryway with slim console and understated pendant. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 41,
+    "city": "Mississauga",
+    "room": "cosy basement lounge with recessed lights and warm neutral furniture",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic cosy basement lounge with recessed lights and warm neutral furniture. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 42,
+    "city": "GTA",
+    "room": "cosy basement lounge with recessed lights and warm neutral furniture",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic cosy basement lounge with recessed lights and warm neutral furniture. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 43,
+    "city": "Burlington",
+    "room": "cosy basement lounge with recessed lights and warm neutral furniture",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic cosy basement lounge with recessed lights and warm neutral furniture. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 44,
+    "city": "Oakville",
+    "room": "cosy basement lounge with recessed lights and warm neutral furniture",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic cosy basement lounge with recessed lights and warm neutral furniture. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 45,
+    "city": "Toronto",
+    "room": "cosy basement lounge with recessed lights and warm neutral furniture",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic cosy basement lounge with recessed lights and warm neutral furniture. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 46,
+    "city": "Mississauga",
+    "room": "airy sitting room with two armchairs and a picture window",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Mississauga, Ontario. Aspirational photorealistic airy sitting room with two armchairs and a picture window. Distinct warm minimalist styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Mississauga\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 47,
+    "city": "GTA",
+    "room": "airy sitting room with two armchairs and a picture window",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving GTA, Ontario. Aspirational photorealistic airy sitting room with two armchairs and a picture window. Distinct transitional elegant styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"GTA\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 48,
+    "city": "Burlington",
+    "room": "airy sitting room with two armchairs and a picture window",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Burlington, Ontario. Aspirational photorealistic airy sitting room with two armchairs and a picture window. Distinct contemporary lakeside styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Burlington\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 49,
+    "city": "Oakville",
+    "room": "airy sitting room with two armchairs and a picture window",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Oakville, Ontario. Aspirational photorealistic airy sitting room with two armchairs and a picture window. Distinct refined modern styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Oakville\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  },
+  {
+    "i": 50,
+    "city": "Toronto",
+    "room": "airy sitting room with two armchairs and a picture window",
+    "prompt": "Use case: ads-marketing. Create one polished landscape 3:2 marketing image for popcorn ceiling removal serving Toronto, Ontario. Aspirational photorealistic airy sitting room with two armchairs and a picture window. Distinct urban contemporary styling. Beautiful flat smooth white ceiling is the main subject occupying upper 45% of frame. Realistic architectural editorial photograph, beautiful natural light, tasteful decor and excellent composition. Restrained navy typography reads exactly \"SMOOTH CEILINGS\" and below \"Toronto\". No other text, logos, watermarks, people, tools or before-after panels. This is an aspirational interior, no completed-project claims."
+  }
+]

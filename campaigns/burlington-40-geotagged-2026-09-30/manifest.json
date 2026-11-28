@@ -1,0 +1,2607 @@
+{
+  "profileId": "profile-116118369255335894193-13216164164076789103",
+  "businessName": "Popcorn Ceiling removal Burlington",
+  "coverageSource": "https://burlingtonneighbourhoods.com/map-of-burlington/",
+  "photos": [
+    {
+      "id": "aldershot-1",
+      "neighbourhood": "Aldershot",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Aldershot, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Aldershot Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.31498,
+        "longitude": -79.84613,
+        "referencePoint": "Aldershot",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/aldershot/",
+        "mapSource": "https://www.google.com/maps/place/Aldershot+Park/@43.3149758,-79.8461303,15z/data=!4m5!3m4!1s0x0:0xb308b43f570ccf76!8m2!3d43.3149758!4d-79.8461303"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-aldershot-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799707234-h5f8kc6haf.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "9f2ca3336c222c6a39edbdea3d2f71d157a6a7676cfe7e54063f21fc1791aac4",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/01.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhATzUawIxpZdSISjl36UHPp",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799707234-h5f8kc6haf.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZgQcB4TdXrCcKkftUamY0sV-sb8i5yGAJNbZIxdWcadCuraARA6Ya5IwDDGwQf9-_mLCoJBa9NCnzIzt-5CS4oQkULDFi6v-4Hz8f0n5RG8OkCSpFmPoAznPFALRNehfC696yQoiAwE-hd",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhATzUawIxpZdSISjl36UHPp=s300",
+        "createTime": "2026-09-30T20:23:24Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Aldershot, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipO9_cpGMJjgIVFNQB7BRTA6tIlf1YoXr4E-5kPb",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799707234-h5f8kc6haf.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/INpSVRp6X5oO0zYdAoaOuILA4GxFtWnt5mClQqQf_Z7nmAepA2Po9aHqkOGE7p_NRPO4Gm3801XFfWp0DQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipO9_cpGMJjgIVFNQB7BRTA6tIlf1YoXr4E-5kPb=s300",
+        "createTime": "2026-09-30T20:23:23Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Aldershot, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "aldershot-2",
+      "neighbourhood": "Aldershot",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation for homeowners in Aldershot, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Aldershot Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/drywall-installation/",
+      "geo": {
+        "latitude": 43.31498,
+        "longitude": -79.84613,
+        "referencePoint": "Aldershot",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/aldershot/",
+        "mapSource": "https://www.google.com/maps/place/Aldershot+Park/@43.3149758,-79.8461303,15z/data=!4m5!3m4!1s0x0:0xb308b43f570ccf76!8m2!3d43.3149758!4d-79.8461303"
+      },
+      "imagePath": "images/drywall-installation-aldershot-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799708077-2qgwkdcq3id.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "94aa27a9ebaaf1164c4e3594392777b35cdd5cec62906132f92c71569be4b599",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/12.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDkS63xjNfD9Uyykte4lKyP",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799708077-2qgwkdcq3id.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObNIa19BfskeUczuHmqXxCSm2s1p_zahsAUWD7LRBSiIk2OoaKCF3Eeex1WvDMTps0UmTYraMVSmxCtfZ5M75uj--C1dEODlGjCrJN5gcFzlv5sijMH7H1-O08mrNNotN0yL1A7jHUtosOg",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDkS63xjNfD9Uyykte4lKyP=s300",
+        "createTime": "2026-09-30T20:23:27Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Aldershot, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipMwMNno6Zd8rK66uBOQ81Va75RK5plhM5le0c9K",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799708077-2qgwkdcq3id.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/fMIklwUsBC9DL7Pgxy_xQLu3SKC57xe-x-cS2Ydni2MhqiBRR0m9RtHKhulkc2prmRhlY0MpeVe_ctCNXQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMwMNno6Zd8rK66uBOQ81Va75RK5plhM5le0c9K=s300",
+        "createTime": "2026-09-30T20:23:26Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Aldershot, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "alton-village-1",
+      "neighbourhood": "Alton Village",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Alton Village, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Alton Village Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.39918,
+        "longitude": -79.81814,
+        "referencePoint": "Norton Community",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/alton-village/",
+        "mapSource": "https://www.google.com/maps/place/Norton+Park/@43.3991759,-79.8181398,15z/data=!4m5!3m4!1s0x0:0xd26fd7ea3cfadf49!8m2!3d43.3991759!4d-79.8181398"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-alton-village-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799708508-eaxdiojiq95.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "19d62162ab974db99f6142ce08b4a0b5c78907c8f9027d898829540cb96defc4",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/07.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhBwsNxgOf_TPVfG5uxw2fYe",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799708508-eaxdiojiq95.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYGje6trjILbHrCzzCdYDLImDHjuaDboVDzVZ2KkaIPq3ck9Yeujxz-gdYqS4p4AVZxXvEa_T9nvZSBc2NrpjBAV9M7Tw9pFoBC0XRuwRz96qWFehlzCp4_a04GAyCNyhZzb3blbmdFnZcu",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBwsNxgOf_TPVfG5uxw2fYe=s300",
+        "createTime": "2026-09-30T20:23:30Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Alton Village, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipN1HJLdrQnMng_0xNtx29RQTUiBz1Wc1E7ZMSGG",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799708508-eaxdiojiq95.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/LluZAju6FHxZoZe438YftKf-4WQDQ_4tGJxPeD8ICKo_mZbnSKrj3vRAPJfeNc_Yz5S3z-poSIB_TB3-tA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipN1HJLdrQnMng_0xNtx29RQTUiBz1Wc1E7ZMSGG=s300",
+        "createTime": "2026-09-30T20:23:29Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Alton Village, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "alton-village-2",
+      "neighbourhood": "Alton Village",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation for homeowners in Alton Village, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Alton Village Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/drywall-installation/",
+      "geo": {
+        "latitude": 43.39918,
+        "longitude": -79.81814,
+        "referencePoint": "Norton Community",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/alton-village/",
+        "mapSource": "https://www.google.com/maps/place/Norton+Park/@43.3991759,-79.8181398,15z/data=!4m5!3m4!1s0x0:0xd26fd7ea3cfadf49!8m2!3d43.3991759!4d-79.8181398"
+      },
+      "imagePath": "images/drywall-installation-alton-village-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799709017-mt5e6qlwip.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "81f21ce35d470611c582cf214cd79b43569e027a8468e527282ea07a03e7d592",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/20.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDUkCu91pjCXz4ORU7tzEy6",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799709017-mt5e6qlwip.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZ6SJHkEVGtQcf6vAYhlQUCv7AIn1uVs4Q6xngEc8dvkMCjWZXo8XRjWhwWUjuyoGCQk4k8zXY_YYBVFJ9nr3_jCgeXhX2qh4YcCV4GC9NUt6NB_d0o5tI43dp_jWa92cOskbEhXFBWKJes",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDUkCu91pjCXz4ORU7tzEy6=s300",
+        "createTime": "2026-09-30T20:23:33Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Alton Village, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipNOOAWffG8SgEnwBmJgMun5a26lkfvhHAGOCYat",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799709017-mt5e6qlwip.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/vQvmNlKW5DfHHH68p2FSGWsBfBZSVr7MgwfPr5e78QQDzALi3F-O1sDbY4R0OCttZWtKsEWbh1SIXZ25gg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNOOAWffG8SgEnwBmJgMun5a26lkfvhHAGOCYat=s300",
+        "createTime": "2026-09-30T20:23:32Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Alton Village, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "brant-hills-1",
+      "neighbourhood": "Brant Hills",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Brant Hills, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Brant Hills Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.36375,
+        "longitude": -79.84502,
+        "referencePoint": "Brant Hills",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/brant-hills/",
+        "mapSource": "https://www.google.com/maps/place/Brant+Hills+Park/@43.363749,-79.8450175,15z/data=!4m2!3m1!1s0x0:0x756b1daa164ce650?ved=2ahUKEwjexrjQgOHfAhUq4YMKHRwSCUkQ_BIwCnoECAUQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-brant-hills-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799709933-wbz30vn0tw.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "eadd1b1998cff3e2a3815464be8b8cb05063384a4e9ab50725283a124bdbe6f5",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/05.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhAcfA5QTO6yrLEFnNMaytHa",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799709933-wbz30vn0tw.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYIkfB7ZG2Ag7WbqahHBDVXZR7i1KzTBkDAM8ctQFFI9L0-EmI6Dp-Eiz1_KJ8AOSrB9BKwYwdBZ2V0itWGySDTGJHom38k2emCDK5KL144ZjDwos9MK9YS-g21FghOt26siqOjxulxDzsV",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAcfA5QTO6yrLEFnNMaytHa=s300",
+        "createTime": "2026-09-30T20:23:35Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Brant Hills, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipO6OJfN4PhSb6SZe6y2n6QW20-C2kYFOZ5hm4Ca",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799709933-wbz30vn0tw.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/aJNz2d_yumZUk1b-JjNdwhKVGI6xjzxdGGaNpevAmt7_jWU67-R_qBCU-OgUBHkclROw9SDsffIN9SmDNQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipO6OJfN4PhSb6SZe6y2n6QW20-C2kYFOZ5hm4Ca=s300",
+        "createTime": "2026-09-30T20:23:35Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Brant Hills, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "brant-hills-2",
+      "neighbourhood": "Brant Hills",
+      "number": 2,
+      "service": "Interior painting",
+      "caption": "Interior painting for homeowners in Brant Hills, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Interior painting Burlington",
+        "Wall and trim painting",
+        "Brant Hills Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/interior-painting/",
+      "geo": {
+        "latitude": 43.36375,
+        "longitude": -79.84502,
+        "referencePoint": "Brant Hills",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/brant-hills/",
+        "mapSource": "https://www.google.com/maps/place/Brant+Hills+Park/@43.363749,-79.8450175,15z/data=!4m2!3m1!1s0x0:0x756b1daa164ce650?ved=2ahUKEwjexrjQgOHfAhUq4YMKHRwSCUkQ_BIwCnoECAUQCA"
+      },
+      "imagePath": "images/interior-painting-brant-hills-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799710857-jmn2ffouc4e.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "3c9d3d88381d5d41ba11e72c6781a4d2478d36474ab85b65e09dee6306490f42",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/24.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhBEzP3uLOv2F9OujwePZb-w",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799710857-jmn2ffouc4e.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYZ83rgzgEsHYOO1Z3anJuq0_5JHglmO7_eAOz2QWf93yPuBaKSXZke0CgidoGZ5ZUSPsX3E4HF3aGs1N7uw2eB0lu2J0vO951F4kNPeYxEhciz_IhmHH2qj6yV2oHnv2wYI089JR42FBFA",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBEzP3uLOv2F9OujwePZb-w=s300",
+        "createTime": "2026-09-30T20:23:38Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting for homeowners in Brant Hills, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipMFqK-ams5AQjp_zZ82fN3nQOnfEt1dB2zwsIhb",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799710857-jmn2ffouc4e.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/JDPLF7UsA6ndnaXl4l_Y419kArGdBAveX2_hsesp2iokashxNs9WgMHL0xQsibCpXLSd6-Q8DFNhU41BYQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMFqK-ams5AQjp_zZ82fN3nQOnfEt1dB2zwsIhb=s300",
+        "createTime": "2026-09-30T20:23:37Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting for homeowners in Brant Hills, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "downtown-burlington-1",
+      "neighbourhood": "Downtown Burlington",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Downtown Burlington, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Downtown Burlington Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.32142,
+        "longitude": -79.7989,
+        "referencePoint": "Spencer Smith",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/central/",
+        "mapSource": "https://www.google.com/maps/place/Spencer+Smith+Park/@43.32142,-79.798897,15z/data=!4m5!3m4!1s0x0:0x2c35af2005ebe3b9!8m2!3d43.32142!4d-79.798897"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-central-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799712087-dfmawkoxjo8.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "87b7a4ec4c152796afed822f7dfbf3325927852ab61eb0fc4148964e71f33be6",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/04.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDRE72xeDbALQRu1VThzybK",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799712087-dfmawkoxjo8.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObaW_TSE8UPXQv6CEmug_mDc3o8cjxuMg39OWUui2tvnAy4_Y7BhYJP93jNQzybCbluOJCJ_gD31Wcu4aHG-irhBO1epA0rVdYIfcJU1LPulg-fj9Ihia9DOakoD9KQqOi-FrG-iXNv_J23",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDRE72xeDbALQRu1VThzybK=s300",
+        "createTime": "2026-09-30T20:23:40Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Downtown Burlington, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPos6kU8yl7gdg7O5IUxjPgrq8db89-4DzAluda",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799712087-dfmawkoxjo8.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/HplLgSiBkm4phM3zh-eqN3urmjajRVLTaCM1AgxY65BioAJwzkWdjRcjXPEhhzstbpeiUVxKZqlHhQV2mQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPos6kU8yl7gdg7O5IUxjPgrq8db89-4DzAluda=s300",
+        "createTime": "2026-09-30T20:23:40Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Downtown Burlington, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "downtown-burlington-2",
+      "neighbourhood": "Downtown Burlington",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation for homeowners in Downtown Burlington, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Downtown Burlington Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/drywall-installation/",
+      "geo": {
+        "latitude": 43.32142,
+        "longitude": -79.7989,
+        "referencePoint": "Spencer Smith",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/central/",
+        "mapSource": "https://www.google.com/maps/place/Spencer+Smith+Park/@43.32142,-79.798897,15z/data=!4m5!3m4!1s0x0:0x2c35af2005ebe3b9!8m2!3d43.32142!4d-79.798897"
+      },
+      "imagePath": "images/drywall-installation-central-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799712963-qzlmcwwzp3g.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "12d517fa5fb2b173c98c3518c669d7e6a121933145ec5cb0fbd7184d4bb0363c",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/18.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhBP3dPEc0elhNdT_N-AtpdK",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799712963-qzlmcwwzp3g.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYBUj5FyhzqSqDs1vtlA40jmmGhd9VWpnl192gYmqs8jMKJuuRebSBvTr-RxvTEcrEG0TbKJDJ76kW2oH6DGPrUjYMW0rhixNxkSL-G9NsW4zL54Kj7xPMRa7V3hmwKNcfGgq_c90DlYhmb",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBP3dPEc0elhNdT_N-AtpdK=s300",
+        "createTime": "2026-09-30T20:23:44Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Downtown Burlington, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOx59S_J3Lai8U7CXXgojwG3Uq_0VMG-I5UJd4d",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799712963-qzlmcwwzp3g.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/Le7XGl5Z8sCK7WPp1DaVHlBq5NrYA_n4yqPQhnJlSwdbINCnayPtKZgeAhrE6N9-6aSYERq0bKiYyldP4A=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOx59S_J3Lai8U7CXXgojwG3Uq_0VMG-I5UJd4d=s300",
+        "createTime": "2026-09-30T20:23:43Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Downtown Burlington, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "corporate-1",
+      "neighbourhood": "Corporate",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Corporate, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Corporate Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.39106,
+        "longitude": -79.77883,
+        "referencePoint": "Lampman",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/corporate/",
+        "mapSource": "https://www.google.com/maps/place/Lampman+Park/@43.391064,-79.7788313,15z/data=!4m2!3m1!1s0x0:0x285feabd54dcc06d?ved=2ahUKEwj_7O2zhuHfAhVOtIMKHcObBQwQ_BIwDnoECAUQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-corporate-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799713746-io0vhcnfw5g.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "963007312974d700cc77784cf3996d682ac3584ef89ce9776294a641997771b9",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-0086e88f-918a-4fde-920f-7ff29d104620.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhBf-KgBgVheFgVrYltCG6Pt",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799713746-io0vhcnfw5g.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Oara8MPmg8a2k57YoYatv_sR1Iff0D8E5UD74jZdV5tQtIuT6dSEDPBn-27ajAzQExEOz9NdwiTKRRxnq6hD2I9wNjP1CJDFbFn0nB27SrAwMKTAYtcKUEKdfC1PLjbyhfmRUWsdP5Q8Xrr",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBf-KgBgVheFgVrYltCG6Pt=s300",
+        "createTime": "2026-09-30T20:23:46Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Corporate, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPfuTxGoxFB_7atABaDRO1gJ6bn1kWYxARI-EhF",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799713746-io0vhcnfw5g.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/1oMcUXjH9jPygt9tkUBMHrLUIJwlkMq8TAlZ3FCFSctGSfMqYo91yKyEQXMaV-3csFw-DyWeHjCfuAtdrQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPfuTxGoxFB_7atABaDRO1gJ6bn1kWYxARI-EhF=s300",
+        "createTime": "2026-09-30T20:23:46Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Corporate, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "corporate-2",
+      "neighbourhood": "Corporate",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Corporate, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Corporate Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.39106,
+        "longitude": -79.77883,
+        "referencePoint": "Lampman",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/corporate/",
+        "mapSource": "https://www.google.com/maps/place/Lampman+Park/@43.391064,-79.7788313,15z/data=!4m2!3m1!1s0x0:0x285feabd54dcc06d?ved=2ahUKEwj_7O2zhuHfAhVOtIMKHcObBQwQ_BIwDnoECAUQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-corporate-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799714030-sw9nxzauvu.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "d651ee25a6247a1e942887a8c4457b5de69662f1bcea2231fb20e0ffa2b8dfb6",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-17ee2831-8464-4795-a88b-3fb5d71069d8.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhAdcK0yY2Gq2Q_ZJgi6PonI",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799714030-sw9nxzauvu.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZdzTtRBV9LW2y7cHmn9HH_qOiZaIyS5M7Fp5Px_rPB9Ob62NqYMags5JlI2vkwZRn3WbueTiHKGXSz2g_5zzHPrn1BwXALY2j5-pri2JYVfNg6G0EugQRfzle5OSmJv7XE38-QcC-n6GYB",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAdcK0yY2Gq2Q_ZJgi6PonI=s300",
+        "createTime": "2026-09-30T20:23:49Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Corporate, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipMFrxTQX_yPu8OlIwac1BH71tyLEYnRPSJsOCB_",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799714030-sw9nxzauvu.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/YhimEtUyAHFW3VE71vBlaVqf40Y5Jw2EVhfN4y14-oE9uVgWpJDBn0egfg0DfgjyfwZqe34SRSBenYqfjA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMFrxTQX_yPu8OlIwac1BH71tyLEYnRPSJsOCB_=s300",
+        "createTime": "2026-09-30T20:23:49Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Corporate, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "dynes-1",
+      "neighbourhood": "Dynes",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Dynes, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Dynes Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.34882,
+        "longitude": -79.78207,
+        "referencePoint": "Cumberland",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/dynes/",
+        "mapSource": "https://www.google.com/maps/place/Cumberland+Park/@43.348816,-79.7820743,15z/data=!4m2!3m1!1s0x0:0xacece76d1a36c8f5?ved=2ahUKEwip9Lm9h-HfAhUG4YMKHQA-Am4Q_BIwDnoECAYQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-dynes-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799714652-6x3jzfyp2xs.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "b83c4e46726754c282cb23e7d03b114be7d5918317cca183b33c825b26fb5ea9",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-2afa0a0d-6d1f-4498-b893-e208eca07270.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDUjkBHGz4T9x4I4zXhFfCG",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799714652-6x3jzfyp2xs.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Oa6q7eJlOa2sn_gAqJfVAVZWIOtRFZ8Ecs2qW8D6tx3TOYJZr4tY6e0BLQmynPTnSXDRdxnf3sar1e0pQMBLP3UX1itm2unjRgyghH91gkSSZ_Vzt2gylYsnQ_lkYv6B2UyNwKyOlRKam0s",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDUjkBHGz4T9x4I4zXhFfCG=s300",
+        "createTime": "2026-09-30T20:23:52Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Dynes, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipMnS2sKkcYeY9xDe16UrNF1_G9osmA4fDyEQKcu",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799714652-6x3jzfyp2xs.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/z7nt835mIzIcIM5wZrdkKlT6EU-ejxSZDthfFRHZ28sK5sXU8A27SI7rtSw_P3mD-_mqtT6Pir6-FqXNdQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMnS2sKkcYeY9xDe16UrNF1_G9osmA4fDyEQKcu=s300",
+        "createTime": "2026-09-30T20:23:51Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Dynes, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "dynes-2",
+      "neighbourhood": "Dynes",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Dynes, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Dynes Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.34882,
+        "longitude": -79.78207,
+        "referencePoint": "Cumberland",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/dynes/",
+        "mapSource": "https://www.google.com/maps/place/Cumberland+Park/@43.348816,-79.7820743,15z/data=!4m2!3m1!1s0x0:0xacece76d1a36c8f5?ved=2ahUKEwip9Lm9h-HfAhUG4YMKHQA-Am4Q_BIwDnoECAYQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-dynes-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799715057-ld09fwbyibg.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "777c1b849c13b7d3daa6433ff6c9ae859b7a2c96f1fbbcc1937f5a42607defab",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-ac0ddb14-2496-4cc9-9674-78886460e07b.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhB8rsEKo1H6dWwyx6Nv9k7I",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799715057-ld09fwbyibg.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZAiXwGF-0_u5l8gRxPqgN5loIbCLeUSrjZjrPbkcDOInYQAzrgJgqgjbJDfvZNesvCg3QKS0CIvVC4YwnIFrlTT-jQ9ayabiFuab9mbE_hl4d9ZUK7FSBWF2wH3975ODZeE17guzPOMtbx",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhB8rsEKo1H6dWwyx6Nv9k7I=s300",
+        "createTime": "2026-09-30T20:23:54Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Dynes, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipN1argnzu7RemU3DMiPMiaXy06QAj4JphZ6SEMj",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799715057-ld09fwbyibg.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/HrseZPYH3dmT3cUcRKYEaQL08E4FNf0zRiMABVnvdxvcu43PqEwXy5IEkR6PZPrqdGwGDG_5lFBVr-sJMg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipN1argnzu7RemU3DMiPMiaXy06QAj4JphZ6SEMj=s300",
+        "createTime": "2026-09-30T20:23:54Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Dynes, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "elizabeth-gardens-1",
+      "neighbourhood": "Elizabeth Gardens",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Elizabeth Gardens, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Elizabeth Gardens Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.36888,
+        "longitude": -79.73473,
+        "referencePoint": "Skyway",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/elizabeth-gardens/",
+        "mapSource": "https://www.google.com/maps/place/Skyway+Park,+Burlington,+ON/@43.3690102,-79.736426,17z/data=!3m1!4b1!4m5!3m4!1s0x882b5e2c9d05b27d:0xbee91cd1c5a3ecbb!8m2!3d43.3688799!4d-79.7347296"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-elizabeth-gardens-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799715622-1uau1giybv1.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "f4b9da29eedf219b348aeac64dac8245dd51b04e4d1e57ad7a597a5771590355",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-d73dd4eb-8dae-467f-899f-b6771b848eb9.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhAG0KFMQYey42zw30wpDbje",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799715622-1uau1giybv1.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaiTuJ9US_0bBgGtXPYzElk85j-t-zmrxG4St51UIFPh4YpMBuihrjEn1vyeguqODjfSCqHgMoMnfqrIZsVyd69XF5Ta861jhNrXTA2Ov3f-LHkcl85xdTuhAqIPtuRCuYLTDrm1LFY6YRA",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAG0KFMQYey42zw30wpDbje=s300",
+        "createTime": "2026-09-30T20:23:56Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Elizabeth Gardens, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOxYQ3qhw5-kEbiW1yOx8CNQReJUCMhd41FkgFP",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799715622-1uau1giybv1.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/i_dXmHzKshr1BXLEeCx4JePbVQBRnV9qirZud0ikfUNA1HJB_jAIK5jCZEas9N2o3GsDH-jrg1i8v3vS3Q=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOxYQ3qhw5-kEbiW1yOx8CNQReJUCMhd41FkgFP=s300",
+        "createTime": "2026-09-30T20:23:56Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Elizabeth Gardens, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "elizabeth-gardens-2",
+      "neighbourhood": "Elizabeth Gardens",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Elizabeth Gardens, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Elizabeth Gardens Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.36888,
+        "longitude": -79.73473,
+        "referencePoint": "Skyway",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/elizabeth-gardens/",
+        "mapSource": "https://www.google.com/maps/place/Skyway+Park,+Burlington,+ON/@43.3690102,-79.736426,17z/data=!3m1!4b1!4m5!3m4!1s0x882b5e2c9d05b27d:0xbee91cd1c5a3ecbb!8m2!3d43.3688799!4d-79.7347296"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-elizabeth-gardens-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799715924-n2u91nwxss.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "ced3710274469895428395621504ab6c09dcdb45cd4dfb72087e5b02126bf7d8",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-4b6c18c7-f7ba-47ea-9ff0-e4c04474aee9.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhAXHSTtFs8f187r1i9Rs1kv",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799715924-n2u91nwxss.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObTaAcsvYCkPUiqfgy8YQQAITKeoaBMUFD960ytWwdODmFc_swM17Bd88_ZS1gCXkvxnpmI7qX5GxapxqblGnTBEwTnigi2_nWPtLU9xYOOjmDYnSj6zz6PQ9x-2FBHgs9qyM9PSBnUb3Gm",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAXHSTtFs8f187r1i9Rs1kv=s300",
+        "createTime": "2026-09-30T20:23:59Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Elizabeth Gardens, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOS9C6Vqv5Ucpc9Nu6GUdS8QrC0BPytARJ8W5d7",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799715924-n2u91nwxss.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/t55kIdPdeknDR8DMAdGJ4OG1NRxdWKv_D60171fJKGamJuy1J_Mn-u5u6W7m1hcpNprUVQ4ajqC2UcaDFw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOS9C6Vqv5Ucpc9Nu6GUdS8QrC0BPytARJ8W5d7=s300",
+        "createTime": "2026-09-30T20:23:59Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Elizabeth Gardens, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "headon-forest-1",
+      "neighbourhood": "Headon Forest",
+      "number": 1,
+      "service": "Drywall installation",
+      "caption": "Drywall installation for homeowners in Headon Forest, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Headon Forest Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/drywall-installation/",
+      "geo": {
+        "latitude": 43.37602,
+        "longitude": -79.82989,
+        "referencePoint": "Ireland",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/headon-forest/",
+        "mapSource": "https://www.google.com/maps/place/Ireland+Park/@43.3760209,-79.8298893,15z/data=!4m5!3m4!1s0x0:0xfa68fd23e81d6525!8m2!3d43.3760209!4d-79.8298893"
+      },
+      "imagePath": "images/drywall-installation-headon-forest-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799716215-o3tx6k4qjre.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "b2d90fcaabfdd8c464c7bc0e8dd2ce0e0a2e6e87b4f82fe0344de532b352ff84",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/11.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDnigG_uUOzLHE9-4IYUMSB",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799716215-o3tx6k4qjre.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZZ89aq3CIaKYw30bJwir3VX1A7XY9iLp7jC6kTHTBbqP4IIxnHBXQJ4LzZDsEDTkAG-LbLXIms3JtiwZvSJyK31gGTrkTZwwvArS3k3XymGzAliJLUMa44njuM2M7vJAoBaOE6A3Sy7tQv",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDnigG_uUOzLHE9-4IYUMSB=s300",
+        "createTime": "2026-09-30T20:24:01Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Headon Forest, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOeVExTTjTRrmVfOMEZeP-alt0Z1n133gm4JVVg",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799716215-o3tx6k4qjre.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/f51H13aMAXMDx6L3mYkQa0ZPNVDTJJCRDvZ4dMKWGPa62d5-OhFeOgRv09jAewwUOp1RMossLYRAMRWdWg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOeVExTTjTRrmVfOMEZeP-alt0Z1n133gm4JVVg=s300",
+        "createTime": "2026-09-30T20:24:01Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Headon Forest, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "headon-forest-2",
+      "neighbourhood": "Headon Forest",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Headon Forest, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Headon Forest Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.37602,
+        "longitude": -79.82989,
+        "referencePoint": "Ireland",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/headon-forest/",
+        "mapSource": "https://www.google.com/maps/place/Ireland+Park/@43.3760209,-79.8298893,15z/data=!4m5!3m4!1s0x0:0xfa68fd23e81d6525!8m2!3d43.3760209!4d-79.8298893"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-headon-forest-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799716599-afzcfevkjcm.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "c813571e14a5e66652dd2f5b5c9e8bc83ec2f3aaf00bf8b42a3b6bcc2a547d82",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-5ad234f2-2d95-4d22-a72d-f6829cd8b14d.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhArGT7eLCCfF6VAngFFxoLl",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799716599-afzcfevkjcm.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZPhO0miEQzv8BuHv6rxszhIPDjGkAkZ-PxRSNG8V7xJ3GpyK0ZWl93iVe0yq60Bv-DNh9-l7q4tTK122VKn5ZQYvluD-a5009_yXmJ9bzP3IUXq0ssPWtCyYCZaAyXA4p-d2ijcvWSFvE",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhArGT7eLCCfF6VAngFFxoLl=s300",
+        "createTime": "2026-09-30T20:24:04Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Headon Forest, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPMJIVIGFW9k2eMZvjMhiRHsGbyk0V2NUqSrvsb",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799716599-afzcfevkjcm.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/ObqMpdqtaAd77x8Qg4Ll6FreMYzzBgLKABO5xiFRQ4LHK_Hw_VziuA_vJWVr5NuOiMHjgFyPnYk5bsrW3Q=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPMJIVIGFW9k2eMZvjMhiRHsGbyk0V2NUqSrvsb=s300",
+        "createTime": "2026-09-30T20:24:03Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Headon Forest, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "longmoor-1",
+      "neighbourhood": "Longmoor",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Longmoor, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Longmoor Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.35852,
+        "longitude": -79.77161,
+        "referencePoint": "Iroquois",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/longmoor/",
+        "mapSource": "https://www.google.com/maps/place/Iroquois+Park/@43.3585241,-79.7716132,15z/data=!4m2!3m1!1s0x0:0xde7417cef2882965?ved=2ahUKEwim34mXi-HfAhUk3YMKHQmSDwwQ_BIwDnoECAUQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-longmoor-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799716990-rkhg3v1mdrq.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "a55dca5be99700b879484d27db12b99e4c71995e936139735facd4687dae6557",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-337a1998-0235-4f83-aa45-28d09c231511.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDQzs8gPit5RnilMYzBmuyN",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799716990-rkhg3v1mdrq.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OayUEKwqpL1bsiiHQpeo7uOTdNmtmLLPD_420ki9FKDx6tYTqr9SgiVCZJf_pMS5CXltAQXgohjyK5GIXcDs6N5i9NYDFR2SSoQ-myzbL6N9hapLSxNbON3qp-hDnceboU2tr9fqGrD7AqL",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDQzs8gPit5RnilMYzBmuyN=s300",
+        "createTime": "2026-09-30T20:24:06Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Longmoor, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipORyQpPy82umE5YRLhnGMpgEALkNzAbnlvI5f1D",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799716990-rkhg3v1mdrq.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/hkqFLW4-28CcYxcjzB9IRVeBI1eeyLKT3NwNqOcb5FO8nl-wUKogkJXhoyio2jX4u6cA2TBRMQDpiplkdw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipORyQpPy82umE5YRLhnGMpgEALkNzAbnlvI5f1D=s300",
+        "createTime": "2026-09-30T20:24:05Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Longmoor, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "longmoor-2",
+      "neighbourhood": "Longmoor",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Longmoor, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Longmoor Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.35852,
+        "longitude": -79.77161,
+        "referencePoint": "Iroquois",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/longmoor/",
+        "mapSource": "https://www.google.com/maps/place/Iroquois+Park/@43.3585241,-79.7716132,15z/data=!4m2!3m1!1s0x0:0xde7417cef2882965?ved=2ahUKEwim34mXi-HfAhUk3YMKHQmSDwwQ_BIwDnoECAUQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-longmoor-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799717305-7hilza18ey.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "370e3750d60f18946edf55066705855fd7607c25270e8afdf01e3af7094e50e0",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-65cf843c-a1c4-425f-83c7-d83fed1e92b3.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhA-dZOKQ4LKH-QVjoPYPDrm",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799717305-7hilza18ey.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYwhNoxiO76vYIKIcVosoh3WjsKyHoLYzEJyR9nHflJGH-VvmYAog8E7040OhtEKi8j8OOA2TYecZmUfQmVwW8UyGbiEJjyD77Hue1Jo64jUKFFTrpZGW3ceK80vXjctzIOgNG1G9htdBkM",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhA-dZOKQ4LKH-QVjoPYPDrm=s300",
+        "createTime": "2026-09-30T20:24:09Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Longmoor, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPAjAu_49SmBaYgh22c0nYofEGNMBs_QjKTtGkr",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799717305-7hilza18ey.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/bFWBit2kuESSOahYIHEXWQ5SgUTu5urqYhIAKyR-PnrdmZIycu0QmZKDl8WgpPY1H0bm2azHB-mLAsjBLA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPAjAu_49SmBaYgh22c0nYofEGNMBs_QjKTtGkr=s300",
+        "createTime": "2026-09-30T20:24:08Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Longmoor, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "millcroft-1",
+      "neighbourhood": "Millcroft",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Millcroft, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Millcroft Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.39268,
+        "longitude": -79.81809,
+        "referencePoint": "Berton",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/millcroft/",
+        "mapSource": "https://www.google.com/maps/place/Berton+Park/@43.3926751,-79.818087,15z/data=!4m2!3m1!1s0x0:0xf450958fb38656f?ved=2ahUKEwi9-9qgjOHfAhWqz4MKHSKcDU0Q_BIwDnoECAYQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-millcroft-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799717584-8hddhpvgryk.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "4c889be7a40a002cdc74235b48510d3823bb9f61ec96f43efa12841a6f858f48",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/02.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhC8d0_M2toPvx1JJ4zjyUCf",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799717584-8hddhpvgryk.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYidsW6vB996CF7BOGTgoQux4MpaesNtisefXVuofNBSvgVHMdry8EgFXn-czz1DdD-9xOecRbFx1UFSYygtFTdD_VqAeC86J1FgHbRlfL3maB80OyZm44g5gcrB9Jghvejuuey0r9lnuUF",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhC8d0_M2toPvx1JJ4zjyUCf=s300",
+        "createTime": "2026-09-30T20:24:11Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Millcroft, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipP9bi1C1fevSiUG-9dZFsWnM41t5P7-u__BVkhb",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799717584-8hddhpvgryk.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/KiAR3njEyAOSnMGhm-pJDqCzCtyBbkGi2rMQdymhBN_vdT7WzWJweigGk8fWXC_996olG1QmzlpSoghEsA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipP9bi1C1fevSiUG-9dZFsWnM41t5P7-u__BVkhb=s300",
+        "createTime": "2026-09-30T20:24:11Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Millcroft, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "millcroft-2",
+      "neighbourhood": "Millcroft",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation for homeowners in Millcroft, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Millcroft Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/drywall-installation/",
+      "geo": {
+        "latitude": 43.39268,
+        "longitude": -79.81809,
+        "referencePoint": "Berton",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/millcroft/",
+        "mapSource": "https://www.google.com/maps/place/Berton+Park/@43.3926751,-79.818087,15z/data=!4m2!3m1!1s0x0:0xf450958fb38656f?ved=2ahUKEwi9-9qgjOHfAhWqz4MKHSKcDU0Q_BIwDnoECAYQCA"
+      },
+      "imagePath": "images/drywall-installation-millcroft-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799717999-xgf8z5z7jy.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "e880fc22d8d4fb21f85eee37fd584f78b8829f800f5acfadf5d5a3c06afa3b90",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/13.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhC69_b1OksHvP0Kip_iIYUT",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799717999-xgf8z5z7jy.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OarcDt0OO966MTaraesGp425SvhXfkneNmUwCbaOAKdPtW6Jv5M62YO_GoHi2PqWRcbyQb_CWtYbZPpAorQr6m41a5Mu9eVqN3i8uRNAn0CSHHX5GssE_cqxWBGKdZLrMkNRPRzB3mkNlRp",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhC69_b1OksHvP0Kip_iIYUT=s300",
+        "createTime": "2026-09-30T20:24:14Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Millcroft, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipMEYS-31_eqabknIeGyx0zwmnIyUNWngY6E1Kb_",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799717999-xgf8z5z7jy.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/d2e8xbE5CSPbUwy1Y54JTFFl_Npj9GDh8H5Aa91OykL1YzmUG_CSmLN4qemtIz70UJPGZXK-BDYhdLE2oA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMEYS-31_eqabknIeGyx0zwmnIyUNWngY6E1Kb_=s300",
+        "createTime": "2026-09-30T20:24:13Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Millcroft, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "mountainside-1",
+      "neighbourhood": "Mountainside",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Mountainside, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Mountainside Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.35326,
+        "longitude": -79.82088,
+        "referencePoint": "Mountainside",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/mountainside/",
+        "mapSource": "https://www.google.com/maps/place/Mountainside+Park/@43.3532558,-79.820883,15z/data=!4m5!3m4!1s0x0:0xbb5b8ecf29b43dc8!8m2!3d43.3532558!4d-79.820883"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-mountainside-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799718282-q3ohy93zxc.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "808100ce6e3a7ab3420a2ecc1b73fa17b75676153e5dd4da999ed10835c7eef2",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/10.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhAPYVjidgHsgD8nv7w_fKx-",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799718282-q3ohy93zxc.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OakknN5BpEzhlXGB7DAovgEK8yswkRcL6trD-1kEVj8HbYWcY1Sjw-m8r0JStY4J9LIOYxPUMgWtYfFJBK_XouKMizG1TWtoT84A5YmCwZAamAKBZePpaOPvdVxbKumKY4h2yj3vPDHKog",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAPYVjidgHsgD8nv7w_fKx-=s300",
+        "createTime": "2026-09-30T20:24:16Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Mountainside, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPfklFjlii7FTbWsQX37FWKniLwhb307YB8tHn5",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799718282-q3ohy93zxc.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/jiHw35nFVCfLp-LKLFG7FzGOQOiL0OOMZp8Z5TjdbOVnKT-sbDmYmYNGgRybTluuB5gGKI5bdFYxbRXnjQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPfklFjlii7FTbWsQX37FWKniLwhb307YB8tHn5=s300",
+        "createTime": "2026-09-30T20:24:16Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Mountainside, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "mountainside-2",
+      "neighbourhood": "Mountainside",
+      "number": 2,
+      "service": "Interior painting",
+      "caption": "Interior painting for homeowners in Mountainside, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Interior painting Burlington",
+        "Wall and trim painting",
+        "Mountainside Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/interior-painting/",
+      "geo": {
+        "latitude": 43.35326,
+        "longitude": -79.82088,
+        "referencePoint": "Mountainside",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/mountainside/",
+        "mapSource": "https://www.google.com/maps/place/Mountainside+Park/@43.3532558,-79.820883,15z/data=!4m5!3m4!1s0x0:0xbb5b8ecf29b43dc8!8m2!3d43.3532558!4d-79.820883"
+      },
+      "imagePath": "images/interior-painting-mountainside-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799718744-axi3f3r4sbi.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "10cc3565a79f1b9b535c4e882ec07b2336eb6155105ac832a24b99edfdb535ee",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/25.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhBTRe5r381a7Vh815Zrq-YK",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799718744-axi3f3r4sbi.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZb1tnnbPhN22AQzsLOnPE5M46yxM6z66ZR8FemXesUGUKHUmWUfEykTbFDhkvQ9B2GJCLcv1BZuoRI7jrCKuAcJz0V1ax5jcjFGaiB7u6uYzZzEdg7oBNdsc0xIXf393cqeWNbt_NxKibb",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBTRe5r381a7Vh815Zrq-YK=s300",
+        "createTime": "2026-09-30T20:24:19Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting for homeowners in Mountainside, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPSVogNOcMrgqDrf7XwFemdXcx_FmEUPPSrmiWK",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799718744-axi3f3r4sbi.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/8-0n1YkzL_uNkdKwwWhQLOvaxvr0_dMt4odRX4ckNPimezty21x63Xjb4ZvJf8Wdrghm-vgWaguS1AbBnQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPSVogNOcMrgqDrf7XwFemdXcx_FmEUPPSrmiWK=s300",
+        "createTime": "2026-09-30T20:24:18Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting for homeowners in Mountainside, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "palmer-1",
+      "neighbourhood": "Palmer",
+      "number": 1,
+      "service": "Drywall installation",
+      "caption": "Drywall installation for homeowners in Palmer, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Palmer Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/drywall-installation/",
+      "geo": {
+        "latitude": 43.37433,
+        "longitude": -79.80516,
+        "referencePoint": "Palmer",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/palmer/",
+        "mapSource": "https://www.google.com/maps/place/Palmer+Park,+Burlington,+ON/@43.3737089,-79.8090059,16z/data=!3m1!4b1!4m5!3m4!1s0x882b610a802cea11:0xd561e260f55da5b8!8m2!3d43.3743294!4d-79.8051595"
+      },
+      "imagePath": "images/drywall-installation-palmer-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799719053-nl7pxrw56j.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "d7bd2eda185e33bdf8ee387458b6bcfba619c6edd8ad96caa35f5d96f64768fd",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/14.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhD_8syEquWTwnjspQYA-A4n",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799719053-nl7pxrw56j.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObthpXqZVA3tSNoxJdTABCxhx697BBqkyBXyOYawJQRlrpyga-LZI110thzTCVFVsUv0OWmZzfK1y7LHG2ktxyQ0BE3eseOETvHz39f219qObuJPPCLJzNa5VKEcfpR5xmDKIholkmVuLZr",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhD_8syEquWTwnjspQYA-A4n=s300",
+        "createTime": "2026-09-30T20:24:22Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Palmer, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipMlG82PvMUg8LYILe7L3_ILf7Pa9bMvqOqYvw-G",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799719053-nl7pxrw56j.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/yNLw4GMhxgoyJvrMLrNM907h7qKWnKd_73tdtzcuY0CVj2iyRh7wr1pWwMNIZDTMpIajBjvLXHqlgLYmqA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMlG82PvMUg8LYILe7L3_ILf7Pa9bMvqOqYvw-G=s300",
+        "createTime": "2026-09-30T20:24:21Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Palmer, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "palmer-2",
+      "neighbourhood": "Palmer",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Palmer, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Palmer Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.37433,
+        "longitude": -79.80516,
+        "referencePoint": "Palmer",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/palmer/",
+        "mapSource": "https://www.google.com/maps/place/Palmer+Park,+Burlington,+ON/@43.3737089,-79.8090059,16z/data=!3m1!4b1!4m5!3m4!1s0x882b610a802cea11:0xd561e260f55da5b8!8m2!3d43.3743294!4d-79.8051595"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-palmer-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799719459-bdg9v5nhils.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "951627dfce20bd0e991940d803c44823523249fa9f5a0f97de5cc7201e55609b",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-469701dd-2ad2-4607-8fd3-40c54f919732.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhC6Le1ZyoRYi1LcJ5TVEAZy",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799719459-bdg9v5nhils.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaFLxrVqN4hoAEuWDJFscJpvIiU6k8DhRYxivaMArActodMQ14JufP2bwitaJAAZg9uhhsyq5ki6B9kok-9ai78yZ0uo3QXzNdO-hopT3zFXUGcvfA6Bt6bbaRHWGZTXkcOvpTH0Teotpr5",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhC6Le1ZyoRYi1LcJ5TVEAZy=s300",
+        "createTime": "2026-09-30T20:24:24Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Palmer, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOP2m4IcGzOrSWxUf-ejp-wCyLr8yuXJb9oq_Sj",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799719459-bdg9v5nhils.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/cTUBLlwCjE8Gvw_WhfoqrXGFwPUD_MB4et-OuEawn_vCssM-hQ0otjR5zihESLIntXeu2BcIM9pdlfimtg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOP2m4IcGzOrSWxUf-ejp-wCyLr8yuXJb9oq_Sj=s300",
+        "createTime": "2026-09-30T20:24:24Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Palmer, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "pinedale-1",
+      "neighbourhood": "Pinedale",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Pinedale, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Pinedale Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.38157,
+        "longitude": -79.75623,
+        "referencePoint": "Sherwood Forest",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/pinedale/",
+        "mapSource": "https://www.google.com/maps/place/Sherwood+Forest+Park/@43.3815667,-79.756227,15z/data=!4m5!3m4!1s0x0:0xaa55d76e239b0141!8m2!3d43.3815667!4d-79.756227"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-pinedale-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799719779-vhjtll0xnhj.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "edfac999b2947d065811fbdb953437cf8540bafc853635b353225344e725bb6b",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-d7c25658-c6c2-4218-8c2b-9b0db6d98939.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhBarRAfsNF1xVEVuitz_zJD",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799719779-vhjtll0xnhj.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZAW5zrzmG3wJ5_RylLypBzW2aPnXucIfzaQcACtaAJzmfhEP_Yj9ma2HvSdSvncI8fdIqAuYTa5JRvxR6UW5i6uA_Cj9eYuYOlmfSPtIUE4mp93XiOPYjW55vCyg3NRk189bWyz4layFdJ",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBarRAfsNF1xVEVuitz_zJD=s300",
+        "createTime": "2026-09-30T20:24:27Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Pinedale, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipNivwzIgycEhIx3S8To5xOCPkdTU3FBco1zGvws",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799719779-vhjtll0xnhj.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/Pu2AnlLMyCBXTlULwj_AvSynWuRw3la8lS3giQzzkkfSx6nDPTcDcWppk23_vcCMubmowRkwilLQoq62eA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNivwzIgycEhIx3S8To5xOCPkdTU3FBco1zGvws=s300",
+        "createTime": "2026-09-30T20:24:26Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Pinedale, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "pinedale-2",
+      "neighbourhood": "Pinedale",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Pinedale, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Pinedale Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.38157,
+        "longitude": -79.75623,
+        "referencePoint": "Sherwood Forest",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/pinedale/",
+        "mapSource": "https://www.google.com/maps/place/Sherwood+Forest+Park/@43.3815667,-79.756227,15z/data=!4m5!3m4!1s0x0:0xaa55d76e239b0141!8m2!3d43.3815667!4d-79.756227"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-pinedale-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799720074-7vlzzbodfg4.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "1a357c70697912a9fa97f9a6cbcf7bb759fb5d5f59079ef63719957935c16162",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-f0325faa-c007-4d49-9356-c2663e712f4f.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhBdINpkjOsE-OnCxZSrsFfo",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799720074-7vlzzbodfg4.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYZ6RSFDfJL9Em0lsHkFRuXLXxfBZ28iHwR_zm8Pbg264Sg-czuDkakxjW9rPeIK9-ZKRClP5t4VpIe-4YSrVq_fBRd0t7rmNeRK5pZ-kXgMLGRNNUq9CfSMBGlWenq-bUpdQla1YWBtiRU",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBdINpkjOsE-OnCxZSrsFfo=s300",
+        "createTime": "2026-09-30T20:24:29Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Pinedale, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipMegAGZdyC6JpiKTekwI0ejNvn8HnlCpRQTJZag",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799720074-7vlzzbodfg4.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/a5mHN_-qvzvK5KZEvABUJRcrWvLeYcvEXNx61B699eSrR9e7xndrL67VejupTCHyxqb6lA6uK8rnHT3zRQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMegAGZdyC6JpiKTekwI0ejNvn8HnlCpRQTJZag=s300",
+        "createTime": "2026-09-30T20:24:29Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Pinedale, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "plains-1",
+      "neighbourhood": "Plains",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Plains, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Plains Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.3337,
+        "longitude": -79.82596,
+        "referencePoint": "Leighland",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/plains/",
+        "mapSource": "https://www.google.com/maps/place/Leighland+Park/@43.3337036,-79.8259615,15z/data=!4m5!3m4!1s0x0:0xe5cc48f0ce32b7eb!8m2!3d43.3337036!4d-79.8259615"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-plains-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799720501-wcx0zh6tm3o.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "8e3af8858ea30599de1ca61054cfb6a0b1d0d64c3c2ab5ca8b82783659cbe50d",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-1d1da6fa-d8fd-4f79-aedf-b97d2a52592b.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhAyONpaQNijZXHTWuR7fKAd",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799720501-wcx0zh6tm3o.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OayRpWKNpnh6-ALpV24eW8yhQurl_vnGgsGiTtDeg-yUoI_qjxLpBIs2rDpAu53habowQDRHEULBAEC0q3e2KsDOJckPzcX-I1A01E6TeeSGP6W2tDqC2y0FCmyptNS909woK8a-FzIhfAV",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAyONpaQNijZXHTWuR7fKAd=s300",
+        "createTime": "2026-09-30T20:24:32Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Plains, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPmkwNs5adqL1N0gFn3oQt6-MBWQBNKyiH9pKRY",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799720501-wcx0zh6tm3o.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/FbTgyK3-n28R6kEkkV5hZbmvzZkIz1_hTBrrGyKoQPjH6Dxd2aqsBHigot3Rc_Gh6vt1W2dBxHTo-H-lYg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPmkwNs5adqL1N0gFn3oQt6-MBWQBNKyiH9pKRY=s300",
+        "createTime": "2026-09-30T20:24:31Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Plains, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "plains-2",
+      "neighbourhood": "Plains",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Plains, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Plains Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.3337,
+        "longitude": -79.82596,
+        "referencePoint": "Leighland",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/plains/",
+        "mapSource": "https://www.google.com/maps/place/Leighland+Park/@43.3337036,-79.8259615,15z/data=!4m5!3m4!1s0x0:0xe5cc48f0ce32b7eb!8m2!3d43.3337036!4d-79.8259615"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-plains-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799721133-0pdxfy4grhvo.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "9287034dcfe95c3921c5706f2e247a60a6487d6ed540ec249fa0e3f8e617f44c",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-eff544db-08e0-4067-b505-4dc6a4ab351e.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhCjM8stViO7qAqFiv5ipcry",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799721133-0pdxfy4grhvo.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaA5ClWw756XE1sCl82-zKjU9Hg279Dkoj1c4Pk8reRceAyMc89Wv0_hN-6Jo_t3iFdJS2rcjaZrBUv59hSGDsiTcoZwxjCTbZ_VN2MhgfiqYgxDkMLBIRnZHDuIIjuFtV0Wic_JyCGPzT6",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCjM8stViO7qAqFiv5ipcry=s300",
+        "createTime": "2026-09-30T20:24:35Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Plains, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipO5Q-MAbNHXG3DhhWA-isZd1p8JuBaf_9K51A2H",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799721133-0pdxfy4grhvo.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/A72SyocQtHBHis0QHRepNIXJ7U2H0j-oMosJvlQNZ--xi6M21omh6iDxQF5gLKv6ruBLpZwMicBANJOpJQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipO5Q-MAbNHXG3DhhWA-isZd1p8JuBaf_9K51A2H=s300",
+        "createTime": "2026-09-30T20:24:34Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Plains, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "roseland-1",
+      "neighbourhood": "Roseland",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Roseland, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Roseland Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.33728,
+        "longitude": -79.77843,
+        "referencePoint": "Roseland",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/roseland/",
+        "mapSource": "https://www.google.com/maps/place/Roseland+Park+Country+Club/@43.337282,-79.7784262,15z/data=!4m2!3m1!1s0x0:0x9dfd778f0858946c?ved=2ahUKEwjViNS2luHfAhUG9IMKHfT6CR4Q_BIwCnoECAEQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-roseland-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799721724-2t4ls93nq9r.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "95e04a0073ba9bc045ca7946a9df7f9d81c7aabecb81773e10821b0a19371a16",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/03.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDs9TmMsOd1NmMl2mt8FC56",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799721724-2t4ls93nq9r.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8Oba23q3KueR84ypa3fJ2XLOx_h3odroxsl6Ge4W8a74LQfBuBMkncBNHvBGl3qrMDbsDYlFUCsSYPbIDzQPwG04E6FweRYxkm_wtIbBLGqcWSDY_PvRxAXe3bYKAMTraFWS-wDS7tvygsU",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDs9TmMsOd1NmMl2mt8FC56=s300",
+        "createTime": "2026-09-30T20:24:37Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Roseland, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOiIMdxaQNzyEsIx5UWWmot5HoWmpPqFBmKwdi2",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799721724-2t4ls93nq9r.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/LNe3NbybOF6ZcL80dADFzunRpgjwcqjb-d6sZRyc72X6lhqU0CrPOVVCMGc8OBB4rFdt7ToEWLxhpXKExA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOiIMdxaQNzyEsIx5UWWmot5HoWmpPqFBmKwdi2=s300",
+        "createTime": "2026-09-30T20:24:36Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Roseland, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "roseland-2",
+      "neighbourhood": "Roseland",
+      "number": 2,
+      "service": "Interior painting",
+      "caption": "Interior painting for homeowners in Roseland, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Interior painting Burlington",
+        "Wall and trim painting",
+        "Roseland Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/interior-painting/",
+      "geo": {
+        "latitude": 43.33728,
+        "longitude": -79.77843,
+        "referencePoint": "Roseland",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/roseland/",
+        "mapSource": "https://www.google.com/maps/place/Roseland+Park+Country+Club/@43.337282,-79.7784262,15z/data=!4m2!3m1!1s0x0:0x9dfd778f0858946c?ved=2ahUKEwjViNS2luHfAhUG9IMKHfT6CR4Q_BIwCnoECAEQCA"
+      },
+      "imagePath": "images/interior-painting-roseland-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799722161-sszmsgnkg6.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "0aefd3bfc9c02b35f64922ae97736a5698af7c394466ba62118c0211a1188680",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/21.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhCx-WB--yNHLPQrSODY38UI",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799722161-sszmsgnkg6.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObKkVUn34TF1rmVUzxqXA4tmZ2Lh0HI9fHCz5m5yWF9HwpZla0oA82tyrirI8LsAkAJR188Fr5MK1a5m2tSuB0QbO7HbhL6kMeLA0WqO9s6x3lY20XszstgJU0aQucUF2EbTUwQYyAsuZBU",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCx-WB--yNHLPQrSODY38UI=s300",
+        "createTime": "2026-09-30T20:24:40Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting for homeowners in Roseland, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipMt8cdpCzc9BH02LNcu7ExoHKPMvQDNEfkMl1fv",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799722161-sszmsgnkg6.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/msOln6s3pj-T20Nc3NoXwMYlTeD_AUAyk6xfqn5Ft7qbxDxkPmsffIBnMaj0bpV8QUZ_F_8nfVDosnUIVg=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipMt8cdpCzc9BH02LNcu7ExoHKPMvQDNEfkMl1fv=s300",
+        "createTime": "2026-09-30T20:24:39Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting for homeowners in Roseland, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "rural-burlington-1",
+      "neighbourhood": "Rural Burlington",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Rural Burlington, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Rural Burlington Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.41649,
+        "longitude": -79.88263,
+        "referencePoint": "Mount Nemo",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/rural-burlington/",
+        "mapSource": "https://www.google.com/maps/place/Mount+Nemo+Conservation+Area/@43.416489,-79.8826325,15z/data=!4m5!3m4!1s0x0:0xd4623272fd5af8b3!8m2!3d43.416489!4d-79.8826325"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-rural-burlington-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799722518-g17kvx1cmmv.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "da5b9f9e10d99867dcdfa5326dd750912e6361c817719bec7e424ba5d3eb900c",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-a62b55a0-0d68-4ac4-b632-8f0e68f22f8a.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhADGr1pvWBS8wXRf6e2HIVX",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799722518-g17kvx1cmmv.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObJO74kBqOmKP6PjkwTENiz54Tl2VUaFomHl08WMrgkngKjcd9SFZ9lFoPI_CEFh8xWuC9zPbx2XQBAFW2hGWMrFiIEYhAx-wV2ThgL_0i-pXfPaDwjCsCNQ2mLosPbT53pCPNKiDGh7tZa",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhADGr1pvWBS8wXRf6e2HIVX=s300",
+        "createTime": "2026-09-30T20:24:42Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Rural Burlington, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipNtty7AYG4EkVZhu3dD8iBPT-rKOfvFhnmITZIF",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799722518-g17kvx1cmmv.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/TX0Xm-2-CwD_QPrQOB54M8KIiaF6JozvfURu7FXcvXSLR5iQqLSVMwgAHD9KC5BqeTG63wgMqeSVtzXHow=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNtty7AYG4EkVZhu3dD8iBPT-rKOfvFhnmITZIF=s300",
+        "createTime": "2026-09-30T20:24:42Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Rural Burlington, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "rural-burlington-2",
+      "neighbourhood": "Rural Burlington",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Rural Burlington, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Rural Burlington Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.41649,
+        "longitude": -79.88263,
+        "referencePoint": "Mount Nemo",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/rural-burlington/",
+        "mapSource": "https://www.google.com/maps/place/Mount+Nemo+Conservation+Area/@43.416489,-79.8826325,15z/data=!4m5!3m4!1s0x0:0xd4623272fd5af8b3!8m2!3d43.416489!4d-79.8826325"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-rural-burlington-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799723041-u074xqa77bj.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "38422de434ef8e4d96e7f6685e2cee3f5134c9bda9f1c1b081499d88093262c3",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-350551ef-3f37-43ac-bbc2-f74bb971833f.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDYDJE18Xq_81JftbT-8For",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799723041-u074xqa77bj.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObkDf214Gj_s4rVYE1Ccsp0O8wcgLY_U2qlXSRYShkcoBGpLkCYSePjNbByWMpIwgR6YK3AUYhUY59dSZKYCkYSiZk0c077ITfU2DETc-k7UAuTD1xS5XWbfT7dQH8LPcLcUIL1eHvw11Ah",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDYDJE18Xq_81JftbT-8For=s300",
+        "createTime": "2026-09-30T20:24:45Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Rural Burlington, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPsPQZY0ipNWFMCuIzsEsxAAsmX8UOBGS4VNy39",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799723041-u074xqa77bj.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/391z50cuWZP5JHRPhKLG6SCPOYr-EY3irPGJYTVUfXZb17zyJBt-9EIRSaEZ2qK0pkETNTtEb-BKnLALoA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPsPQZY0ipNWFMCuIzsEsxAAsmX8UOBGS4VNy39=s300",
+        "createTime": "2026-09-30T20:24:44Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Rural Burlington, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "shoreacres-1",
+      "neighbourhood": "Shoreacres",
+      "number": 1,
+      "service": "Drywall installation",
+      "caption": "Drywall installation for homeowners in Shoreacres, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Shoreacres Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/drywall-installation/",
+      "geo": {
+        "latitude": 43.35419,
+        "longitude": -79.75278,
+        "referencePoint": "Paletta Lakefront",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/shoreacres/",
+        "mapSource": "https://www.google.com/maps/place/Paletta+Lakefront+Park/@43.354195,-79.752783,15z/data=!4m2!3m1!1s0x0:0x2b9e252156d16e7c?ved=2ahUKEwj3t6WCmeHfAhVk74MKHRziB2MQ_BIwDnoECAYQCA"
+      },
+      "imagePath": "images/drywall-installation-shoreacres-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799723406-5iwj1m83giw.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "da7d9ad2e32933f8e7aa32948d72736f1f351e25dc19104ee8e12923947fa7b8",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/15.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhBW9X2xDgUfFg0Wgy3TU8vz",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799723406-5iwj1m83giw.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObhLVVfxoTjuuqceYxEfJLxLQ74KzM1RnogU2jMuk-srlI2K2R1JvTJ0j9Du7rjSUoz1tcMCs3K6xSSOm6knz0ao6VVHQwZ_Q7SjKM51k4-AuNEC_zQRKQVwmKp-rx7kn4uedr25tbQw-g",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhBW9X2xDgUfFg0Wgy3TU8vz=s300",
+        "createTime": "2026-09-30T20:24:47Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Shoreacres, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipNCFW9MgHch0wLzvRDE9UegYBYOvAj6VsEfnJPh",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799723406-5iwj1m83giw.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/BP0qayuTl2-5_-NjLNe0r2BJiRWq9W62ygkHltY1RUUVtSYQTAHsrJq1AL_KX6NeJTcG9JiglhJuET2xmQ=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipNCFW9MgHch0wLzvRDE9UegYBYOvAj6VsEfnJPh=s300",
+        "createTime": "2026-09-30T20:24:47Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Shoreacres, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "shoreacres-2",
+      "neighbourhood": "Shoreacres",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Shoreacres, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Shoreacres Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.35419,
+        "longitude": -79.75278,
+        "referencePoint": "Paletta Lakefront",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/shoreacres/",
+        "mapSource": "https://www.google.com/maps/place/Paletta+Lakefront+Park/@43.354195,-79.752783,15z/data=!4m2!3m1!1s0x0:0x2b9e252156d16e7c?ved=2ahUKEwj3t6WCmeHfAhVk74MKHRziB2MQ_BIwDnoECAYQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-shoreacres-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799723861-qi7dgittgq9.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "0a6b4a7f4cf4476c887556101094ff7728375e65aa5cba768bf52e604fd77310",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-1f2b23a0-8197-4998-b105-9fb5c0ee3298.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDj7PZzFcqDRwwoj2B7BAUt",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799723861-qi7dgittgq9.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZUfEdVDVxy1lXx0Hv6LUt7qTO-UZe0uKcGCWFNG0Ez9qR9BymJhXry_2mIr1tNZYKLVUTtLo2dYCc0FJA1tbw3uaKqznCAdJ-lFJdBqVpzruzxWIgmeVL7dz2-ZYUVdSd6KsPrfaGCZmB8",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDj7PZzFcqDRwwoj2B7BAUt=s300",
+        "createTime": "2026-09-30T20:24:50Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Shoreacres, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOXTZy5WtJ-w59u8RE9xhVuyqKi8Hrh8AORwYL7",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799723861-qi7dgittgq9.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/uTE_0r1umphY-E57ptMG4kGsOszdkzvP61t9THZxKf8yievqNbblNuRNcz_Ghg9nBb5bzGQpWk1Ivv-VEw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOXTZy5WtJ-w59u8RE9xhVuyqKi8Hrh8AORwYL7=s300",
+        "createTime": "2026-09-30T20:24:49Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Shoreacres, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "tansley-1",
+      "neighbourhood": "Tansley",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Tansley, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Tansley Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.37929,
+        "longitude": -79.79853,
+        "referencePoint": "Tansley Woods",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/tansley/",
+        "mapSource": "https://www.google.com/maps/place/Tansley+Woods+Park/@43.3792929,-79.7985325,15z/data=!4m2!3m1!1s0x0:0x1401aadd49611e30?ved=2ahUKEwj79s_vmeHfAhWjz4MKHXrpDiUQ_BIwDnoECAUQCA"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-tansley-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799724295-e3taf7rh0ib.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "1a1c3b7fcae2d193b7a1376bf7b2c87aebf3197e8d40238a1c01fe7ad0b8f9df",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/06.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhCR8KukC9aTwUHtX-gXgvGU",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799724295-e3taf7rh0ib.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZKSs6Ap5--R7C6WuxS_TWVz826HKFYleKchM-B_S03CRX_qZ_7M73vlzekTrrsYi6VPQhxcrSYL0srJeaORF-nYvdYipef2bCFVdpdRMomb-3dFmBYaaReKvUqFbC6tr9b1fuQXL-8n-Sf",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCR8KukC9aTwUHtX-gXgvGU=s300",
+        "createTime": "2026-09-30T20:24:52Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Tansley, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOwK0qvY0KippGagbTq2DSPjCTu31zkUHx74bmY",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799724295-e3taf7rh0ib.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/Qnuqhw8UHUJqycSTZyDOEM7D4DISzzUOwlpkTT0jVuNwdBM5SxhUijWqXqSQJuz6F4UBaufmTB9Go4Wx7Q=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOwK0qvY0KippGagbTq2DSPjCTu31zkUHx74bmY=s300",
+        "createTime": "2026-09-30T20:24:52Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Tansley, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "tansley-2",
+      "neighbourhood": "Tansley",
+      "number": 2,
+      "service": "Interior painting",
+      "caption": "Interior painting for homeowners in Tansley, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Interior painting Burlington",
+        "Wall and trim painting",
+        "Tansley Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/interior-painting/",
+      "geo": {
+        "latitude": 43.37929,
+        "longitude": -79.79853,
+        "referencePoint": "Tansley Woods",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/tansley/",
+        "mapSource": "https://www.google.com/maps/place/Tansley+Woods+Park/@43.3792929,-79.7985325,15z/data=!4m2!3m1!1s0x0:0x1401aadd49611e30?ved=2ahUKEwj79s_vmeHfAhWjz4MKHXrpDiUQ_BIwDnoECAUQCA"
+      },
+      "imagePath": "images/interior-painting-tansley-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799724843-qd1chkmlmy.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "3105dd22451b6e058d34a20f9afb0315f0e3a019983bbff92755cd99f91b077d",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/28.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhCKeEfYJB02Akh22C8htHL9",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799724843-qd1chkmlmy.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYEvXoZvK5TncaIesWh63jAH7qBpsiBF6cQQp5LmQEBH2zg8Fkqb4t60SiUQKNU6wM-xNz_HGUMJCWXyg8wD94iwoKCSSt0wE7etxikHg21OVKY-75xDgenK9cQQz2wsZ5vnKEOiaBJTGwT",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCKeEfYJB02Akh22C8htHL9=s300",
+        "createTime": "2026-09-30T20:24:55Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting for homeowners in Tansley, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipN3N9HiKxxIk5IRHlhHntNq0l2GgTQHL7rAp9az",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799724843-qd1chkmlmy.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/1KQE0j4VSlkjBD2xbnZdBNZeperI-WQCBkWjSwYxH13sr5YSyeBqfn3vLgkVHU5Qvy-v4sRvS2yYfOI8Pw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipN3N9HiKxxIk5IRHlhHntNq0l2GgTQHL7rAp9az=s300",
+        "createTime": "2026-09-30T20:24:54Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Interior painting for homeowners in Tansley, Burlington. Plan wall preparation, trim details and an interior colour refresh. Learn more: https://popcornceilingremovalburlington.ca/services/interior-painting/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "the-orchard-1",
+      "neighbourhood": "The Orchard",
+      "number": 1,
+      "service": "Drywall installation",
+      "caption": "Drywall installation for homeowners in The Orchard, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "The Orchard Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/drywall-installation/",
+      "geo": {
+        "latitude": 43.40721,
+        "longitude": -79.78515,
+        "referencePoint": "Orchard",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/the-orchard/",
+        "mapSource": "https://www.google.com/maps/place/Orchard+Park/@43.4072096,-79.7851466,15z/data=!4m5!3m4!1s0x0:0x52aee0951e14ebef!8m2!3d43.4072096!4d-79.7851466"
+      },
+      "imagePath": "images/drywall-installation-the-orchard-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799725280-9xcod8wqh8g.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "cda99b6e25f038dc4cd869467ea2886c52b32fad9d5f876051520703298b1eed",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/16.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhDcngucaz_oaSjK6A6KNyw4",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799725280-9xcod8wqh8g.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OYKAXaIpAt67ahNA50UYEG51woVg_foa6TnDj4YSpfvSeW93lJWO8iVtat_-r464zKGx_d__lhOLCoGQOidmm3v9GqfJ1cVqfAQMXPPObSD7d4oxC4I01aHVibgZXkErbKOptSJ6uwsmGw",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhDcngucaz_oaSjK6A6KNyw4=s300",
+        "createTime": "2026-09-30T20:24:57Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in The Orchard, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPbhqqgWC7pavCVONgt0ywl4Jyw7t3oSYa8fXWn",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799725280-9xcod8wqh8g.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/ITPz2axbYmsGjqqd0iV_BfKCK0JNnuOpuysy0ZJRxO6w-FXkDIkoNRJSHp05aVSUT8yMqRxNeog9-mjT1g=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPbhqqgWC7pavCVONgt0ywl4Jyw7t3oSYa8fXWn=s300",
+        "createTime": "2026-09-30T20:24:57Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in The Orchard, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "the-orchard-2",
+      "neighbourhood": "The Orchard",
+      "number": 2,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in The Orchard, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "The Orchard Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.40721,
+        "longitude": -79.78515,
+        "referencePoint": "Orchard",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/the-orchard/",
+        "mapSource": "https://www.google.com/maps/place/Orchard+Park/@43.4072096,-79.7851466,15z/data=!4m5!3m4!1s0x0:0x52aee0951e14ebef!8m2!3d43.4072096!4d-79.7851466"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-the-orchard-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799725816-yykf6bgs1ua.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "1a33852f7be86a0f13de91eff9e364939948df1a2e994c0484aefffeeb6918a8",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "/Users/alex/.codex/generated_images/01a0f25e-eee4-7af0-ae2c-8fd1b1a9151b/exec-63bd7f3b-1548-4d49-b57a-65880aa83d4e.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhB-YbrhfepKy72RUJiruaR9",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799725816-yykf6bgs1ua.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8ObJDbO4Ay2uHYTvof-8Q04plnRJ3UanjeTRvaW7Ut2Gwk1fWrTgV5Gsi-ukhdtiFSqu70nd45-CsRjIP9R0S4smchotGB5DXl8RkYuvULsq4Khv0eXItgj2bdO_NtVwatFmNA6LK9TduLOC",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhB-YbrhfepKy72RUJiruaR9=s300",
+        "createTime": "2026-09-30T20:25:00Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in The Orchard, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOavCE_LDj14jygszW8oO1ebf67pBH-G5F3JzYs",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799725816-yykf6bgs1ua.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/7D3SCqRkKM_YZ3O5z5UWNy4GXe0PwbIM_lHN2ryeMBvnpCcxQcdDxmJV1NwYbWkG1IkYvYyzMxG_Bznh6w=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOavCE_LDj14jygszW8oO1ebf67pBH-G5F3JzYs=s300",
+        "createTime": "2026-09-30T20:24:59Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in The Orchard, Burlington. Discuss room protection, ceiling preparation, skim coating and the painting scope. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "tyandaga-1",
+      "neighbourhood": "Tyandaga",
+      "number": 1,
+      "service": "Popcorn ceiling removal",
+      "caption": "Popcorn ceiling removal for homeowners in Tyandaga, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Popcorn ceiling removal Burlington",
+        "Smooth ceiling finishing",
+        "Tyandaga Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/",
+      "geo": {
+        "latitude": 43.35395,
+        "longitude": -79.86064,
+        "referencePoint": "City View",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/tyandaga/",
+        "mapSource": "https://www.google.com/maps/place/City+View+Park/@43.3539464,-79.8606353,15z/data=!4m5!3m4!1s0x0:0x58c623cf58725f03!8m2!3d43.3539464!4d-79.8606353"
+      },
+      "imagePath": "images/popcorn-ceiling-removal-tyandaga-burlington-1.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799726187-36cz57tilxq.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "849b272d86717db13817142ef1713b95436ad039b38da92ad9ffdb291770f562",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/09.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhCf09UftaJ4n5MvM9DjMRbp",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799726187-36cz57tilxq.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OaOoE1N7NhCAsczhIAPAYMbjEkpMJCpnK5khc8zPRm36mC5MSXeDbbyjKBTeDsyqWYZa_kWHdkf28IbVf42iN7DS7kGUEHnENFWPJBI_30InNTGGwM-8R838dn5lW_e3k4Ht3yMtNPCtgQ",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhCf09UftaJ4n5MvM9DjMRbp=s300",
+        "createTime": "2026-09-30T20:25:02Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Tyandaga, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipPTqvXVZsGteJcjk_LxzMHgqyYDBLcMhBrfpWqR",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799726187-36cz57tilxq.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/z249F5ObS9dZStT4G_XjjSEQWRSil6isc7tF8TlQNagDY9vfjcnwYz41QX-cDtKGyYSN7nE5Ez7YVjnvYA=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipPTqvXVZsGteJcjk_LxzMHgqyYDBLcMhBrfpWqR=s300",
+        "createTime": "2026-09-30T20:25:02Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Popcorn ceiling removal for homeowners in Tyandaga, Burlington. Plan texture removal, surface repairs and a smooth ceiling finish. Learn more: https://popcornceilingremovalburlington.ca/services/popcorn-ceiling-removal/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    },
+    {
+      "id": "tyandaga-2",
+      "neighbourhood": "Tyandaga",
+      "number": 2,
+      "service": "Drywall installation",
+      "caption": "Drywall installation for homeowners in Tyandaga, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job.",
+      "keywords": [
+        "Drywall installation Burlington",
+        "Drywall taping and finishing",
+        "Tyandaga Burlington",
+        "Popcorn Ceiling Removal Burlington"
+      ],
+      "website": "https://popcornceilingremovalburlington.ca/services/drywall-installation/",
+      "geo": {
+        "latitude": 43.35395,
+        "longitude": -79.86064,
+        "referencePoint": "City View",
+        "meaning": "Approximate public reference point for the neighbourhood service area; not a camera or job location",
+        "source": "https://burlingtonneighbourhoods.com/neighbourhood/tyandaga/",
+        "mapSource": "https://www.google.com/maps/place/City+View+Park/@43.3539464,-79.8606353,15z/data=!4m5!3m4!1s0x0:0x58c623cf58725f03!8m2!3d43.3539464!4d-79.8606353"
+      },
+      "imagePath": "images/drywall-installation-tyandaga-burlington-2.jpg",
+      "mediaUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799726549-uesjd114kz.jpg",
+      "category": "ADDITIONAL",
+      "status": "ACCEPTED",
+      "sha256": "c0455279dbaff75694e262d997460c736a3247ae1d0bbadf33ac010d6d25ff36",
+      "dimensions": [
+        1448,
+        1086
+      ],
+      "sourceImage": "backend/campaigns/burlington-30-2026-09-30/images/19.png",
+      "googleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/CIABIhAqcLJs0SZ-24eqI4GT7JVQ",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799726549-uesjd114kz.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/gpu-csl/AM3A8OZB2z7HO2MZ_iGG-fm3JqPVX46DF5iUsoscyWG6rLQfXA8fNqFbTOP1U3AsRTInwgvuhA6hgDtDC5DLnlNGsdY5pARNGgrlzKDOgDOfy4ytNMc286oLQkExIlrFzrrhIV3as1gI2m4SclS4",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/CIABIhAqcLJs0SZ-24eqI4GT7JVQ=s300",
+        "createTime": "2026-09-30T20:25:05Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Tyandaga, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      },
+      "verifiedInGoogleMediaList": true,
+      "listedGoogleResult": {
+        "name": "accounts/116118369255335894193/locations/13216164164076789103/media/AF1QipOPi7UFH94CFHfKRO4PwSvmTqVndqn1u3X8Gyyd",
+        "sourceUrl": "https://gmb-automation-backend.webtoronto22.workers.dev/media/gmb%2Fai%2Fburlington-geotagged-40%2F1790799726549-uesjd114kz.jpg",
+        "mediaFormat": "PHOTO",
+        "locationAssociation": {
+          "category": "ADDITIONAL"
+        },
+        "googleUrl": "https://lh3.googleusercontent.com/aTT3IAazhqWuEv2eJCVOIadDGXpK4S4dXILUk8glqRRupe_L7c20CEs2sm-y6KyeWPQoSW19ZXv5-2edFw=s0",
+        "thumbnailUrl": "https://lh3.googleusercontent.com/p/AF1QipOPi7UFH94CFHfKRO4PwSvmTqVndqn1u3X8Gyyd=s300",
+        "createTime": "2026-09-30T20:25:04Z",
+        "dimensions": {
+          "widthPixels": 1448,
+          "heightPixels": 1086
+        },
+        "description": "Drywall installation for homeowners in Tyandaga, Burlington. Plan new walls and ceilings, joint finishing and a surface ready for primer. Learn more: https://popcornceilingremovalburlington.ca/services/drywall-installation/ AI-generated service illustration. GPS identifies the neighbourhood service area, not a photographed customer job."
+      }
+    }
+  ]
+}

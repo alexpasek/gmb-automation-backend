@@ -1,0 +1,61 @@
+{
+  "checkedAt": "2026-11-02T14:34:58.368222+00:00",
+  "post": {
+    "name": "accounts/116118369255335894193/locations/16548860165116757481/localPosts/3847845864273736116",
+    "languageCode": "en",
+    "summary": "Planning whole-house popcorn ceiling removal in Burlington or Oakville? Book interior painting with the same project and receive 30% off the painting labour.\n\nHomeowners in Aldershot and Bronte can discuss ceiling removal and a fresh wall colour in one written scope. Share the rooms involved, ceiling condition and the surfaces you want painted. Your quote will identify the eligible painting labour and show the discount separately.\n\nNew combined bookings must be confirmed by November 30, 2026. Paint, materials, taxes, removal and repair work are excluded from the discount. One offer per property; no combined discounts. Ask for an assessment and a written quote.\n\nImage: AI-generated promotional illustration.\n\nReviews \u25ba https://share.google/2ti2Lfmj8GsEHbb3y\nService Area \u25ba https://maps.app.goo.gl/u4kfXot43P2Hp8vM7\nArea Map \u25ba https://maps.app.goo.gl/u4kfXot43P2Hp8vM7",
+    "state": "LIVE",
+    "event": {
+      "title": "30% off painting labour with whole-house removal",
+      "schedule": {
+        "startDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 1
+        },
+        "startTime": {},
+        "endDate": {
+          "year": 2026,
+          "month": 11,
+          "day": 30
+        },
+        "endTime": {
+          "hours": 23,
+          "minutes": 59,
+          "seconds": 59
+        }
+      }
+    },
+    "updateTime": "2026-11-02T05:01:43.723643411Z",
+    "createTime": "2026-11-02T05:01:43.723643411Z",
+    "searchUrl": "https://local.google.com/place?id=15344480136538896175&use=posts&lpsid=CAIQACoeChxtb3BfaDpDUl9UeW9rYklObHJhVUNEYUcycVhB",
+    "media": [
+      {
+        "name": "accounts/116118369255335894193/locations/16548860165116757481/media/localPosts/AF1QipNqniyemVwra5jizI_iFbJqUmV1XLeGvwfyen10",
+        "mediaFormat": "PHOTO",
+        "googleUrl": "https://lh3.googleusercontent.com/p/AF1QipNqniyemVwra5jizI_iFbJqUmV1XLeGvwfyen10"
+      }
+    ],
+    "topicType": "OFFER",
+    "offer": {
+      "redeemOnlineUrl": "https://epfproservices.com/popcorn-ceiling-removal/burlington/?utm_source=google&utm_medium=organic&utm_campaign=whole_house_painting_offer&utm_content=nov2026_1",
+      "termsConditions": "30% discount applies only to the interior-painting labour line on a new written quote when booked together with whole-house popcorn ceiling removal at the same property. Materials, paint, taxes, ceiling-removal labour, drywall repairs and other separately quoted work are excluded from the discount. The painting scope must be listed in the quote. New combined bookings confirmed by November 30, 2026; work dates agreed separately. One promotion per property; cannot be combined with other discounts. Subject to site assessment and scheduling availability."
+    }
+  },
+  "location": {
+    "name": "locations/16548860165116757481",
+    "title": "Popcorn Ceiling Removal Burlington, Oakville, Hamilton, Grimsby",
+    "websiteUri": "https://epfproservices.com/popcorn-ceiling-removal/burlington/",
+    "metadata": {
+      "hasPendingEdits": true,
+      "canDelete": true,
+      "canModifyServiceList": true,
+      "placeId": "ChIJhaTfe9yZLIgRLzdwuWKL8tQ",
+      "mapsUri": "https://maps.google.com/maps?cid=15344480136538896175",
+      "newReviewUri": "https://search.google.com/local/writereview?placeid=ChIJhaTfe9yZLIgRLzdwuWKL8tQ",
+      "canHaveBusinessCalls": true,
+      "hasVoiceOfMerchant": true
+    }
+  },
+  "foundInGoogleListing": true
+}
